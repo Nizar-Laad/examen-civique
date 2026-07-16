@@ -1,0 +1,877 @@
+[
+  {
+    "id": "principes-001-completez-les-paroles-de-la-marseillaise-allons-enfants",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\"",
+    "options": [
+      "\"...la liberté guide nos pas\"",
+      "\"...le jour de gloire est arrivé\"",
+      "\"...aux armes citoyens\"",
+      "\"...l'étendard sanglant est levé\""
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le premier vers de la Marseillaise est : « Allons enfants de la patrie, le jour de gloire est arrivé ! ». Écrite par Rouget de Lisle en 1792, elle est l'hymne national de la France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-002-dans-le-cadre-d-un-entretien-d-embauche",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "egalite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+    "options": [
+      "Sa religion",
+      "Son expérience professionnelle",
+      "Son orientation sexuelle",
+      "Son intention d'avoir des enfants"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Lors d'un entretien d'embauche, seules les questions liées au poste sont autorisées : compétences, expérience, formation. Les questions sur la religion, la vie privée ou la santé sont des discriminations interdites par la loi."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-003-declarer-ses-revenus-aux-services-fiscaux-est",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "fiscalite_solidarite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Déclarer ses revenus aux services fiscaux est :",
+    "options": [
+      "Facultatif si on gagne peu",
+      "Réservé aux personnes de nationalité française",
+      "Une obligation légale pour toute personne résidant en France",
+      "Nécessaire uniquement pour les propriétaires"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Toute personne résidant en France doit déclarer chaque année ses revenus à l'administration fiscale, même si elle n'est pas imposable. C'est une obligation légale qui participe au financement des services publics."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-004-en-france-les-impots-permettent-de-financer-les",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "fiscalite_solidarite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+    "options": [
+      "Les impôts financent les écoles, les hôpitaux et la sécurité",
+      "Les impôts servent uniquement à payer les élus",
+      "Seules les entreprises paient des impôts",
+      "Les impôts sont versés directement à l'Union européenne"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Les impôts financent les services publics : écoles, hôpitaux, police, justice, routes. Ils sont payés par les particuliers et les entreprises selon leurs moyens — c'est le principe de solidarité."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-005-la-liberte-d-association-est",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "libertes",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "La liberté d'association est :",
+    "options": [
+      "Réservée aux citoyens français",
+      "Soumise à l'autorisation du maire",
+      "Interdite aux mineurs",
+      "Une liberté fondamentale garantie par la loi de 1901"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La loi du 1er juillet 1901 garantit à chacun le droit de créer une association ou d'y adhérer librement, sans autorisation préalable. C'est une liberté fondamentale reconnue à toute personne vivant en France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-006-la-liberte-d-expression-sur-les-reseaux-sociaux",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "libertes",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "La liberté d'expression sur les réseaux sociaux en France est :",
+    "options": [
+      "Totale, on peut tout dire sans limite",
+      "Interdite en dehors des médias professionnels",
+      "Libre, mais encadrée par la loi : injures, diffamation et incitation à la haine sont punies",
+      "Réservée aux personnes majeures"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La liberté d'expression s'applique aussi en ligne, mais elle a des limites fixées par la loi : l'injure, la diffamation, l'incitation à la haine ou à la violence sont des délits, y compris sur les réseaux sociaux."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-007-lequel-de-ces-prenoms-evoque-un-symbole-de",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lequel de ces prénoms évoque un symbole de la République ?",
+    "options": ["Marianne", "Jeanne", "Camille", "Victoire"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Marianne est la figure féminine qui incarne la République française. Son buste est présent dans les mairies et son visage figure sur les timbres et certains documents officiels."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-008-lequel-de-ces-symboles-represente-la-republique-francaise",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lequel de ces symboles représente la République française ?",
+    "options": [
+      "La fleur de lys",
+      "L'aigle impérial",
+      "La croix de Lorraine",
+      "Le drapeau bleu, blanc, rouge"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Le drapeau tricolore (bleu, blanc, rouge) est le symbole officiel de la République, inscrit dans la Constitution. La fleur de lys évoque la monarchie et l'aigle l'Empire — ce ne sont pas des symboles républicains."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-009-ou-peut-on-voir-la-devise-de-la",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où peut-on voir la devise de la République ?",
+    "options": [
+      "Sur les panneaux publicitaires",
+      "Sur le fronton des mairies et des écoles publiques",
+      "Sur les enseignes des commerces",
+      "Sur les maillots des clubs de sport"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La devise « Liberté, Égalité, Fraternité » est inscrite sur le fronton des bâtiments publics, notamment les mairies et les écoles. On la trouve aussi sur des documents officiels comme les pièces de monnaie."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-010-lesquels-sont-des-symboles-officiels-de-la-republique",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lesquels sont des symboles officiels de la République française ?",
+    "options": [
+      "La tour Eiffel et la baguette",
+      "Le drapeau tricolore, la Marseillaise et Marianne",
+      "Le lion et la couronne",
+      "La colombe et le rameau d'olivier"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les symboles de la République sont le drapeau tricolore, l'hymne national (la Marseillaise), Marianne, la devise « Liberté, Égalité, Fraternité » et la fête nationale du 14 juillet. La tour Eiffel est un monument célèbre mais pas un symbole officiel."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-011-peut-on-bruler-publiquement-un-drapeau-francais",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Peut-on brûler publiquement un drapeau français ?",
+    "options": [
+      "Oui, c'est une forme de liberté d'expression",
+      "Oui, si c'est pendant une manifestation déclarée",
+      "Non, l'outrage public au drapeau tricolore est puni par la loi",
+      "Oui, à condition d'être propriétaire du drapeau"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le drapeau tricolore est un symbole de la République protégé par la loi : l'outrage public au drapeau (le détruire, le brûler ou le dégrader lors d'une manifestation publique) est une infraction pénale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-012-quand-la-securite-sociale-a-t-elle-ete",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "fiscalite_solidarite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quand la sécurité sociale a-t-elle été établie en France ?",
+    "options": ["En 1905", "En 1936", "En 1958", "En 1945"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La Sécurité sociale a été créée en 1945, à la Libération. Elle protège chacun contre les risques de la vie : maladie, maternité, accidents du travail, vieillesse — c'est un pilier de la solidarité nationale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-013-que-commemore-la-fete-nationale",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que commémore la fête nationale ?",
+    "options": [
+      "La prise de la Bastille du 14 juillet 1789",
+      "La fin de la Première Guerre mondiale",
+      "Le couronnement de Napoléon",
+      "La libération de Paris en 1944"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La fête nationale du 14 juillet commémore la prise de la Bastille (14 juillet 1789), début de la Révolution française, ainsi que la fête de la Fédération (14 juillet 1790). Le 11 novembre commémore, lui, l'armistice de 1918."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-014-que-porte-marianne-sur-la-tete",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que porte Marianne sur la tête ?",
+    "options": ["Une couronne de laurier", "Un bonnet phrygien", "Un béret", "Un voile"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Marianne porte le bonnet phrygien, coiffe portée par les esclaves affranchis dans l'Antiquité, devenue symbole de liberté pendant la Révolution française."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-015-quel-symbole-de-la-republique-peut-on-voir",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+    "options": ["Marianne", "La devise républicaine", "Le coq", "Le bonnet phrygien"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le coq gaulois figure sur les maillots des équipes de France. C'est un emblème traditionnel de la nation française, utilisé notamment dans le sport."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-016-quelle-est-la-devise-de-la-republique-francaise",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la devise de la République française ?",
+    "options": [
+      "Liberté, Égalité, Solidarité",
+      "Liberté, Égalité, Fraternité",
+      "Unité, Travail, Progrès",
+      "Liberté, Justice, Fraternité"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La devise de la République est « Liberté, Égalité, Fraternité ». Héritée de la Révolution française, elle est inscrite dans la Constitution et sur le fronton des bâtiments publics."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-017-qu-est-ce-que-la-liberte-d-association",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "libertes",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la liberté d'association ?",
+    "options": [
+      "Le droit de créer une association ou d'y adhérer, sans autorisation préalable",
+      "L'obligation d'adhérer à une association de quartier",
+      "Le droit de créer une entreprise commerciale",
+      "Le droit de se réunir uniquement dans un cadre familial"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La liberté d'association permet à chacun de créer une association, d'y adhérer ou de la quitter librement, sans autorisation de l'État. Elle est garantie par la loi du 1er juillet 1901."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-018-qu-est-ce-qu-une-liberte",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "libertes",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce qu'une liberté ?",
+    "options": [
+      "Un privilège accordé à certains citoyens",
+      "Une autorisation délivrée par la police",
+      "Un droit fondamental qui s'exerce dans le respect de la loi et des droits d'autrui",
+      "Le pouvoir de faire tout ce que l'on veut sans aucune limite"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Une liberté est un droit fondamental reconnu à tous (s'exprimer, circuler, croire ou ne pas croire…). Elle n'est pas absolue : elle s'exerce dans le respect de la loi et s'arrête là où commencent les droits des autres."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-019-sur-quel-document-peut-on-voir-marianne",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "devise_symboles",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Sur quel document peut-on voir Marianne ?",
+    "options": [
+      "Sur la carte bancaire",
+      "Sur les timbres-poste",
+      "Sur le carnet de santé",
+      "Sur le ticket de caisse"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le visage de Marianne figure sur les timbres-poste français, ainsi que sur certaines pièces de monnaie et documents officiels. Son buste est présent dans toutes les mairies."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-020-une-des-valeurs-de-la-devise-republicaine-est",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "egalite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+    "options": [
+      "Tout le monde doit avoir le même salaire",
+      "La loi est la même pour tous, sans distinction d'origine, de sexe ou de religion",
+      "Tous les citoyens doivent avoir les mêmes opinions",
+      "Seuls les Français de naissance ont des droits"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'égalité signifie que la loi est la même pour tous : chacun a les mêmes droits et les mêmes devoirs, quels que soient son origine, son sexe, sa religion ou ses opinions. Elle n'impose pas l'uniformité des revenus ou des idées."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-021-une-personne-peut-elle-changer-librement-de-religion",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une personne peut-elle changer librement de religion en France ?",
+    "options": [
+      "Non, la religion est inscrite à l'état civil",
+      "Oui, mais avec l'accord de sa famille",
+      "Oui, la liberté de conscience garantit le droit de croire, de ne pas croire ou de changer de religion",
+      "Non, sauf autorisation d'un juge"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La liberté de conscience, garantie par la laïcité, permet à chacun de croire ou de ne pas croire, de changer de religion ou de ne pas en avoir. L'État n'enregistre pas la religion des personnes et personne ne peut l'imposer."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-022-que-peut-faire-un-usager-du-service-public",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que peut faire un usager du service public dans une mairie ?",
+    "options": [
+      "Exiger d'être servi par un agent de sa religion",
+      "Porter un signe religieux : la neutralité s'impose aux agents, pas aux usagers",
+      "Refuser d'être reçu par une femme",
+      "Demander que la mairie organise une cérémonie religieuse"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La neutralité religieuse s'impose aux agents du service public, pas aux usagers : un usager peut porter un signe religieux dans une mairie, tant qu'il ne trouble pas l'ordre public. En revanche, il ne peut pas exiger un traitement particulier pour motif religieux."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-023-en-france-il-est-possible-pour-l-etat",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En France, il est possible pour l'État de financer :",
+    "options": [
+      "Le salaire des ministres du culte",
+      "La construction de nouveaux lieux de culte",
+      "L'entretien des édifices religieux construits avant 1905, qui appartiennent aux collectivités publiques",
+      "Les cours de religion dans les écoles publiques"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Depuis la loi de 1905, la République ne salarie ni ne subventionne aucun culte. Mais les édifices religieux construits avant 1905 (comme les cathédrales et la plupart des églises) appartiennent à l'État ou aux communes, qui en assurent l'entretien au titre du patrimoine."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-024-en-quelle-annee-la-loi-de-separation-des",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+    "options": ["En 1789", "En 1905", "En 1945", "En 1881"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La loi de séparation des Églises et de l'État a été votée le 9 décembre 1905. C'est le texte fondateur de la laïcité française."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-025-que-dit-la-loi-de-1905",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que dit la loi de 1905 ?",
+    "options": [
+      "La République assure la liberté de conscience et ne reconnaît, ne salarie ni ne subventionne aucun culte",
+      "La religion catholique est la religion officielle de la France",
+      "Les religions sont interdites dans l'espace public",
+      "Chaque commune doit financer un lieu de culte"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La loi du 9 décembre 1905 sépare les Églises et l'État : la République garantit la liberté de conscience et le libre exercice des cultes, mais elle ne reconnaît, ne salarie ni ne subventionne aucun culte. Elle n'interdit pas les religions."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-026-que-garantit-le-principe-de-laicite",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que garantit le principe de laïcité ?",
+    "options": [
+      "L'interdiction de toute pratique religieuse",
+      "La supériorité des convictions non religieuses",
+      "L'obligation de déclarer sa religion à l'État",
+      "La liberté de croire, de ne pas croire, et la neutralité de l'État envers tous les cultes"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La laïcité garantit la liberté de conscience (croire, ne pas croire, pratiquer librement) et l'égalité de tous devant la loi quelle que soit leur conviction. En contrepartie, l'État est neutre : il ne favorise aucune religion."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-027-quel-jour-celebre-t-on-officiellement-la-laicite",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+    "options": ["Le 14 juillet", "Le 9 décembre", "Le 11 novembre", "Le 1er mai"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La journée de la laïcité est célébrée le 9 décembre, date anniversaire de la loi de séparation des Églises et de l'État du 9 décembre 1905."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-028-quel-symbole-religieux-peut-etre-porte-dans-une",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+    "options": [
+      "Une grande croix visible",
+      "Un voile couvrant les cheveux",
+      "Un signe discret, comme un petit pendentif",
+      "Une kippa"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Depuis la loi de 2004, les signes religieux ostensibles (voile, kippa, grande croix…) sont interdits pour les élèves des écoles, collèges et lycées publics. Les signes discrets, comme un petit pendentif, restent autorisés."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-029-quel-terme-designe-precisement-la-haine-ou-les",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "egalite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+    "options": ["La xénophobie", "L'antisémitisme", "Le racisme", "Le communautarisme"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'antisémitisme désigne la haine, la discrimination ou les préjugés visant les personnes juives. Comme toutes les formes de racisme, il est puni par la loi française."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-030-quel-texte-est-considere-comme-le-texte-fondateur",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+    "options": [
+      "Le Code civil de 1804",
+      "La Constitution de 1958",
+      "La loi du 9 décembre 1905 de séparation des Églises et de l'État",
+      "La Déclaration des droits de l'homme et du citoyen de 1789"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La loi du 9 décembre 1905 de séparation des Églises et de l'État est le texte fondateur de la laïcité française. La Constitution de 1958 affirme ensuite que la France est une « République indivisible, laïque, démocratique et sociale »."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-031-quelle-institution-francaise-doit-rester-neutre-en-matiere",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle institution française doit rester neutre en matière de religion ?",
+    "options": [
+      "Les associations cultuelles",
+      "Les entreprises privées",
+      "Les lieux de culte",
+      "L'État et les services publics"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La neutralité religieuse s'impose à l'État et à tous les services publics (écoles publiques, mairies, hôpitaux publics…) : ils ne doivent favoriser aucune religion. Les personnes privées et les cultes restent libres."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-032-qu-est-ce-que-la-laicite",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la laïcité ?",
+    "options": [
+      "Le principe de séparation des Églises et de l'État, qui garantit la liberté de conscience",
+      "L'interdiction des religions en France",
+      "Une religion d'État",
+      "L'obligation d'être athée pour les fonctionnaires"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La laïcité est un principe d'organisation de la République : l'État est séparé des religions et neutre envers elles, et chacun est libre de croire ou de ne pas croire. Ce n'est ni une religion ni une interdiction des religions."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-033-a-l-ecole-la-charte-de-la-laicite",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À l'école, la charte de la laïcité permet de :",
+    "options": [
+      "Choisir les cours de religion de son enfant",
+      "Rappeler et expliquer les principes de la laïcité aux élèves et aux personnels",
+      "Dispenser certains élèves des cours pour motif religieux",
+      "Organiser des cérémonies religieuses dans l'établissement"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Affichée dans toutes les écoles publiques depuis 2013, la charte de la laïcité explique aux élèves, aux familles et aux personnels ce que signifie la laïcité à l'école : liberté de conscience, neutralité des enseignements, égalité de tous."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-034-qui-doit-respecter-et-veiller-a-la-neutralite",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+    "options": [
+      "Uniquement les directeurs d'administration",
+      "Les usagers des services publics",
+      "Tous les agents du service public",
+      "Seulement les enseignants"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Tous les agents du service public, quel que soit leur poste, sont tenus à la neutralité religieuse pendant leur service : ils ne doivent pas manifester leurs convictions. Les usagers, eux, n'y sont pas soumis."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "principes-035-une-personne-declare-ne-croire-en-aucun-dieu",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+    "options": [
+      "Qu'elle est agnostique",
+      "Qu'elle est laïque",
+      "Qu'elle est en infraction avec la loi",
+      "Qu'elle est athée, ce que la liberté de conscience autorise pleinement"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Une personne qui ne croit en aucun dieu est athée. La liberté de conscience protège autant le droit de ne pas croire que celui de croire : l'athéisme est parfaitement légal en France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]

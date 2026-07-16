@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "vivre_societe-001-ou-faut-il-declarer-la-naissance-d-un",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où faut-il déclarer la naissance d'un enfant ?",
+    "options": [
+      "À la préfecture",
+      "À la mairie du lieu de naissance",
+      "Au commissariat",
+      "À la caisse d'allocations familiales"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La naissance doit être déclarée à l'officier d'état civil de la mairie du lieu de naissance, dans les 5 jours. C'est cette déclaration qui établit l'acte de naissance de l'enfant."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-002-quelle-action-peut-realiser-le-locataire-d-un",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+    "options": [
+      "Abattre une cloison",
+      "Transformer le salon en local commercial",
+      "Repeindre les murs et faire des aménagements simples de décoration",
+      "Sous-louer l'intégralité du logement"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le locataire peut librement décorer et faire des aménagements simples (peinture, étagères). En revanche, les transformations importantes du logement et la sous-location nécessitent l'accord écrit du propriétaire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-003-quel-mariage-est-reconnu-legalement",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel mariage est reconnu légalement ?",
+    "options": [
+      "Le mariage civil célébré en mairie",
+      "Le mariage religieux uniquement",
+      "Le mariage coutumier célébré en famille",
+      "Tout mariage célébré devant témoins"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Seul le mariage civil, célébré en mairie par un officier d'état civil, a une valeur légale en France. Une cérémonie religieuse est possible, mais uniquement après le mariage civil, et elle n'a pas d'effet juridique."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-004-le-stationnement-sur-une-place-reservee-aux-personnes",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Le stationnement sur une place réservée aux personnes handicapées :",
+    "options": [
+      "Est toléré pour quelques minutes",
+      "Est autorisé la nuit",
+      "Est autorisé aux familles avec enfants",
+      "Est interdit sans carte de stationnement handicap, sous peine d'amende"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Se garer sur une place réservée sans la carte de mobilité inclusion « stationnement » est une infraction punie d'une amende de 135 €, même pour un arrêt de quelques minutes. Ces places garantissent l'accessibilité aux personnes handicapées."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-005-si-une-machine-a-laver-est-cassee-il",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Si une machine à laver est cassée, il est possible de :",
+    "options": [
+      "La déposer sur le trottoir n'importe quand",
+      "La faire réparer ou la déposer en déchèterie",
+      "L'abandonner dans la nature",
+      "La jeter dans les ordures ménagères classiques"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Un appareil électroménager cassé peut être réparé, repris par le vendeur lors d'un nouvel achat, ou déposé en déchèterie. L'abandonner sur la voie publique ou dans la nature est un dépôt sauvage, puni d'amende."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-006-dans-quel-cas-faut-il-declarer-son-enfant",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+    "options": [
+      "Uniquement si les parents sont mariés",
+      "Uniquement si l'enfant est né en France",
+      "Dans tous les cas : toute naissance doit être déclarée",
+      "Uniquement pour le premier enfant"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Toute naissance doit être déclarée à l'état civil, quelle que soit la situation des parents (mariés ou non, français ou étrangers). Cette déclaration est obligatoire et donne à l'enfant une existence juridique."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-007-quand-faut-il-declarer-son-enfant-au-service",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quand faut-il déclarer son enfant au service d'état civil ?",
+    "options": [
+      "Dans les 5 jours suivant la naissance",
+      "Dans le mois suivant la naissance",
+      "Avant le premier anniversaire",
+      "Dans les 24 heures"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La déclaration de naissance doit être faite dans les 5 jours qui suivent l'accouchement, à la mairie du lieu de naissance. Passé ce délai, une régularisation par le juge est nécessaire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-008-quel-numero-d-urgence-permet-d-appeler-la",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel numéro d'urgence permet d'appeler la police ?",
+    "options": ["Le 15", "Le 18", "Le 17", "Le 119"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le 17 permet de joindre police secours. Le 15 correspond au SAMU (urgences médicales), le 18 aux pompiers, le 112 est le numéro d'urgence européen et le 119 concerne l'enfance en danger."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-009-quel-numero-d-urgence-permet-d-appeler-le",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+    "options": ["Le 17", "Le 15", "Le 18", "Le 116"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le 15 permet de joindre le SAMU pour les urgences médicales. Le 17 correspond à la police, le 18 aux pompiers, et le 112 fonctionne pour toutes les urgences partout en Europe."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-010-aupres-de-quelle-institution-les-parents-peuvent-inscrire",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?",
+    "options": ["La préfecture", "Le rectorat", "La mairie", "La caisse d'allocations familiales"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'inscription à l'école maternelle ou élémentaire publique se fait à la mairie de la commune de résidence, qui affecte l'enfant à une école. L'école finalise ensuite l'admission."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-011-en-cas-de-divorce-qui-exerce-l-autorite",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En cas de divorce, qui exerce l'autorité parentale ?",
+    "options": [
+      "La mère uniquement",
+      "Le parent chez qui vit l'enfant",
+      "Le juge aux affaires familiales",
+      "Les deux parents, en commun, sauf décision contraire du juge"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Le divorce ne change pas l'autorité parentale : les deux parents continuent de l'exercer en commun, quel que soit le lieu de résidence de l'enfant. Le juge ne peut la confier à un seul parent que dans l'intérêt de l'enfant."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-012-quelle-aide-permet-aux-personnes-qui-ont-des",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+    "options": [
+      "L'aide juridictionnelle",
+      "Le revenu de solidarité active (RSA)",
+      "L'allocation logement",
+      "La prime d'activité"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "L'aide juridictionnelle permet à l'État de prendre en charge tout ou partie des frais de justice (avocat, huissier) pour les personnes aux revenus modestes. Elle garantit l'accès de tous à la justice."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-013-qui-peut-demander-le-divorce-de-personnes-mariees",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui peut demander le divorce de personnes mariées ?",
+    "options": [
+      "Uniquement le mari",
+      "Chacun des deux époux, ou les deux ensemble",
+      "Les parents des époux",
+      "Uniquement l'époux qui n'est pas en tort"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le divorce peut être demandé par l'un ou l'autre des époux, ou par les deux d'un commun accord. Femmes et hommes ont exactement les mêmes droits dans le mariage et le divorce."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-014-aupres-de-quel-organisme-faut-il-demander-le",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+    "options": [
+      "La mairie",
+      "La caisse d'allocations familiales",
+      "L'Assurance maladie (CPAM)",
+      "France Travail"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les frais de santé sont remboursés par l'Assurance maladie, via la caisse primaire d'assurance maladie (CPAM). La carte Vitale permet la transmission automatique des demandes de remboursement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-015-la-contraception",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "La contraception :",
+    "options": [
+      "Nécessite l'accord du conjoint",
+      "Est un choix libre et personnel, gratuite pour les moins de 26 ans",
+      "Est interdite aux mineures",
+      "Est réservée aux personnes mariées"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La contraception est un droit et un choix personnel : aucune autorisation du conjoint ou des parents n'est nécessaire. Elle est prise en charge à 100 % pour les femmes de moins de 26 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-016-a-quoi-sert-la-carte-vitale",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quoi sert la carte Vitale ?",
+    "options": [
+      "À prouver son identité",
+      "À payer ses achats en pharmacie",
+      "À justifier ses droits à l'Assurance maladie et faciliter le remboursement des soins",
+      "À voter aux élections"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La carte Vitale atteste des droits à l'Assurance maladie. Présentée chez le médecin ou à la pharmacie, elle permet la transmission automatique des informations et un remboursement rapide des frais de santé. Ce n'est pas une pièce d'identité ni un moyen de paiement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-017-a-quoi-sert-une-mutuelle-sante",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quoi sert une mutuelle santé ?",
+    "options": [
+      "À remplacer l'Assurance maladie",
+      "À compléter les remboursements de l'Assurance maladie",
+      "À payer uniquement les frais d'hospitalisation",
+      "À obtenir des médicaments gratuits sans ordonnance"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La mutuelle (complémentaire santé) rembourse tout ou partie des frais non pris en charge par l'Assurance maladie, comme le reste à charge chez le médecin, le dentiste ou l'opticien. Les employeurs doivent en proposer une à leurs salariés."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-018-qu-est-ce-que-le-tiers-payant",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que le tiers payant ?",
+    "options": [
+      "Une taxe sur les médicaments",
+      "Un impôt payé par les professionnels de santé",
+      "La possibilité de ne pas avancer les frais médicaux pris en charge",
+      "Une aide au logement"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Avec le tiers payant, le patient n'avance pas la partie des frais prise en charge par l'Assurance maladie (et éventuellement la mutuelle) : le professionnel de santé est payé directement par ces organismes."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-019-l-inscription-a-l-assurance-maladie-est",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "L'inscription à l'Assurance maladie est :",
+    "options": [
+      "Obligatoire pour toute personne qui travaille ou réside de façon stable en France",
+      "Facultative et payante",
+      "Réservée aux personnes de nationalité française",
+      "Réservée aux salariés des grandes entreprises"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Toute personne qui travaille ou réside en France de manière stable et régulière doit être affiliée à l'Assurance maladie. Cette protection universelle garantit la prise en charge des frais de santé."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-020-l-avortement-est-il-possible-en-france",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "L'avortement est-il possible en France ?",
+    "options": [
+      "Non, il est interdit",
+      "Oui, mais uniquement avec l'accord du conjoint",
+      "Oui, l'IVG est un droit, gratuite et accessible sans condition",
+      "Oui, mais uniquement pour raisons médicales"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'interruption volontaire de grossesse (IVG) est légale depuis la loi Veil de 1975 et sa liberté est inscrite dans la Constitution depuis 2024. Elle est possible jusqu'à 14 semaines de grossesse, prise en charge à 100 %, et la décision appartient à la femme seule."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-021-travailler-sans-etre-declare-est",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Travailler sans être déclaré est :",
+    "options": [
+      "Autorisé pour les petits travaux",
+      "Illégal : c'est du travail dissimulé, sanctionné par la loi",
+      "Autorisé pendant les trois premiers mois",
+      "Toléré pour les étudiants"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le travail non déclaré (« travail au noir ») est illégal : l'employeur encourt des sanctions pénales, et le salarié perd ses droits (retraite, chômage, accidents du travail, assurance maladie). Toute activité salariée doit être déclarée."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-022-qu-est-ce-que-le-smic",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que le SMIC ?",
+    "options": [
+      "Le salaire minimum légal en dessous duquel un salarié ne peut pas être payé",
+      "Une prime annuelle versée par l'État",
+      "Le salaire moyen des Français",
+      "Une cotisation sociale prélevée sur les salaires"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le SMIC (salaire minimum interprofessionnel de croissance) est le salaire horaire minimum légal : aucun salarié ne peut être payé en dessous. Son montant est revalorisé régulièrement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-023-quelle-est-la-premiere-demarche-a-realiser-pour",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+    "options": [
+      "Demander une autorisation à la préfecture",
+      "Payer une agence de placement",
+      "S'inscrire à France Travail (ex-Pôle emploi)",
+      "Passer un examen national"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'inscription à France Travail (anciennement Pôle emploi) est la première démarche : elle est gratuite et permet d'accéder aux offres d'emploi, à un accompagnement et, sous conditions, à l'allocation chômage."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-024-quelle-est-la-duree-legale-du-temps-de",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la durée légale du temps de travail par semaine ?",
+    "options": ["32 heures", "35 heures", "39 heures", "40 heures"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La durée légale du travail à temps plein est de 35 heures par semaine. Les heures effectuées au-delà sont des heures supplémentaires, payées avec majoration."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-025-qui-peut-demander-un-conge-parental-d-education",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui peut demander un congé parental d'éducation ?",
+    "options": [
+      "La mère uniquement",
+      "Le parent qui gagne le moins",
+      "Le père ou la mère, chacun des deux parents",
+      "Uniquement les parents d'un premier enfant"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le congé parental d'éducation peut être pris par la mère ou le père (ou les deux, successivement ou en même temps), après la naissance ou l'adoption d'un enfant. C'est une illustration de l'égalité parentale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-026-une-personne-etrangere-en-situation-reguliere-peut-creer",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+    "options": [
+      "Non, c'est réservé aux Français",
+      "Oui, si son titre de séjour l'autorise à exercer cette activité",
+      "Oui, mais uniquement dans la restauration",
+      "Non, sauf après 10 ans de résidence"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Une personne étrangère en situation régulière peut créer son entreprise en France, dès lors que son titre de séjour permet l'exercice d'une activité professionnelle indépendante. La nationalité française n'est pas exigée."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-027-une-femme-peut-elle-creer-son-entreprise",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une femme peut-elle créer son entreprise ?",
+    "options": [
+      "Oui, avec l'autorisation de son mari",
+      "Non, sauf dans certains secteurs",
+      "Oui, librement, sans l'autorisation de personne",
+      "Oui, mais uniquement si elle est célibataire"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Une femme peut créer et diriger une entreprise librement, sans l'autorisation de quiconque. Femmes et hommes ont les mêmes droits professionnels — l'autorisation du mari a été supprimée depuis 1965."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-028-quels-sont-les-textes-qui-definissent-les-regles",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quels sont les textes qui définissent les règles au travail ?",
+    "options": [
+      "Le Code civil uniquement",
+      "Le Code du travail et les conventions collectives",
+      "Le règlement européen du travail",
+      "Les décisions du maire"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les relations de travail sont régies par le Code du travail, complété par les conventions collectives propres à chaque secteur, le contrat de travail et le règlement intérieur de l'entreprise."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-029-quelles-sont-les-affaires-traitees-par-le-conseil",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+    "options": [
+      "Les litiges entre voisins",
+      "Les divorces",
+      "Les litiges entre salariés et employeurs du secteur privé",
+      "Les crimes et délits"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le conseil de prud'hommes juge les litiges individuels entre salariés et employeurs du secteur privé : licenciement contesté, salaires impayés, harcèlement… Il est composé de représentants des salariés et des employeurs."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-030-qui-a-le-droit-de-se-syndiquer",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui a le droit de se syndiquer ?",
+    "options": [
+      "Uniquement les cadres",
+      "Tout travailleur, sans autorisation et sans discrimination",
+      "Uniquement les salariés français",
+      "Uniquement les salariés en CDI"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La liberté syndicale est garantie par la Constitution : tout travailleur, français ou étranger, quel que soit son contrat, peut adhérer au syndicat de son choix ou n'adhérer à aucun. L'employeur n'a pas à être informé."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-031-est-il-possible-de-licencier-une-femme-enceinte",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+    "options": [
+      "Oui, si l'entreprise a des difficultés",
+      "Oui, avec un préavis de trois mois",
+      "Oui, si elle est en période d'essai",
+      "Non, c'est une discrimination interdite par la loi"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Licencier une salariée en raison de sa grossesse est strictement interdit : c'est une discrimination punie par la loi. Pendant le congé maternité, la salariée bénéficie d'une protection renforcée contre le licenciement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-032-l-instruction-des-enfants-est-obligatoire-de",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "L'instruction des enfants est obligatoire de :",
+    "options": ["3 à 16 ans", "6 à 14 ans", "6 à 18 ans", "5 à 15 ans"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Depuis 2019, l'instruction est obligatoire de 3 à 16 ans pour tous les enfants vivant en France. De 16 à 18 ans, les jeunes ont une obligation de formation (études, apprentissage ou emploi)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-033-des-parents-ne-respectent-pas-l-obligation-d",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+    "options": [
+      "Un simple avertissement de l'école",
+      "Une amende et jusqu'à six mois d'emprisonnement",
+      "La suppression définitive des allocations familiales",
+      "Aucune sanction, l'instruction est un choix des parents"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Ne pas scolariser ou instruire son enfant, malgré une mise en demeure, est un délit : les parents encourent jusqu'à six mois d'emprisonnement et 7 500 € d'amende. L'instruction de 3 à 16 ans est une obligation légale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-034-quelle-est-la-definition-de-l-autorite-parentale",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la définition de l'autorité parentale ?",
+    "options": [
+      "Le droit des parents de punir physiquement leurs enfants",
+      "Le pouvoir du père de décider seul pour la famille",
+      "L'ensemble des droits et devoirs des parents pour protéger l'enfant et assurer son éducation",
+      "L'autorité de l'école sur les enfants"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'autorité parentale est l'ensemble des droits et des devoirs des parents ayant pour finalité l'intérêt de l'enfant : le protéger, assurer sa santé, sa sécurité, sa moralité et son éducation, jusqu'à sa majorité. Elle est exercée en commun par les deux parents."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-035-quel-motif-d-absence-est-accepte-par-l",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel motif d'absence est accepté par l'école ?",
+    "options": [
+      "Des vacances en avance sur le calendrier scolaire",
+      "La maladie de l'enfant",
+      "L'anniversaire d'un membre de la famille",
+      "Le refus d'assister à certains cours"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les motifs d'absence légitimes sont limités : maladie de l'enfant, maladie contagieuse dans la famille, réunion solennelle de famille, empêchement exceptionnel. Partir en vacances hors calendrier ou refuser certains cours n'est pas admis."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-036-jusqu-a-quel-age-l-ecole-est-elle",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+    "options": ["14 ans", "18 ans", "16 ans", "15 ans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'instruction est obligatoire jusqu'à 16 ans. Ensuite, de 16 à 18 ans, s'applique une obligation de formation : le jeune doit être scolarisé, en apprentissage, en emploi ou en accompagnement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-037-a-quel-age-commence-l-instruction-obligatoire-des",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "options": ["À 3 ans", "À 6 ans", "À 5 ans", "À 7 ans"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Depuis la rentrée 2019, l'instruction est obligatoire dès 3 ans, âge d'entrée à l'école maternelle. Auparavant, elle commençait à 6 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-038-comment-s-appellent-les-etablissements-scolaires-que-les",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+    "options": ["Les lycées", "Les collèges", "Les universités", "Les écoles maternelles"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Après l'école élémentaire, les élèves entrent au collège (de la 6e à la 3e), puis au lycée. Le parcours scolaire français est : maternelle, élémentaire, collège, lycée."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-039-en-tant-que-parent-d-eleve-il-est",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En tant que parent d'élève, il est possible de :",
+    "options": [
+      "Choisir les enseignants de son enfant",
+      "Modifier les programmes scolaires",
+      "Participer à la vie de l'école : rencontrer les enseignants et élire des représentants de parents",
+      "Assister à tous les cours de son enfant"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les parents d'élèves sont associés à la vie de l'école : réunions avec les enseignants, élection de représentants de parents aux conseils d'école et d'administration, participation aux associations de parents."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-040-quelle-instruction-est-prevue-pour-les-enfants-qui",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+    "options": [
+      "Ils ne peuvent pas être scolarisés avant de parler français",
+      "Ils sont scolarisés et bénéficient de classes adaptées pour apprendre le français (UPE2A)",
+      "Ils doivent suivre des cours privés payants",
+      "Ils sont scolarisés uniquement dans leur langue d'origine"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Tout enfant vivant en France doit être scolarisé, même s'il ne parle pas français. Des unités pédagogiques spécifiques (UPE2A) l'aident à apprendre le français tout en suivant une scolarité ordinaire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-041-s-agissant-de-l-accueil-des-enfants-en",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+    "options": [
+      "Ils ont le droit d'être scolarisés, avec un accompagnement adapté si nécessaire",
+      "Ils ne peuvent être scolarisés que dans des établissements spécialisés",
+      "Leur scolarisation dépend de l'accord des autres parents",
+      "L'école peut refuser leur inscription"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Tout enfant en situation de handicap a le droit d'être scolarisé, en priorité en milieu ordinaire, avec un accompagnement adapté (AESH, aménagements). L'école inclusive est un principe de la République."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-042-depuis-le-1er-juillet-2021-quelle-est-la",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+    "options": ["11 jours", "14 jours", "28 jours", "3 jours"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Depuis le 1er juillet 2021, le congé de paternité et d'accueil de l'enfant est de 25 jours, auxquels s'ajoutent les 3 jours de congé de naissance, soit 28 jours au total, dont une partie est obligatoire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "vivre_societe-043-est-ce-possible-de-punir-physiquement-ses-enfants",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Est-ce possible de punir physiquement ses enfants ?",
+    "options": [
+      "Oui, cela relève de l'autorité parentale",
+      "Oui, si la punition reste légère",
+      "Oui, uniquement à la maison",
+      "Non, les violences éducatives, y compris physiques, sont interdites par la loi"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Depuis la loi de 2019, l'autorité parentale s'exerce « sans violences physiques ou psychologiques » : fessées, gifles et humiliations sont interdites. Les violences graves sur enfant sont des délits sévèrement punis."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]

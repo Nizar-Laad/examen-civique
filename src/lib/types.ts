@@ -1,0 +1,63 @@
+export type ThemeKey =
+  | 'principes'
+  | 'institutions'
+  | 'droits_devoirs'
+  | 'histoire_culture'
+  | 'vivre_societe';
+
+export type Kind = 'connaissance' | 'situation';
+
+export type Principle =
+  | 'laicite'
+  | 'egalite_hommes_femmes'
+  | 'respect_de_la_loi'
+  | 'liberte_de_conscience'
+  | 'service_public_neutre'
+  | 'secours_a_personne_en_danger'
+  | 'fraternite_solidarite'
+  | 'liberte_expression'
+  | 'surete_protection';
+
+export interface Question {
+  id: string;
+  theme: string;
+  themeKey: ThemeKey;
+  subTheme: string;
+  mention: 'naturalisation';
+  kind: Kind;
+  prompt: string;
+  options: string[];
+  correctIndex: number;
+  principle?: Principle;
+  explanation: { fr: string; [lang: string]: string };
+  source: { type: string; label: string; url?: string; license?: string };
+  review?: boolean;
+}
+
+export type SessionMode = 'practice' | 'exam' | 'review';
+
+export interface AttemptLog {
+  qid: string;
+  correct: boolean;
+  /** user tapped "sûr" (true) or "pas sûr" (false); undefined in exam mode */
+  confident?: boolean;
+  ms: number;
+  at: number;
+  mode: SessionMode;
+}
+
+export interface ExamAnswer {
+  qid: string;
+  chosenIndex: number | null;
+  correct: boolean;
+  ms: number;
+}
+
+export interface MockResult {
+  at: number;
+  score: number;
+  total: number;
+  durationMs: number;
+  timedOut: boolean;
+  answers: ExamAnswer[];
+}

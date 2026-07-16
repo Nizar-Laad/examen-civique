@@ -1,0 +1,870 @@
+[
+  {
+    "id": "histoire_culture-039-quel-peintre-celebre-a-peint-les-nympheas",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel peintre célèbre a peint les Nymphéas ?",
+    "options": ["Paul Cézanne", "Claude Monet", "Eugène Delacroix", "Auguste Renoir"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les Nymphéas sont une série d'environ 250 tableaux peints par Claude Monet dans son jardin de Giverny. De grands panneaux sont exposés au musée de l'Orangerie à Paris."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-040-pendant-quelles-journees-peut-on-visiter-gratuitement-des",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+    "options": [
+      "Les Journées européennes du patrimoine",
+      "Les jours fériés",
+      "Le premier jour de l'été",
+      "La semaine du 14 juillet"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Chaque année en septembre, les Journées européennes du patrimoine permettent de visiter gratuitement des monuments, musées et lieux habituellement fermés au public (Élysée, Assemblée nationale…)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-041-que-symbolise-le-1er-mai",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que symbolise le 1er mai ?",
+    "options": [
+      "La fête des mères",
+      "La fête du Travail",
+      "Le début du printemps",
+      "La fête de la Victoire"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le 1er mai est la fête du Travail, jour férié et chômé. C'est une journée de revendications des travailleurs ; on y offre traditionnellement du muguet."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-042-qui-etait-monsieur-rouget-de-lisle",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Monsieur Rouget de Lisle ?",
+    "options": [
+      "Un roi de France",
+      "Un peintre impressionniste",
+      "L'auteur et compositeur de la Marseillaise",
+      "Le premier président de la République"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Claude Joseph Rouget de Lisle, officier français, a écrit et composé en 1792 le « Chant de guerre pour l'armée du Rhin », devenu la Marseillaise, hymne national de la France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-043-a-quelle-occasion-a-ete-construite-la-tour",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quelle occasion a été construite la Tour Eiffel ?",
+    "options": [
+      "Pour le couronnement de Napoléon",
+      "Pour l'Exposition universelle de 1889",
+      "Pour les Jeux olympiques de 1924",
+      "Pour la visite de la reine d'Angleterre"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La tour Eiffel a été construite par Gustave Eiffel pour l'Exposition universelle de Paris de 1889, qui célébrait le centenaire de la Révolution française. Prévue pour être démontée, elle est devenue le symbole de Paris."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-044-quelle-chaine-de-montagnes-est-situee-entre-la",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+    "options": ["Les Pyrénées", "Le Jura", "Les Vosges", "Les Alpes"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Les Alpes séparent la France de l'Italie et abritent le mont Blanc, plus haut sommet d'Europe occidentale. Les Pyrénées marquent la frontière avec l'Espagne, le Jura avec la Suisse."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-045-qui-etait-moliere",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Molière ?",
+    "options": [
+      "Un auteur de théâtre et comédien du XVIIe siècle",
+      "Un peintre de la cour de Louis XIV",
+      "Un philosophe des Lumières",
+      "Un compositeur d'opéras"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Molière (1622-1673) est le plus célèbre auteur de comédies du théâtre français (« Le Malade imaginaire », « L'Avare », « Tartuffe »). Le français est d'ailleurs surnommé « la langue de Molière »."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-046-qui-etait-charles-baudelaire",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Charles Baudelaire ?",
+    "options": [
+      "Un homme politique de la IIIe République",
+      "Un poète du XIXe siècle, auteur des « Fleurs du mal »",
+      "Un célèbre architecte parisien",
+      "Un général de Napoléon"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Charles Baudelaire (1821-1867) est l'un des plus grands poètes français du XIXe siècle. Son recueil « Les Fleurs du mal » (1857) a profondément marqué la poésie moderne."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-047-qui-etait-george-sand",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était George Sand ?",
+    "options": [
+      "Un chanteur anglais",
+      "Un ministre de la Culture",
+      "Une femme écrivaine du XIXe siècle",
+      "Une peintre impressionniste"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "George Sand est le pseudonyme d'Aurore Dupin (1804-1876), romancière française prolifique (« La Mare au diable »). Elle a pris un nom masculin pour pouvoir publier et s'imposer dans un monde littéraire dominé par les hommes."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-048-qui-etait-simone-de-beauvoir",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Simone de Beauvoir ?",
+    "options": [
+      "Une philosophe et écrivaine, figure du féminisme",
+      "La première femme présidente de l'Assemblée nationale",
+      "Une actrice de cinéma",
+      "Une scientifique prix Nobel"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Simone de Beauvoir (1908-1986), philosophe et écrivaine, est une figure majeure du féminisme. Son essai « Le Deuxième Sexe » (1949) a profondément influencé les combats pour l'égalité entre les femmes et les hommes."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-049-qui-etait-albert-camus",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Albert Camus ?",
+    "options": [
+      "Un footballeur célèbre",
+      "Un écrivain, prix Nobel de littérature en 1957",
+      "Un président de la République",
+      "Un chanteur populaire"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Albert Camus (1913-1960), écrivain et philosophe né en Algérie française, est l'auteur de « L'Étranger » et de « La Peste ». Il a reçu le prix Nobel de littérature en 1957."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-050-qui-etait-marguerite-yourcenar",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Marguerite Yourcenar ?",
+    "options": [
+      "La première femme élue à l'Académie française",
+      "La première femme médecin de France",
+      "Une célèbre couturière",
+      "Une résistante fusillée en 1944"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Marguerite Yourcenar (1903-1987), romancière (« Mémoires d'Hadrien »), est la première femme élue à l'Académie française, en 1980 — une institution fondée en 1635 et restée exclusivement masculine jusqu'alors."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-051-qui-etait-paul-cezanne",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Paul Cézanne ?",
+    "options": [
+      "Un sculpteur du XXe siècle",
+      "Un écrivain naturaliste",
+      "Un peintre français, précurseur de l'art moderne",
+      "Un architecte de Notre-Dame"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Paul Cézanne (1839-1906), peintre né à Aix-en-Provence, a peint de nombreuses fois la montagne Sainte-Victoire. Son œuvre fait le lien entre l'impressionnisme et l'art moderne (cubisme)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-052-qui-etait-auguste-rodin",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Auguste Rodin ?",
+    "options": [
+      "Un peintre de paysages",
+      "Un sculpteur, auteur du « Penseur »",
+      "Un photographe du XIXe siècle",
+      "Un compositeur d'opéras"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Auguste Rodin (1840-1917) est le plus célèbre sculpteur français, auteur du « Penseur » et du « Baiser ». Un musée lui est consacré à Paris."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-053-qui-etait-un-celebre-compositeur-francais",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était un célèbre compositeur français ?",
+    "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Giuseppe Verdi", "Claude Debussy"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Claude Debussy (1862-1918) est un célèbre compositeur français (« Clair de lune », « La Mer »). Beethoven était allemand, Mozart autrichien et Verdi italien."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-054-qui-etait-auguste-renoir",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Auguste Renoir ?",
+    "options": [
+      "Un peintre impressionniste français",
+      "Un romancier du XXe siècle",
+      "Un homme politique de la Révolution",
+      "Un chef cuisinier renommé"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Auguste Renoir (1841-1919) est l'un des grands peintres impressionnistes français, célèbre pour ses scènes de vie joyeuses comme le « Bal du moulin de la Galette », exposé au musée d'Orsay."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-055-quel-musee-est-situe-a-paris",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel musée est situé à Paris ?",
+    "options": ["Le musée du Prado", "Le British Museum", "Le musée du Louvre", "Le musée de l'Ermitage"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le musée du Louvre se trouve à Paris : c'est le plus grand musée d'art au monde. Le Prado est à Madrid, le British Museum à Londres et l'Ermitage à Saint-Pétersbourg."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-056-quel-monument-historique-se-trouve-sur-une-ile",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel monument historique se trouve sur une île en Normandie ?",
+    "options": ["Le château d'If", "Le Mont-Saint-Michel", "Le fort Boyard", "Notre-Dame de Paris"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le Mont-Saint-Michel, abbaye médiévale bâtie sur un îlot rocheux en Normandie, est l'un des sites les plus visités de France, inscrit au patrimoine mondial de l'UNESCO."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-057-quelle-ville-francaise-fait-partie-des-10-plus",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+    "options": ["Aurillac", "Lyon", "Guéret", "Mende"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Lyon est, avec Paris et Marseille, l'une des plus grandes métropoles françaises. Aurillac, Guéret et Mende sont de petites préfectures de départements ruraux."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-058-quelle-ile-fait-partie-des-antilles-francaises",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle île fait partie des Antilles françaises ?",
+    "options": ["La Guadeloupe", "La Réunion", "La Corse", "Tahiti"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La Guadeloupe et la Martinique sont les Antilles françaises, dans la mer des Caraïbes. La Réunion est dans l'océan Indien, Tahiti dans le Pacifique et la Corse en Méditerranée."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-059-quelle-ile-est-francaise",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle île est française ?",
+    "options": ["La Sicile", "Malte", "La Corse", "La Sardaigne"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La Corse est une île française de Méditerranée, où est né Napoléon Bonaparte. La Sicile et la Sardaigne sont italiennes, Malte est un État indépendant."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-060-quelle-est-la-plus-haute-montagne-de-france",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la plus haute montagne de France ?",
+    "options": ["Le pic du Midi", "Le mont Blanc", "Le puy de Dôme", "La Meije"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le mont Blanc, dans les Alpes, culmine à environ 4 810 mètres : c'est le plus haut sommet de France et d'Europe occidentale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-061-quelle-ile-francaise-est-situee-dans-l-ocean",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle île française est située dans l'océan indien ?",
+    "options": ["La Martinique", "La Corse", "La Réunion", "Saint-Pierre-et-Miquelon"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La Réunion est un département français d'outre-mer situé dans l'océan Indien, près de Maurice et de Madagascar. Mayotte s'y trouve également."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-062-quel-departement-francais-a-une-frontiere-avec-le",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel département français a une frontière avec le Brésil ?",
+    "options": ["La Guyane", "La Guadeloupe", "Mayotte", "La Polynésie française"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La Guyane, département français d'Amérique du Sud, partage plus de 700 km de frontière avec le Brésil — la plus longue frontière terrestre de la France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-063-de-quelle-ville-francaise-decolle-la-fusee-ariane",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "De quelle ville française décolle la fusée Ariane ?",
+    "options": ["Toulouse", "Kourou", "Cayenne", "Bordeaux"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La fusée européenne Ariane décolle du Centre spatial guyanais de Kourou, en Guyane française. Sa proximité de l'équateur en fait un site de lancement idéal."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-064-quelle-mer-ou-ocean-borde-la-france-metropolitaine",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle mer ou océan borde la France métropolitaine ?",
+    "options": ["La mer Noire", "La mer Baltique", "La mer Rouge", "La mer Méditerranée"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La France métropolitaine est bordée par la mer Méditerranée au sud, l'océan Atlantique à l'ouest, la Manche et la mer du Nord au nord."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-065-quelle-ile-est-un-departement-d-outre-mer",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle île est un département d'outre-mer français ?",
+    "options": ["La Corse", "La Martinique", "Les Baléares", "Jersey"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La Martinique est un département et région d'outre-mer (DROM), comme la Guadeloupe, la Guyane, La Réunion et Mayotte. La Corse est une collectivité de métropole, les Baléares sont espagnoles et Jersey britannique."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-066-qu-est-ce-que-la-france-d-outre",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la France d'outre-mer ?",
+    "options": [
+      "Les anciennes colonies devenues indépendantes",
+      "Les pays francophones",
+      "Les territoires français situés hors d'Europe, dans les océans Atlantique, Indien et Pacifique",
+      "Les ambassades françaises à l'étranger"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La France d'outre-mer regroupe les territoires français situés hors du continent européen : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, la Polynésie française, la Nouvelle-Calédonie… Leurs habitants sont des citoyens français."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-067-quelle-est-la-population-approximative-de-la-france",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la population approximative de la France en 2025 ?",
+    "options": ["55 millions d'habitants", "62 millions d'habitants", "68 millions d'habitants", "75 millions d'habitants"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La France compte environ 68 millions d'habitants en 2025 (outre-mer compris), ce qui en fait le deuxième pays le plus peuplé de l'Union européenne après l'Allemagne."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-068-quel-est-le-principal-port-maritime-de-france",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le principal port maritime de France ?",
+    "options": ["Marseille", "Bordeaux", "Nice", "La Rochelle"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Marseille est le premier port maritime de France, sur la Méditerranée. C'est aussi la plus ancienne ville de France, fondée il y a 2 600 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-069-combien-y-a-t-il-de-regions-en",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Combien y a-t-il de régions en France métropolitaine ?",
+    "options": ["22", "13", "18", "10"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Depuis la réforme de 2016, la France métropolitaine compte 13 régions (y compris la Corse). Avec les 5 régions d'outre-mer, la France en compte 18 au total."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-070-quelle-ile-francaise-se-trouve-au-sud-est",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle île française se trouve au sud-est du continent africain ?",
+    "options": ["Les Canaries", "Les Seychelles", "Mayotte", "Madère"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Mayotte, département français depuis 2011, se situe dans l'océan Indien au sud-est de l'Afrique, dans l'archipel des Comores, près de Madagascar. La Réunion se trouve aussi dans cette zone."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-071-quel-est-le-chef-lieu-de-la-region",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+    "options": ["Grenoble", "Clermont-Ferrand", "Saint-Étienne", "Lyon"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Lyon est le chef-lieu de la région Auvergne-Rhône-Alpes, née en 2016 de la fusion de l'Auvergne et de Rhône-Alpes. C'est la troisième ville de France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-072-quel-est-le-chef-lieu-de-la-region",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le chef-lieu de la région Bretagne ?",
+    "options": ["Brest", "Rennes", "Nantes", "Quimper"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Rennes est le chef-lieu de la région Bretagne. Nantes, souvent associée à la Bretagne historique, est aujourd'hui le chef-lieu des Pays de la Loire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-073-quel-est-le-chef-lieu-de-la-region",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+    "options": ["Nice", "Toulon", "Marseille", "Avignon"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Marseille est le chef-lieu de la région Provence-Alpes-Côte d'Azur (PACA). C'est la deuxième ville de France et son premier port maritime."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-074-quel-est-le-101eme-departement-francais-depuis-2011",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le 101ème département français depuis 2011 ?",
+    "options": ["La Polynésie française", "Mayotte", "Saint-Martin", "La Nouvelle-Calédonie"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Mayotte est devenue le 101e département français en 2011, à la suite du référendum de 2009. Située dans l'océan Indien, c'est le département le plus récent."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-075-quelle-region-francaise-est-reputee-pour-ses-stations",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle région française est réputée pour ses stations de ski ?",
+    "options": ["La Bretagne", "Auvergne-Rhône-Alpes", "Les Pays de la Loire", "Le Centre-Val de Loire"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La région Auvergne-Rhône-Alpes concentre la majorité des grandes stations de ski françaises, dans les Alpes (Chamonix, Val d'Isère, Les Trois Vallées…)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-076-quel-fleuve-traverse-paris",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "geographie",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel fleuve traverse Paris ?",
+    "options": ["La Loire", "Le Rhône", "La Garonne", "La Seine"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La Seine traverse Paris avant de se jeter dans la Manche au Havre. Les autres grands fleuves français sont la Loire (le plus long), le Rhône, la Garonne et le Rhin."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]

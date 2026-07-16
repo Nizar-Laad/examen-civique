@@ -1,0 +1,913 @@
+[
+  {
+    "id": "droits_devoirs-001-a-quoi-sert-le-droit-de-greve",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quoi sert le droit de grève ?",
+    "options": [
+      "À cesser collectivement le travail pour défendre des revendications professionnelles",
+      "À quitter définitivement son emploi sans préavis",
+      "À refuser individuellement d'obéir à son employeur",
+      "À manifester uniquement les jours fériés"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le droit de grève permet aux salariés de cesser collectivement le travail pour défendre leurs revendications professionnelles (salaires, conditions de travail…). C'est un droit garanti par la Constitution."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-002-au-nom-de-quoi-l-etat-justifie-t",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+    "options": [
+      "Des convictions personnelles des ministres",
+      "De la protection de l'ordre public et des droits d'autrui",
+      "Des intérêts économiques des entreprises",
+      "De la tradition religieuse du pays"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les libertés ne sont pas absolues : l'État peut les limiter pour protéger l'ordre public, la sécurité et les droits des autres. Toute restriction doit être prévue par la loi et proportionnée."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-003-laquelle-de-ces-citations-est-inscrite-dans-la",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
+    "options": [
+      "« Le travail rend libre »",
+      "« La propriété, c'est le vol »",
+      "« Les hommes naissent et demeurent libres et égaux en droits »",
+      "« L'État, c'est moi »"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'article 1er de la Déclaration des droits de l'homme et du citoyen de 1789 proclame : « Les hommes naissent et demeurent libres et égaux en droits ». C'est un texte fondateur de la République."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-004-l-article-4-de-la-declaration-des-droits",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?",
+    "options": [
+      "On peut tout faire tant que la police ne nous voit pas",
+      "Ma liberté s'arrête là où commence celle des autres",
+      "La liberté est réservée à ceux qui ne commettent jamais d'erreur",
+      "Seul l'État décide de ce qui est permis"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La liberté de chacun est limitée par les droits des autres : je suis libre d'agir tant que je ne nuis pas à autrui. La loi fixe ces limites pour que toutes les libertés puissent coexister."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-005-que-dit-l-article-1er-de-la-constitution",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que dit l'article 1er de la Constitution française ?",
+    "options": [
+      "La France est une monarchie constitutionnelle",
+      "La France est une République indivisible, laïque, démocratique et sociale",
+      "La France est un État fédéral",
+      "La France est une union de régions autonomes"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'article 1er de la Constitution de 1958 affirme : « La France est une République indivisible, laïque, démocratique et sociale. Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion »."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-006-que-garantit-la-liberte-de-la-presse",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que garantit la liberté de la presse ?",
+    "options": [
+      "Le droit des journalistes d'informer et de publier sans censure préalable",
+      "Le droit de publier de fausses informations",
+      "Le monopole de l'État sur l'information",
+      "L'obligation pour les journaux de soutenir le gouvernement"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La liberté de la presse, garantie par la loi de 1881, permet aux journalistes d'informer librement, sans censure préalable de l'État. Elle a des limites : la diffamation et l'injure restent punies."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-007-que-permet-la-liberte-de-circulation",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que permet la liberté de circulation ?",
+    "options": [
+      "Conduire sans permis sur les routes de campagne",
+      "Voyager gratuitement dans les transports en commun",
+      "Se déplacer librement sur le territoire, le quitter et y revenir",
+      "S'installer dans n'importe quel pays sans visa"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La liberté de circulation (ou liberté d'aller et venir) permet à chacun de se déplacer librement sur le territoire français, de le quitter et d'y revenir, dans le respect des lois."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-008-que-signifie-etre-citoyen-d-un-etat",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que signifie être citoyen d'un État ?",
+    "options": [
+      "Habiter sur le territoire de cet État",
+      "Avoir des droits (comme voter) et des devoirs envers cet État",
+      "Payer uniquement des impôts dans cet État",
+      "Travailler pour l'administration de cet État"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Être citoyen, c'est appartenir à une communauté politique : on dispose de droits (voter, être élu, être protégé par la loi) et de devoirs (respecter les lois, payer l'impôt, participer à la défense…)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-009-que-sont-les-droits-fondamentaux",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que sont les droits fondamentaux ?",
+    "options": [
+      "Des privilèges accordés aux fonctionnaires",
+      "Des règles de politesse à respecter en société",
+      "Des avantages fiscaux pour les familles",
+      "Des droits essentiels garantis à toute personne, comme la liberté, l'égalité et la dignité"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Les droits fondamentaux sont les droits essentiels reconnus à toute personne : liberté d'expression, liberté de conscience, égalité devant la loi, droit à la sûreté, respect de la dignité humaine. Ils sont protégés par la Constitution et les traités."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-010-quel-droit-protege-une-personne-contre-une-arrestation",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel droit protège une personne contre une arrestation arbitraire ?",
+    "options": ["Le droit de propriété", "Le droit de grève", "Le droit à la sûreté", "Le droit de vote"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le droit à la sûreté, proclamé par la Déclaration de 1789, protège chacun contre les arrestations et détentions arbitraires : nul ne peut être arrêté ou détenu en dehors des cas prévus par la loi."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-011-quel-est-le-texte-fondateur-etablissant-les-droits",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+    "options": [
+      "La Déclaration des droits de l'homme et du citoyen de 1789",
+      "Le Code de la route",
+      "Le traité de Rome",
+      "Le Code du travail"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La Déclaration des droits de l'homme et du citoyen, adoptée le 26 août 1789, est le texte fondateur qui établit les droits et devoirs des citoyens. Elle a toujours valeur constitutionnelle aujourd'hui."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-012-quel-texte-affirme-que-tous-les-hommes-naissent",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
+    "options": [
+      "Le Code civil",
+      "La Constitution de 1958 uniquement",
+      "Le Code pénal",
+      "La Déclaration des droits de l'homme et du citoyen de 1789"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "C'est l'article 1er de la Déclaration des droits de l'homme et du citoyen de 1789 : « Les hommes naissent et demeurent libres et égaux en droits »."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-013-quelle-situation-est-une-atteinte-a-la-dignite",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle situation est une atteinte à la dignité humaine ?",
+    "options": [
+      "Recevoir une amende pour stationnement interdit",
+      "Forcer une personne à travailler sans salaire et sous la menace",
+      "Être obligé de payer ses impôts",
+      "Devoir respecter un couvre-feu décidé par la loi"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Exploiter une personne, la forcer à travailler sans salaire ou sous la menace (traite des êtres humains, esclavage moderne) est une atteinte grave à la dignité humaine, sévèrement punie par la loi."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-014-qu-est-ce-que-la-liberte-d-expression",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la liberté d'expression ?",
+    "options": [
+      "Le droit de dire tout ce que l'on veut sans aucune limite",
+      "Le droit d'exprimer ses opinions, dans les limites fixées par la loi",
+      "Un droit réservé aux journalistes et aux élus",
+      "Le droit d'insulter ceux qui pensent différemment"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La liberté d'expression permet à chacun d'exprimer ses opinions, oralement, par écrit ou en ligne. Elle n'est pas absolue : l'injure, la diffamation et l'incitation à la haine sont interdites par la loi."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-015-suite-a-une-interpellation-par-la-police-il",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Suite à une interpellation par la police, il est possible de :",
+    "options": [
+      "Demander l'assistance d'un avocat",
+      "Refuser de décliner son identité",
+      "Quitter le commissariat à tout moment",
+      "Exiger la présence d'un journaliste"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Toute personne interpellée et placée en garde à vue a des droits : être assistée d'un avocat, être informée des faits reprochés, prévenir un proche et être examinée par un médecin."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-016-tous-les-citoyens-francais-ont-ils-une-religion",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Tous les citoyens français ont-ils une religion ?",
+    "options": [
+      "Oui, la religion est obligatoire en France",
+      "Oui, mais ils peuvent la choisir librement",
+      "Non, chacun est libre de croire ou de ne pas croire",
+      "Non, la religion est interdite aux citoyens français"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La liberté de conscience garantit à chacun le droit d'avoir une religion, d'en changer ou de n'en avoir aucune. Certains citoyens sont croyants, d'autres athées ou agnostiques — tous ont les mêmes droits."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-017-a-quel-age-est-la-majorite-numerique-en",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quel âge est la majorité numérique en France ?",
+    "options": ["13 ans", "15 ans", "16 ans", "18 ans"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La majorité numérique est fixée à 15 ans en France : c'est l'âge à partir duquel un mineur peut s'inscrire seul sur un réseau social et consentir au traitement de ses données personnelles. Avant, l'accord des parents est requis."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-018-dans-lequel-de-ces-endroits-est-on-autorise",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans lequel de ces endroits est-on autorisé à fumer ?",
+    "options": [
+      "Dans un restaurant",
+      "Dans la cour d'une école",
+      "Dans la rue",
+      "Dans une gare, à l'intérieur"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Fumer est interdit dans tous les lieux publics fermés (restaurants, gares, bureaux) et dans les enceintes scolaires. Dans la rue, espace ouvert, fumer reste autorisé sauf zones spécifiques (abords d'écoles, parcs dans certaines villes)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-019-en-france-la-conduite-sans-permis-d-une",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En France, la conduite sans permis d'une moto est :",
+    "options": [
+      "Tolérée en dehors des villes",
+      "Autorisée à partir de 16 ans",
+      "Autorisée sur les routes privées uniquement, sinon c'est un délit",
+      "Un délit puni par la loi"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Conduire une moto sans le permis correspondant est un délit puni d'amende, et le véhicule peut être confisqué. Le permis atteste que le conducteur connaît les règles et sait maîtriser son véhicule."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-020-en-quoi-consiste-le-devoir-de-solidarite",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quoi consiste le devoir de solidarité ?",
+    "options": [
+      "Contribuer, notamment par l'impôt et les cotisations, à aider les plus fragiles",
+      "Donner obligatoirement de l'argent aux associations",
+      "Héberger gratuitement les membres de sa famille",
+      "Voter pour le même candidat que ses voisins"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La solidarité est un devoir du citoyen : chacun contribue selon ses moyens, par l'impôt et les cotisations sociales, au financement de la protection de tous (santé, chômage, retraite). Elle inclut aussi le devoir de porter secours."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-021-est-ce-legal-d-etre-marie-a-plusieurs",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
+    "options": [
+      "Oui, si toutes les personnes sont d'accord",
+      "Non, la polygamie est interdite en France",
+      "Oui, si le mariage a été célébré à l'étranger",
+      "Oui, pour des motifs religieux"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La polygamie est interdite en France : on ne peut être marié qu'à une seule personne à la fois. La bigamie est un délit pénal, et la polygamie fait obstacle à l'acquisition de la nationalité française."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-022-est-ce-obligatoire-de-declarer-ses-impots-chaque",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
+    "options": [
+      "Non, seulement la première année d'installation",
+      "Non, uniquement si l'administration le demande",
+      "Oui, la déclaration annuelle des revenus est obligatoire",
+      "Oui, mais seulement pour les personnes imposables"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La déclaration de revenus doit être faite chaque année par toute personne résidant en France, même non imposable. Elle permet de calculer l'impôt et d'ouvrir certains droits (aides, quotient familial)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-023-est-il-obligatoire-de-porter-secours-a-une",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Est-il obligatoire de porter secours à une personne en danger ?",
+    "options": [
+      "Non, c'est un choix personnel",
+      "Oui, mais uniquement pour les médecins et pompiers",
+      "Non, sauf si la personne est un proche",
+      "Oui, la non-assistance à personne en danger est punie par la loi"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La loi oblige chacun à porter secours à une personne en danger, au minimum en alertant les secours (15, 18, 112), dès lors qu'on peut agir sans se mettre soi-même en danger. La non-assistance est un délit."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-024-etre-jure-d-assises-est",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Être juré d'assises est :",
+    "options": [
+      "Un devoir civique auquel on ne peut se soustraire sans motif grave",
+      "Une activité bénévole que l'on peut refuser librement",
+      "Un métier rémunéré accessible sur concours",
+      "Réservé aux personnes ayant fait des études de droit"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Les jurés d'assises sont des citoyens tirés au sort sur les listes électorales pour juger les crimes aux côtés des magistrats. C'est un devoir civique : on ne peut refuser que pour un motif grave reconnu par la cour."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-025-la-vente-d-alcool-en-france-est-interdite",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "La vente d'alcool en France est interdite aux personnes de moins de :",
+    "options": ["21 ans", "16 ans", "18 ans", "15 ans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La vente et l'offre d'alcool sont interdites aux mineurs, c'est-à-dire aux personnes de moins de 18 ans. Le commerçant peut exiger une preuve de majorité."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-026-le-non-respect-du-code-de-la-route",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Le non-respect du code de la route est :",
+    "options": [
+      "Sans conséquence si personne n'est blessé",
+      "Une infraction punie par la loi (amende, retrait de points, voire délit)",
+      "Toléré pour les conducteurs expérimentés",
+      "Puni uniquement en cas d'accident"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Ne pas respecter le code de la route est une infraction, même sans accident : amende, retrait de points, suspension du permis, et pour les cas graves (alcool, grande vitesse) un délit passible de prison."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-027-lequel-de-ces-crimes-ou-delits-peut-entrainer",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?",
+    "options": [
+      "Un excès de vitesse",
+      "Un stationnement gênant",
+      "La fraude électorale",
+      "Le tapage nocturne"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Pour des infractions graves comme la fraude électorale ou la corruption, le juge peut prononcer la privation des droits civiques : la personne perd temporairement le droit de voter et d'être élue. Les petites infractions n'entraînent pas cette peine."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-028-pour-obtenir-une-carte-d-identite-il-faut",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "nationalite",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Pour obtenir une carte d'identité, il faut :",
+    "options": [
+      "Payer un impôt spécifique",
+      "Être de nationalité française et en faire la demande avec des justificatifs",
+      "Avoir plus de 18 ans",
+      "Avoir un emploi stable"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La carte nationale d'identité est délivrée aux personnes de nationalité française, quel que soit leur âge, sur demande en mairie avec des justificatifs (état civil, domicile, photo). Elle est gratuite en première demande."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-029-pour-quel-motif-peut-on-limiter-la-liberte",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Pour quel motif peut-on limiter la liberté d'expression ?",
+    "options": [
+      "Pour protéger les personnes contre l'injure, la diffamation et l'incitation à la haine",
+      "Pour empêcher la critique du gouvernement",
+      "Pour interdire les opinions minoritaires",
+      "Pour protéger la réputation des entreprises contre toute critique"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La liberté d'expression ne peut être limitée que par la loi et pour des motifs précis : injure, diffamation, incitation à la haine ou à la violence, apologie du terrorisme. Critiquer le gouvernement ou exprimer une opinion minoritaire reste totalement libre."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-030-que-doit-faire-un-citoyen-s-il-est",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
+    "options": [
+      "Il peut refuser par simple courrier",
+      "Il doit se présenter : c'est un devoir civique",
+      "Il doit payer une taxe pour être remplacé",
+      "Il peut envoyer un membre de sa famille à sa place"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Un citoyen tiré au sort comme juré doit se présenter au procès : c'est un devoir civique. Seul un motif grave (santé, obligation familiale ou professionnelle impérieuse) reconnu par la cour permet d'en être dispensé."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-031-quel-est-l-age-de-la-majorite-civile",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est l'âge de la majorité civile en France ?",
+    "options": ["16 ans", "21 ans", "18 ans", "20 ans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La majorité civile est fixée à 18 ans depuis 1974. À cet âge, on devient pleinement responsable de ses actes et on acquiert le droit de vote."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-032-quel-est-l-un-des-devoirs-principaux-d",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est l'un des devoirs principaux d'un citoyen français ?",
+    "options": [
+      "Appartenir à un parti politique",
+      "Respecter les lois de la République",
+      "Assister aux cérémonies du 14 juillet",
+      "Travailler dans le service public"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le premier devoir du citoyen est de respecter les lois. S'y ajoutent notamment payer l'impôt, participer à la justice (juré) et contribuer à la défense du pays. Adhérer à un parti ou assister aux cérémonies reste libre."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-033-quelle-est-l-infraction-la-plus-grave",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est l'infraction la plus grave ?",
+    "options": ["La contravention", "Le délit", "Le crime", "L'amende forfaitaire"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les infractions sont classées en trois catégories, de la moins grave à la plus grave : contravention (amende), délit (tribunal correctionnel), crime (cour d'assises — meurtre, viol…). L'amende n'est pas une infraction mais une sanction."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-034-qu-est-ce-que-la-citoyennete-numerique",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la citoyenneté numérique ?",
+    "options": [
+      "Le droit d'avoir un ordinateur",
+      "Un passeport électronique pour voyager",
+      "L'obligation de posséder une adresse e-mail",
+      "Se comporter en ligne de façon responsable, en respectant la loi et les autres"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La citoyenneté numérique désigne l'exercice de ses droits et devoirs sur internet : s'exprimer librement mais sans injurier ni harceler, respecter les données des autres et vérifier l'information avant de la partager."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-035-qu-est-ce-que-le-devoir-de-memoire",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que le devoir de mémoire ?",
+    "options": [
+      "L'obligation d'apprendre l'histoire de France par cœur",
+      "Se souvenir des événements tragiques de l'histoire pour éviter qu'ils se reproduisent",
+      "Conserver les archives familiales",
+      "Célébrer uniquement les victoires militaires"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le devoir de mémoire consiste à entretenir le souvenir des événements tragiques de l'histoire (Shoah, esclavage, guerres) et de leurs victimes, pour transmettre les leçons du passé et empêcher leur répétition."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "droits_devoirs-036-une-personne-est-privee-de-ses-droits-civils",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,...",
+    "options": [
+      "elle ne peut plus travailler",
+      "elle ne peut plus se marier",
+      "elle ne peut plus voter ni être élue",
+      "elle ne peut plus voyager à l'étranger"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La privation des droits civiques retire temporairement le droit de voter, d'être élu et d'exercer certaines fonctions publiques. Elle ne prive pas la personne de ses autres droits : travailler, se marier ou voyager restent possibles."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]

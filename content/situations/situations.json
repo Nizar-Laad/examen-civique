@@ -1,0 +1,794 @@
+[
+  {
+    "id": "situation-001-collegue-refuse-de-serrer-la-main-des-femmes",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "egalite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Dans votre entreprise, un collègue refuse de travailler en binôme avec une femme et demande à ne collaborer qu'avec des hommes. Que dit le droit français ?",
+    "options": [
+      "L'employeur doit organiser les équipes pour respecter sa demande",
+      "Sa demande est acceptable si elle est motivée par ses convictions religieuses",
+      "Refuser de travailler avec une personne en raison de son sexe est une discrimination interdite",
+      "Il peut refuser tant qu'il reste poli"
+    ],
+    "correctIndex": 2,
+    "principle": "egalite_hommes_femmes",
+    "explanation": {
+      "fr": "Principe testé : l'égalité entre les femmes et les hommes. Refuser de collaborer avec une personne en raison de son sexe est une discrimination interdite par le Code du travail, même au nom de convictions personnelles ou religieuses : les convictions ne permettent jamais de déroger à l'égalité. L'employeur qui céderait à cette demande se rendrait lui-même coupable de discrimination, et la politesse ne change rien au caractère illégal du refus."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-002-temoin-d-un-malaise-dans-la-rue",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Dans la rue, une personne s'effondre devant vous et ne répond plus. Vous êtes pressé(e) et d'autres passants sont présents. Que devez-vous faire ?",
+    "options": [
+      "Continuer votre chemin, les autres passants s'en occuperont",
+      "Alerter les secours (15, 18 ou 112) et rester auprès de la personne si possible",
+      "Filmer la scène pour témoigner ensuite",
+      "Attendre que la personne se relève seule"
+    ],
+    "correctIndex": 1,
+    "principle": "secours_a_personne_en_danger",
+    "explanation": {
+      "fr": "Principe testé : l'obligation de porter secours à une personne en danger. La loi punit la non-assistance : chacun doit au minimum alerter les secours (15 SAMU, 18 pompiers, 112) dès lors qu'il peut le faire sans risque. Passer son chemin, filmer ou attendre expose la victime et constitue une faute pénale — la présence d'autres passants ne vous en dispense pas."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-003-agent-de-mairie-porte-un-signe-religieux",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous venez d'être recruté(e) comme agent d'accueil dans une mairie. Pouvez-vous porter un signe religieux visible pendant votre service ?",
+    "options": [
+      "Oui, c'est une liberté personnelle garantie par la Constitution",
+      "Oui, si les usagers ne s'en plaignent pas",
+      "Non, sauf autorisation écrite du maire",
+      "Non, les agents du service public sont soumis à une stricte neutralité"
+    ],
+    "correctIndex": 3,
+    "principle": "service_public_neutre",
+    "explanation": {
+      "fr": "Principe testé : la neutralité du service public, qui découle de la laïcité. Les agents publics représentent l'État ou la collectivité : pendant leur service, ils ne peuvent manifester leurs convictions religieuses ou politiques, notamment par un signe visible. Ce n'est ni une question de plainte des usagers ni d'autorisation du maire — la neutralité s'impose à tous les agents. Les usagers, eux, restent libres de leurs tenues dans le respect de la loi."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-004-dispense-de-cours-pour-motif-religieux",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Un parent demande que sa fille soit dispensée des cours de sciences et de sport de l'école publique, car certains contenus sont contraires à ses convictions religieuses. Que prévoit la loi ?",
+    "options": [
+      "L'école doit accorder la dispense au nom de la liberté religieuse",
+      "Aucune dispense : les enseignements obligatoires s'imposent à tous les élèves",
+      "La dispense est possible si un autre établissement l'accepte",
+      "L'élève peut choisir elle-même les cours qu'elle suit"
+    ],
+    "correctIndex": 1,
+    "principle": "laicite",
+    "explanation": {
+      "fr": "Principe testé : la laïcité à l'école. Les programmes et enseignements obligatoires s'imposent à tous les élèves : aucune conviction religieuse ne permet de refuser un cours (sciences, sport, musique…). Accorder la dispense ou laisser l'élève choisir remettrait en cause l'égalité entre élèves et la mission de l'école ; changer d'établissement ne change pas la règle, identique dans toute l'école publique."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-005-patient-refuse-medecin-femme",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "sante_protection_sociale",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "À l'hôpital public, un homme refuse que son épouse soit examinée par un médecin homme et exige une femme médecin. Que prévoient les règles du service public hospitalier ?",
+    "options": [
+      "L'hôpital doit satisfaire sa demande au nom de la liberté religieuse",
+      "L'épouse sera soignée par le médecin de service : on ne peut pas choisir son soignant pour un motif discriminatoire",
+      "Le couple peut refuser les soins et exiger un autre hôpital gratuit",
+      "Le mari peut décider des soins à la place de son épouse"
+    ],
+    "correctIndex": 1,
+    "principle": "laicite",
+    "explanation": {
+      "fr": "Principes testés : la laïcité et l'égalité. À l'hôpital public, les patients sont soignés par l'équipe de service : récuser un soignant en raison de son sexe est discriminatoire et peut retarder les soins. Par ailleurs, une femme majeure décide seule de ses soins — son mari ne peut ni décider à sa place, ni imposer ses convictions au service public."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-006-tracts-religieux-a-l-ecole",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Votre fils lycéen veut distribuer des tracts invitant ses camarades à rejoindre sa religion, dans la cour de son lycée public. Que devez-vous lui expliquer ?",
+    "options": [
+      "Il peut le faire : c'est sa liberté d'expression",
+      "Il peut le faire uniquement pendant la récréation",
+      "Le prosélytisme est interdit dans les établissements scolaires publics",
+      "Il doit d'abord demander l'accord des parents d'élèves"
+    ],
+    "correctIndex": 2,
+    "principle": "laicite",
+    "explanation": {
+      "fr": "Principe testé : la laïcité à l'école publique. L'école doit rester un lieu neutre où aucun élève ne subit de pression religieuse : le prosélytisme (chercher à convertir) y est interdit, à tout moment de la journée. La liberté d'expression ne couvre pas cette pratique dans l'enceinte scolaire, et l'accord de parents n'y change rien — chacun reste libre de croire, en dehors de toute pression."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-007-menu-cantine-scolaire",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous inscrivez votre enfant à la cantine de l'école publique et souhaitez qu'il ne mange pas certains aliments pour un motif religieux. Que pouvez-vous faire ?",
+    "options": [
+      "Exiger un menu confessionnel : la cantine est obligée de le fournir",
+      "Demander s'il existe un menu de substitution, sans pouvoir exiger un menu religieux",
+      "Demander que tous les menus de l'école soient adaptés à votre religion",
+      "Retirer l'enfant de l'école publique, seule solution légale"
+    ],
+    "correctIndex": 1,
+    "principle": "laicite",
+    "explanation": {
+      "fr": "Principe testé : la laïcité dans les services publics. Beaucoup de cantines proposent volontairement des menus de substitution (sans porc, végétarien), mais ce n'est pas une obligation légale : un service public laïque n'a pas à fournir de menus confessionnels. Exiger d'adapter les menus de tous, ou penser que seule la déscolarisation est possible, méconnaît l'équilibre : l'enfant peut ne pas manger un plat, et la famille s'organise avec l'école."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-008-voisin-change-de-religion",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Un ami vous confie qu'il a décidé de quitter sa religion. Sa famille menace de le « ramener dans le droit chemin » par la contrainte. Que dit le droit français ?",
+    "options": [
+      "La religion est une affaire familiale : la famille peut décider",
+      "Il doit déclarer son changement de religion à la préfecture",
+      "Chacun est libre de changer de religion ou de ne plus croire ; les menaces et contraintes sont punies par la loi",
+      "Il ne peut changer de religion qu'avec l'accord d'un juge"
+    ],
+    "correctIndex": 2,
+    "principle": "liberte_de_conscience",
+    "explanation": {
+      "fr": "Principe testé : la liberté de conscience. En France, chacun choisit librement sa religion, peut en changer ou ne plus croire — c'est un choix strictement personnel qui ne se déclare à aucune administration et ne dépend d'aucun juge ni de la famille. Menacer ou contraindre quelqu'un pour ses convictions est puni par la loi ; la victime peut porter plainte."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-009-collegue-athee-moque",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Au travail, des collègues se moquent régulièrement d'un salarié parce qu'il est athée et ne participe à aucune fête religieuse. Quelle est la situation au regard du droit ?",
+    "options": [
+      "Ne pas croire est un choix protégé : ces moqueries répétées peuvent constituer du harcèlement",
+      "L'athéisme n'étant pas une religion, il n'est pas protégé",
+      "Les moqueries sont tolérées si elles restent entre collègues",
+      "Le salarié doit s'adapter à la culture de l'entreprise"
+    ],
+    "correctIndex": 0,
+    "principle": "liberte_de_conscience",
+    "explanation": {
+      "fr": "Principe testé : la liberté de conscience, qui protège autant le droit de ne pas croire que celui de croire. Des moqueries répétées visant les convictions d'un salarié peuvent constituer un harcèlement moral et une discrimination, punis par la loi. L'athéisme est protégé au même titre que toute conviction, l'humour répété aux dépens d'une personne n'est pas anodin, et personne n'a à « s'adapter » en renonçant à ses convictions."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-010-religion-imposee-a-un-majeur",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Une jeune femme majeure ne souhaite plus pratiquer la religion de ses parents. Ceux-ci veulent l'obliger à poursuivre la pratique et à épouser religieusement un homme qu'ils ont choisi. Que dit la loi ?",
+    "options": [
+      "Les parents gardent autorité sur leurs enfants, même majeurs",
+      "Majeure, elle décide seule de ses convictions et de son mariage ; le mariage forcé est un délit",
+      "Elle doit obtenir l'émancipation d'un juge pour refuser",
+      "Elle peut refuser la religion mais pas le mariage choisi par la famille"
+    ],
+    "correctIndex": 1,
+    "principle": "liberte_de_conscience",
+    "explanation": {
+      "fr": "Principes testés : la liberté de conscience et la liberté matrimoniale. À sa majorité, une personne décide seule de ses convictions et de sa vie : l'autorité parentale cesse à 18 ans, aucune démarche judiciaire n'est nécessaire pour être libre. Le mariage exige le consentement libre des deux époux — le mariage forcé est un délit pénal, et forcer une pratique religieuse viole la liberté de conscience."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-011-employeur-demande-la-religion",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Lors d'un entretien d'embauche, le recruteur vous demande quelle est votre religion et si vous priez pendant la journée. Comment réagir ?",
+    "options": [
+      "Répondre honnêtement : le recruteur a le droit de savoir",
+      "Vous n'avez pas à répondre : cette question est discriminatoire et interdite",
+      "Répondre uniquement si le poste est dans le service public",
+      "Donner une fausse réponse est la seule option légale"
+    ],
+    "correctIndex": 1,
+    "principle": "liberte_de_conscience",
+    "explanation": {
+      "fr": "Principe testé : la liberté de conscience et la non-discrimination à l'embauche. Un recruteur ne peut poser que des questions liées au poste : la religion relève de la vie privée, et fonder un recrutement dessus est une discrimination punie par la loi. Vous pouvez refuser de répondre sans que cela vous soit reproché — pas besoin de mentir, et la règle vaut pour le privé comme pour le public."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-012-salaire-inferieur-pour-une-femme",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous découvrez qu'une collègue, à poste, ancienneté et compétences identiques aux vôtres, est payée nettement moins parce que « c'est une femme, son mari gagne déjà bien ». Qu'en dit le droit ?",
+    "options": [
+      "L'employeur fixe librement les salaires de chacun",
+      "C'est légal si le contrat de travail a été signé",
+      "L'écart est acceptable si la différence reste faible",
+      "C'est une discrimination illégale : à travail égal, salaire égal ; elle peut saisir le conseil de prud'hommes"
+    ],
+    "correctIndex": 3,
+    "principle": "egalite_hommes_femmes",
+    "explanation": {
+      "fr": "Principe testé : l'égalité entre les femmes et les hommes. « À travail égal, salaire égal » est une obligation légale : payer moins une femme à poste et compétences identiques est une discrimination, quel que soit le montant de l'écart, la situation de son conjoint, ou ce que dit le contrat signé — un contrat ne peut pas déroger à la loi. La salariée peut saisir le conseil de prud'hommes et le Défenseur des droits."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-013-etudes-d-ingenieure-pour-une-fille",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Votre fille excelle en mathématiques et veut devenir ingénieure. Un proche affirme que « ce n'est pas un métier pour les filles » et qu'elle devrait choisir autre chose. Que prévoit la République ?",
+    "options": [
+      "Toutes les filières d'études et tous les métiers sont ouverts aux femmes comme aux hommes",
+      "Certaines écoles d'ingénieurs peuvent refuser les filles",
+      "Le choix des études appartient aux parents",
+      "Elle devra obtenir une dérogation spéciale"
+    ],
+    "correctIndex": 0,
+    "principle": "egalite_hommes_femmes",
+    "explanation": {
+      "fr": "Principe testé : l'égalité entre les femmes et les hommes. Toutes les formations et tous les métiers sont ouverts sans distinction de sexe : aucune école ne peut refuser une candidate parce que c'est une fille, et aucune dérogation n'est nécessaire. L'orientation appartient à l'élève (accompagnée de sa famille), pas imposée par elle — les stéréotypes de genre n'ont aucune valeur juridique."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-014-mari-interdit-de-travailler",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Une voisine vous confie que son mari lui interdit de travailler et d'ouvrir un compte bancaire à son nom. Que dit le droit français ?",
+    "options": [
+      "Le chef de famille peut prendre ces décisions",
+      "Elle peut travailler et ouvrir un compte librement : l'autorisation du mari n'existe plus depuis 1965",
+      "Elle doit obtenir un accord notarié de son époux",
+      "Cela dépend du régime de leur mariage"
+    ],
+    "correctIndex": 1,
+    "principle": "egalite_hommes_femmes",
+    "explanation": {
+      "fr": "Principe testé : l'égalité entre les femmes et les hommes dans le couple. Depuis 1965, une femme mariée travaille et ouvre un compte bancaire sans l'autorisation de son mari ; la notion de « chef de famille » a disparu du droit en 1970. Aucun régime matrimonial ni acte notarié ne peut rétablir cette tutelle — l'interdire par la contrainte peut relever des violences psychologiques, punies par la loi."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-015-travail-au-noir-propose",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Un employeur vous propose un emploi payé en liquide, « sans papiers, sans charges, ça arrange tout le monde ». Que devez-vous faire ?",
+    "options": [
+      "Accepter : c'est courant et sans risque pour le salarié",
+      "Accepter temporairement, le temps de trouver mieux",
+      "Refuser : le travail dissimulé est illégal et vous prive de tous vos droits sociaux",
+      "Accepter si le salaire est au moins égal au SMIC"
+    ],
+    "correctIndex": 2,
+    "principle": "respect_de_la_loi",
+    "explanation": {
+      "fr": "Principe testé : le respect de la loi. Le travail dissimulé est un délit pour l'employeur, et il prive le salarié de toute protection : pas de retraite, pas d'assurance chômage, pas de couverture en cas d'accident du travail. L'accepter « temporairement » ou au niveau du SMIC ne change rien à l'illégalité ni aux risques — il faut refuser et exiger une déclaration ou signaler la situation à l'inspection du travail."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-016-conduite-apres-alcool",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "devoirs",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Après une fête, un ami qui a bu plusieurs verres d'alcool veut reprendre sa voiture pour rentrer, « il n'habite pas loin ». Quelle est la bonne attitude ?",
+    "options": [
+      "Le laisser conduire : il est majeur et responsable",
+      "L'empêcher de conduire : conduire sous l'emprise de l'alcool est une infraction qui met des vies en danger",
+      "Le laisser conduire s'il roule lentement",
+      "L'accompagner pour le surveiller pendant qu'il conduit"
+    ],
+    "correctIndex": 1,
+    "principle": "respect_de_la_loi",
+    "explanation": {
+      "fr": "Principe testé : le respect de la loi et la protection de la vie d'autrui. Conduire au-dessus du taux légal d'alcool est une infraction grave (jusqu'au délit), responsable de nombreux morts sur les routes. Ni la courte distance, ni la lenteur, ni la présence d'un passager ne réduisent le danger ou l'illégalité — la bonne attitude est d'empêcher la conduite : taxi, transports, raccompagnement par une personne sobre."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-017-commercant-refuse-un-client",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Dans un magasin, vous voyez le gérant refuser de servir un client en raison de sa couleur de peau, en lui demandant de sortir. Que dit la loi ?",
+    "options": [
+      "Un commerçant est libre de choisir ses clients",
+      "C'est regrettable mais légal dans un commerce privé",
+      "Le refus de vente fondé sur l'origine est un délit de discrimination ; il peut être signalé et poursuivi",
+      "Seul le client concerné peut réagir"
+    ],
+    "correctIndex": 2,
+    "principle": "respect_de_la_loi",
+    "explanation": {
+      "fr": "Principes testés : le respect de la loi et l'égalité. Refuser de servir une personne en raison de son origine ou de sa couleur de peau est un délit de discrimination puni par le Code pénal — un commerce privé reste soumis à la loi. Les témoins peuvent aussi agir : témoigner, signaler au Défenseur des droits ou aux forces de l'ordre. La « liberté du commerçant » ne couvre jamais la discrimination."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-018-amende-jugee-injuste",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "justice",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous recevez une amende de stationnement que vous estimez injustifiée. Quelle est la démarche conforme au droit ?",
+    "options": [
+      "L'ignorer : une amende injuste n'a pas à être payée",
+      "La contester dans les délais par le recours prévu, et vous conformer à la décision finale",
+      "Payer la moitié en signe de désaccord",
+      "Retourner l'amende à la mairie avec une lettre de colère"
+    ],
+    "correctIndex": 1,
+    "principle": "respect_de_la_loi",
+    "explanation": {
+      "fr": "Principe testé : le respect de la loi et des voies de recours. Dans un État de droit, on ne se fait pas justice soi-même : une décision jugée injuste se conteste par le recours légal prévu (en ligne ou par courrier, dans les délais). Ignorer l'amende entraîne des majorations, et un paiement partiel ou une lettre de colère n'ont aucune valeur juridique — c'est le recours qui protège vos droits."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-019-agent-caf-fait-du-proselytisme",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "laicite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Au guichet d'un service public, l'agent qui traite votre dossier vous recommande avec insistance de vous tourner vers sa religion « pour régler vos problèmes ». Est-ce normal ?",
+    "options": [
+      "Oui, l'agent exprime librement ses convictions",
+      "Oui, s'il traite quand même votre dossier correctement",
+      "Non, mais vous ne pouvez rien faire",
+      "Non : l'agent viole son obligation de neutralité ; vous pouvez le signaler à son administration"
+    ],
+    "correctIndex": 3,
+    "principle": "service_public_neutre",
+    "explanation": {
+      "fr": "Principe testé : la neutralité du service public. Un agent public ne doit manifester aucune conviction religieuse ou politique dans l'exercice de ses fonctions — encore moins faire du prosélytisme envers les usagers. Que le dossier soit bien traité ne change rien au manquement, et l'usager n'est pas démuni : il peut signaler les faits à la hiérarchie de l'agent ou au Défenseur des droits."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-020-enseignant-affiche-ses-opinions-politiques",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "L'enseignant de votre enfant, dans une école publique, fait campagne en classe pour un candidat aux élections et distribue des autocollants du parti. Est-ce autorisé ?",
+    "options": [
+      "Oui, la liberté d'opinion des enseignants le permet",
+      "Non : en classe, l'enseignant est tenu à la neutralité politique comme religieuse",
+      "Oui, si le directeur de l'école est d'accord",
+      "Oui, en dehors des heures d'examen"
+    ],
+    "correctIndex": 1,
+    "principle": "service_public_neutre",
+    "explanation": {
+      "fr": "Principe testé : la neutralité du service public d'éducation. Devant les élèves, l'enseignant représente l'école de la République : il ne peut pas faire de propagande politique ou religieuse, quelle que soit l'heure et sans que le directeur puisse l'y autoriser. Comme tout citoyen, il garde ses opinions et sa liberté d'expression — mais en dehors de sa classe et de sa fonction."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-021-badge-politique-en-service",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous êtes embauché(e) comme aide-soignant(e) dans un hôpital public. Militant(e) engagé(e), vous souhaitez porter sur votre blouse un badge de votre parti. Est-ce possible ?",
+    "options": [
+      "Oui, tant que vous ne parlez pas de politique aux patients",
+      "Oui, un badge discret est toléré",
+      "Non : les agents du service public sont neutres pendant le service, y compris dans leur tenue",
+      "Oui, seulement pendant les campagnes électorales"
+    ],
+    "correctIndex": 2,
+    "principle": "service_public_neutre",
+    "explanation": {
+      "fr": "Principe testé : la neutralité du service public. Pendant le service, un agent hospitalier public ne peut manifester ses convictions politiques ou religieuses, même par un simple badge « discret » : les patients doivent être soignés par un service impartial. En dehors du service, vous restez libre de militer — la neutralité s'applique à la fonction, pas à la personne."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-022-premier-sur-un-accident",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Vous êtes le premier témoin d'un accident de la route : un conducteur est blessé dans son véhicule. Que devez-vous faire en priorité ?",
+    "options": [
+      "Sécuriser les lieux, alerter le 112 et rester auprès du blessé en suivant les consignes",
+      "Sortir immédiatement le blessé du véhicule",
+      "Prendre des photos pour l'assurance avant tout",
+      "Klaxonner pour prévenir les autres et poursuivre votre route"
+    ],
+    "correctIndex": 0,
+    "principle": "secours_a_personne_en_danger",
+    "explanation": {
+      "fr": "Principe testé : l'obligation de porter secours. La conduite à tenir est : protéger (baliser, éviter le suraccident), alerter (112, 15 ou 18), secourir en suivant les consignes des secours. Déplacer un blessé sans nécessité peut aggraver ses blessures ; photographier d'abord ou repartir sans alerter constitue une non-assistance à personne en danger, punie par la loi."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-023-voisine-agee-sans-nouvelles",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Votre voisine âgée, qui vit seule, ne répond plus depuis trois jours : volets fermés, courrier qui déborde, en pleine canicule. Que faites-vous ?",
+    "options": [
+      "Attendre son retour, elle est peut-être partie en vacances",
+      "Alerter : sonner, prévenir la famille ou le gardien, et appeler les secours (18 ou 112) en cas de doute sérieux",
+      "Forcer sa porte vous-même immédiatement",
+      "Laisser un mot dans sa boîte aux lettres"
+    ],
+    "correctIndex": 1,
+    "principle": "secours_a_personne_en_danger",
+    "explanation": {
+      "fr": "Principes testés : le secours à personne en danger et la fraternité. Face à un faisceau d'indices inquiétants (canicule, isolement, absence de réponse), il faut alerter : proches, gardien, mairie, et les secours en cas de doute sérieux — les pompiers sont habilités à ouvrir la porte. Attendre ou laisser un mot peut coûter une vie ; forcer la porte soi-même est dangereux et inutile quand les secours peuvent intervenir légalement."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-024-malaise-cardiaque-au-bureau",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Au bureau, un collègue s'effondre, inconscient et ne respire plus normalement. Un défibrillateur (DAE) est affiché dans le couloir. Que faites-vous ?",
+    "options": [
+      "Attendre l'arrivée d'un secouriste diplômé, seul habilité à agir",
+      "Lui donner à boire pour le réanimer",
+      "Appeler le 15, commencer le massage cardiaque et envoyer chercher le défibrillateur",
+      "Le transporter vous-même à l'hôpital en voiture"
+    ],
+    "correctIndex": 2,
+    "principle": "secours_a_personne_en_danger",
+    "explanation": {
+      "fr": "Principe testé : le secours à personne en danger. Face à un arrêt cardiaque, chaque minute compte : alerter le 15, masser, défibriller. Le DAE est conçu pour être utilisé par tout citoyen, pas seulement les secouristes, et la loi protège le sauveteur bénévole. Attendre, faire boire un inconscient (risque d'étouffement) ou improviser un transport ferait perdre les minutes qui sauvent."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-025-sans-abri-en-grand-froid",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "fiscalite_solidarite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Par une nuit de grand froid, vous croisez une personne sans-abri allongée, tremblante et confuse. Quel réflexe est conforme aux valeurs de la République ?",
+    "options": [
+      "Appeler le 115 (Samu social) — et le 15 si son état paraît grave",
+      "Passer votre chemin : des associations s'en chargent",
+      "Lui donner une pièce et continuer",
+      "Prévenir la police pour la faire déplacer"
+    ],
+    "correctIndex": 0,
+    "principle": "fraternite_solidarite",
+    "explanation": {
+      "fr": "Principes testés : la fraternité et le secours. Le 115 est le numéro d'urgence sociale : il déclenche une maraude et un hébergement d'urgence ; si la personne semble en danger vital (hypothermie, confusion), le 15 s'impose. S'en remettre aux associations sans alerter, donner une pièce ou demander un « déplacement » ne protège pas une personne en danger — la fraternité, devise de la République, se traduit ici par l'alerte."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-026-cotisations-jamais-malade",
+    "theme": "Principes et valeurs de la République",
+    "themeKey": "principes",
+    "subTheme": "fiscalite_solidarite",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Un collègue s'agace : « Je ne suis jamais malade, je devrais pouvoir arrêter de payer les cotisations sociales et l'assurance maladie. » Que lui répondre ?",
+    "options": [
+      "Il a raison : chacun devrait payer selon son utilisation",
+      "Les cotisations financent la solidarité nationale : chacun contribue selon ses moyens et est protégé selon ses besoins",
+      "Il peut demander une exonération s'il fournit un certificat de bonne santé",
+      "Les cotisations sont facultatives après 10 ans sans maladie"
+    ],
+    "correctIndex": 1,
+    "principle": "fraternite_solidarite",
+    "explanation": {
+      "fr": "Principe testé : la solidarité, fondement de la Sécurité sociale créée en 1945. Le système repose sur la mutualisation : chacun cotise selon ses moyens et reçoit selon ses besoins — les bien-portants financent les soins des malades, comme les actifs financent les retraites. Aucune exonération pour « bonne santé » n'existe : demain, ce collègue peut être celui qui a besoin des autres."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-027-inondation-appel-aux-benevoles",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Votre commune est frappée par une inondation. La mairie lance un appel aux bénévoles et aux dons pour aider les familles sinistrées. Quelle attitude illustre les valeurs de la République ?",
+    "options": [
+      "N'aider que les sinistrés que vous connaissez personnellement",
+      "Attendre que l'État indemnise : ce n'est pas l'affaire des habitants",
+      "Aider selon vos moyens (temps, dons), sans distinction entre les personnes aidées",
+      "Aider en échange d'une rémunération de la mairie"
+    ],
+    "correctIndex": 2,
+    "principle": "fraternite_solidarite",
+    "explanation": {
+      "fr": "Principe testé : la fraternité, troisième valeur de la devise républicaine. Elle se manifeste par l'entraide volontaire envers tous, sans distinction d'origine, de religion ou de relation personnelle. L'indemnisation publique existe, mais elle n'exclut pas la solidarité des habitants ; réserver son aide à ses proches ou la monnayer contredit l'esprit de fraternité — aider reste libre, chacun selon ses moyens."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-028-collegue-harcele-silence",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "travail_emploi",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Dans votre service, un collègue est humilié quotidiennement par un supérieur : remarques dégradantes, isolement, surcharge punitive. Tout le monde voit, personne ne parle. Que faire ?",
+    "options": [
+      "Ne rien dire : ce n'est pas votre conflit",
+      "Témoigner et alerter (représentants du personnel, médecine du travail, inspection du travail) pour faire cesser le harcèlement",
+      "Conseiller au collègue de démissionner",
+      "En parler seulement à la machine à café"
+    ],
+    "correctIndex": 1,
+    "principle": "fraternite_solidarite",
+    "explanation": {
+      "fr": "Principes testés : la fraternité et le respect de la dignité. Le harcèlement moral est un délit ; les témoins ont un rôle décisif : témoigner, alerter les représentants du personnel, la médecine ou l'inspection du travail — la loi protège les témoins de bonne foi contre les représailles. Se taire laisse la victime seule, lui conseiller de partir fait payer la victime à la place du harceleur."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-029-desaccord-avec-une-loi",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Une nouvelle loi vous paraît profondément injuste. Comment pouvez-vous exprimer votre désaccord en citoyen, dans le respect de la République ?",
+    "options": [
+      "Refuser d'appliquer la loi jusqu'à son abrogation",
+      "Bloquer des routes sans déclaration préalable",
+      "Critiquer publiquement la loi, manifester dans un cadre déclaré, signer des pétitions et voter",
+      "Menacer les élus qui l'ont votée"
+    ],
+    "correctIndex": 2,
+    "principle": "liberte_expression",
+    "explanation": {
+      "fr": "Principe testé : la liberté d'expression en démocratie. Critiquer une loi, manifester (après déclaration en préfecture), pétitionner, s'engager dans un parti ou une association, voter : tous ces moyens sont légaux et protégés. En revanche, on ne peut pas s'exonérer d'appliquer la loi, bloquer sans cadre légal, ni menacer des élus — la contestation est libre, la violence et l'illégalité ne le sont pas."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-030-injures-racistes-en-ligne",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Sur un réseau social, une connaissance publie des injures racistes contre un groupe de personnes et se défend : « C'est ma liberté d'expression. » A-t-elle raison ?",
+    "options": [
+      "Oui, sur internet chacun s'exprime comme il veut",
+      "Oui, si le compte est privé",
+      "Non, mais seule la plateforme peut réagir",
+      "Non : l'injure raciste et l'incitation à la haine sont des délits, y compris en ligne"
+    ],
+    "correctIndex": 3,
+    "principle": "liberte_expression",
+    "explanation": {
+      "fr": "Principe testé : la liberté d'expression et ses limites légales. La liberté d'expression protège les opinions, pas les injures racistes ni l'incitation à la haine, qui sont des délits — sur internet comme ailleurs, compte privé ou non. Et la réaction n'appartient pas qu'aux plateformes : ces contenus peuvent être signalés (plateforme, Pharos) et poursuivis par la justice."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-031-journal-critique-le-gouvernement",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Un journal publie une enquête très critique sur le gouvernement. Un proche s'indigne : « Ce journal devrait être interdit, on n'attaque pas l'État. » Que dit le droit français ?",
+    "options": [
+      "La presse est libre : critiquer le gouvernement est un droit fondamental en démocratie",
+      "Le gouvernement peut suspendre un journal trop critique",
+      "La critique est permise seulement en période électorale",
+      "Le journal doit faire valider ses articles par l'État avant publication"
+    ],
+    "correctIndex": 0,
+    "principle": "liberte_expression",
+    "explanation": {
+      "fr": "Principe testé : la liberté de la presse, garantie par la loi de 1881. En démocratie, la presse critique librement les pouvoirs, sans censure préalable ni validation de l'État, en toute période. Le gouvernement ne peut pas suspendre un journal pour ses opinions — seul un juge peut sanctionner d'éventuels abus précis (diffamation, injure), après publication."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-032-organiser-une-manifestation",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "vote_citoyennete",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Avec votre association, vous voulez organiser une manifestation sur la voie publique contre un projet local. Quelle est la règle ?",
+    "options": [
+      "Les manifestations sont interdites sauf autorisation exceptionnelle",
+      "Manifester est un droit : il suffit de déclarer la manifestation à l'avance en mairie ou en préfecture",
+      "Seuls les syndicats peuvent organiser des manifestations",
+      "Il faut l'accord du conseil municipal à l'unanimité"
+    ],
+    "correctIndex": 1,
+    "principle": "liberte_expression",
+    "explanation": {
+      "fr": "Principe testé : la liberté de manifester, qui découle de la liberté d'expression et de réunion. Le régime français est déclaratif : on déclare la manifestation à l'avance (mairie ou préfecture) avec parcours et horaires, sans avoir à demander une « autorisation » du contenu. Tout collectif peut manifester, pas seulement les syndicats — l'interdiction reste l'exception, motivée par des risques graves d'ordre public."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-033-violences-conjugales-voisine",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "vie_quotidienne_demarches",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Une amie vous confie que son conjoint la frappe et la menace. Elle a peur de partir et ne sait pas vers qui se tourner. Que lui indiquez-vous ?",
+    "options": [
+      "C'est une affaire privée de couple, mieux vaut ne pas s'en mêler",
+      "Elle doit d'abord tenter une médiation familiale avec son conjoint",
+      "Le 3919 (numéro d'écoute), le 17 en cas de danger immédiat, et le dépôt de plainte : la loi la protège",
+      "Elle ne peut rien faire tant qu'il n'y a pas de blessure visible"
+    ],
+    "correctIndex": 2,
+    "principle": "surete_protection",
+    "explanation": {
+      "fr": "Principe testé : la sûreté — la protection de chacun contre les violences. Les violences conjugales sont des délits, jamais une « affaire privée » : le 3919 écoute et oriente, le 17 intervient en urgence, la plainte déclenche des mesures de protection (éloignement du conjoint, ordonnance de protection). Les violences psychologiques et les menaces sont aussi punies, sans attendre de « blessure visible », et la médiation est exclue en cas de violences."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-034-controle-d-identite",
+    "theme": "Droits et devoirs",
+    "themeKey": "droits_devoirs",
+    "subTheme": "droits_fondamentaux",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Dans la rue, des policiers vous demandent de justifier de votre identité lors d'un contrôle. Quelle est l'attitude conforme au droit ?",
+    "options": [
+      "Refuser : la police n'a jamais le droit de contrôler l'identité",
+      "Coopérer calmement ; en cas de désaccord sur le déroulement, contester ensuite par les voies légales",
+      "Partir en courant si vous n'avez rien fait",
+      "Exiger d'abord la présence d'un avocat sur place"
+    ],
+    "correctIndex": 1,
+    "principle": "surete_protection",
+    "explanation": {
+      "fr": "Principe testé : la sûreté et l'État de droit. La loi autorise les contrôles d'identité dans des cadres précis ; la bonne attitude est de coopérer calmement — refuser ou fuir peut conduire à une vérification prolongée au poste. Si vous estimez le contrôle abusif, vous ne vous faites pas justice sur place : des recours existent ensuite (IGPN, Défenseur des droits). L'avocat intervient en garde à vue, pas lors d'un simple contrôle."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-035-harcelement-scolaire-enfant",
+    "theme": "Vivre dans la société française",
+    "themeKey": "vivre_societe",
+    "subTheme": "education",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Votre enfant rentre du collège en pleurs : des élèves le harcèlent tous les jours, sur place et sur les réseaux sociaux. Que devez-vous faire ?",
+    "options": [
+      "Lui apprendre à se défendre physiquement",
+      "Changer d'établissement sans rien signaler",
+      "Attendre : ces choses se règlent entre enfants",
+      "Alerter l'établissement, conserver les preuves, appeler le 3018 ; le harcèlement scolaire est un délit"
+    ],
+    "correctIndex": 3,
+    "principle": "surete_protection",
+    "explanation": {
+      "fr": "Principe testé : la protection des personnes, en particulier des enfants. Le harcèlement scolaire est un délit pénal : l'établissement a l'obligation d'agir dès le signalement, le 3018 accompagne victimes et parents (y compris pour le cyberharcèlement), et une plainte est possible. Répondre par la violence expose l'enfant, déménager sans signaler laisse les harceleurs recommencer, et « attendre » aggrave des situations parfois dramatiques."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  },
+  {
+    "id": "situation-036-menace-pour-retirer-une-plainte",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "justice",
+    "mention": "naturalisation",
+    "kind": "situation",
+    "prompt": "Après avoir déposé plainte pour une agression, vous recevez des menaces pour vous forcer à la retirer : « Retire ta plainte ou tu le regretteras. » Que devez-vous faire ?",
+    "options": [
+      "Retirer la plainte pour éviter les ennuis",
+      "Signaler immédiatement ces menaces à la police ou à la justice : menacer une victime est un délit supplémentaire",
+      "Négocier directement avec l'auteur des menaces",
+      "Répondre par des menaces équivalentes"
+    ],
+    "correctIndex": 1,
+    "principle": "surete_protection",
+    "explanation": {
+      "fr": "Principe testé : la sûreté et la protection de la justice. Menacer une victime ou un témoin pour entraver la justice est un délit distinct, qui aggrave la situation de l'auteur : il faut le signaler immédiatement (17, dépôt de plainte complémentaire) — des mesures de protection peuvent être ordonnées. Céder encourage les pressions, négocier seul est dangereux, et répondre par des menaces vous mettrait vous-même en infraction."
+    },
+    "source": { "type": "entrainement", "label": "Contenu d'entraînement — non officiel" },
+    "review": false
+  }
+]

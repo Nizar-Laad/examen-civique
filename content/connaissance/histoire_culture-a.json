@@ -1,0 +1,850 @@
+[
+  {
+    "id": "histoire_culture-001-parmi-ces-textes-lequel-a-ete-adopte-sous",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+    "options": [
+      "La Déclaration des droits de l'homme",
+      "Le Code civil",
+      "La Constitution de la Ve République",
+      "La loi de séparation des Églises et de l'État"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le Code civil, promulgué en 1804 sous Napoléon Ier, unifie le droit civil français (famille, propriété, contrats). Il est toujours en vigueur aujourd'hui, modernisé au fil du temps."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-002-qui-a-ete-president-de-la-ve-republique",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui a été président de la Ve République ?",
+    "options": ["Napoléon III", "Jean Jaurès", "Charles de Gaulle", "Georges Clemenceau"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Charles de Gaulle, fondateur de la Ve République en 1958, en fut le premier président (1959-1969). Napoléon III et Clemenceau appartiennent à des périodes antérieures."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-003-que-signifie-la-date-du-14-juillet-pour",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que signifie la date du 14 juillet pour les Français ?",
+    "options": [
+      "La fin de la Seconde Guerre mondiale",
+      "La fête nationale, en mémoire de la prise de la Bastille en 1789",
+      "Le début des vacances d'été",
+      "L'anniversaire de la Constitution"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le 14 juillet est la fête nationale française. Elle commémore la prise de la Bastille du 14 juillet 1789, symbole de la fin de la monarchie absolue, et la fête de la Fédération de 1790."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-004-lequel-de-ces-pays-est-un-pays-fondateur",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?",
+    "options": ["L'Espagne", "La Grèce", "Le Portugal", "L'Italie"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Les six pays fondateurs de la construction européenne (1951-1957) sont la France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. L'Espagne, le Portugal et la Grèce ont adhéré dans les années 1980."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-005-dans-quelle-region-est-situee-une-partie-des",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
+    "options": ["La Normandie", "La Bretagne", "La Provence-Alpes-Côte d'Azur", "Les Hauts-de-France"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le débarquement du 6 juin 1944 (le « Jour J ») a eu lieu sur les plages de Normandie. Il a engagé la libération de la France occupée par l'Allemagne nazie. Un second débarquement a eu lieu en Provence en août 1944."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-006-dans-quelle-ville-les-rois-de-france-etaient",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+    "options": ["Paris", "Versailles", "Reims", "Orléans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les rois de France étaient sacrés dans la cathédrale de Reims, tradition remontant au baptême de Clovis. C'est là que Jeanne d'Arc fit couronner Charles VII en 1429."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-007-quel-roi-de-france-a-ete-guillotine-pendant",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+    "options": ["Louis XIV", "Louis XVI", "Henri IV", "François Ier"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Louis XVI a été guillotiné le 21 janvier 1793, pendant la Révolution française. Sa mort marque un tournant : la France devient une République après des siècles de monarchie."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-008-en-quelle-annee-a-debute-la-revolution-francaise",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année a débuté la Révolution française ?",
+    "options": ["En 1789", "En 1815", "En 1848", "En 1770"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La Révolution française débute en 1789, avec les États généraux, la prise de la Bastille (14 juillet) et la Déclaration des droits de l'homme et du citoyen (26 août). Elle met fin à la monarchie absolue."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-009-en-quelle-annee-napoleon-ier-est-il-devenu",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "options": ["En 1789", "En 1799", "En 1804", "En 1815"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Napoléon Bonaparte s'est fait sacrer empereur des Français en 1804, à Notre-Dame de Paris. La même année, il promulgue le Code civil."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-010-lequel-de-ces-personnages-a-un-lien-avec",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lequel de ces personnages a un lien avec la République française ?",
+    "options": ["Louis XIV", "Marianne", "Napoléon III", "Vercingétorix"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Marianne est la figure allégorique de la République française : elle incarne la liberté et la République depuis la Révolution. Louis XIV et Napoléon III représentent la monarchie et l'Empire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-011-de-quand-date-l-appel-a-la-resistance",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "options": ["Du 14 juillet 1939", "Du 8 mai 1945", "Du 11 novembre 1942", "Du 18 juin 1940"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à la radio (BBC) les Français à poursuivre le combat contre l'Allemagne nazie. Cet appel marque la naissance de la France libre."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-012-qu-est-ce-que-la-shoah",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que la Shoah ?",
+    "options": [
+      "Une bataille de la Première Guerre mondiale",
+      "Le génocide des Juifs d'Europe par l'Allemagne nazie pendant la Seconde Guerre mondiale",
+      "Un mouvement de résistance français",
+      "Un traité de paix signé en 1945"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La Shoah désigne l'extermination systématique d'environ six millions de Juifs d'Europe par l'Allemagne nazie et ses complices pendant la Seconde Guerre mondiale. Son enseignement relève du devoir de mémoire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-013-quel-pays-a-ete-une-colonie-francaise",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel pays a été une colonie française ?",
+    "options": ["L'Éthiopie", "Le Nigéria", "L'Algérie", "L'Égypte"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'Algérie a été colonisée par la France de 1830 à 1962, date de son indépendance après la guerre d'Algérie (accords d'Évian). Le Nigéria était une colonie britannique et l'Éthiopie n'a pas été colonisée durablement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-014-depuis-quand-les-francais-elisent-ils-le-president",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "options": ["Depuis 1962", "Depuis 1789", "Depuis 1946", "Depuis 1981"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le référendum de 1962, voulu par le général de Gaulle, a instauré l'élection du Président au suffrage universel direct. La première élection de ce type a eu lieu en 1965."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-015-en-quelle-annee-l-union-europeenne-a-t",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année l'Union européenne a-t-elle été fondée ?",
+    "options": ["En 1945", "En 1992", "En 1957", "En 2002"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'Union européenne a été fondée par le traité de Maastricht, signé en 1992. Elle succède à la Communauté économique européenne créée par le traité de Rome en 1957."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-016-quand-a-eu-lieu-la-seconde-guerre-mondiale",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quand a eu lieu la Seconde guerre mondiale ?",
+    "options": ["De 1914 à 1918", "De 1936 à 1942", "De 1939 à 1945", "De 1940 à 1944"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La Seconde Guerre mondiale a duré de 1939 à 1945. La France a été occupée par l'Allemagne nazie de 1940 à 1944, avant sa libération et la victoire alliée du 8 mai 1945."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-017-quand-a-eu-lieu-la-premiere-guerre-mondiale",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quand a eu lieu la Première guerre mondiale ?",
+    "options": ["De 1914 à 1918", "De 1905 à 1910", "De 1920 à 1925", "De 1939 à 1945"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La Première Guerre mondiale a duré de 1914 à 1918. Elle s'est achevée par l'armistice du 11 novembre 1918, commémoré chaque année comme jour férié."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-018-sous-quel-president-a-ete-abolie-la-peine",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Sous quel président a été abolie la peine de mort en France ?",
+    "options": ["Charles de Gaulle", "Jacques Chirac", "Valéry Giscard d'Estaing", "François Mitterrand"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "La peine de mort a été abolie en 1981, sous la présidence de François Mitterrand, à l'initiative du garde des Sceaux Robert Badinter. Son interdiction est inscrite dans la Constitution depuis 2007."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-019-que-celebre-t-on-le-8-mai",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Que célèbre-t-on le 8 mai ?",
+    "options": [
+      "L'armistice de la Première Guerre mondiale",
+      "La victoire des Alliés et la fin de la Seconde Guerre mondiale en Europe (1945)",
+      "La prise de la Bastille",
+      "La libération de Paris"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le 8 mai 1945 marque la capitulation de l'Allemagne nazie et la fin de la Seconde Guerre mondiale en Europe. C'est un jour férié, distinct du 11 novembre qui commémore l'armistice de 1918."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-020-quelle-est-la-premiere-etape-de-la-construction",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "options": [
+      "La création de l'euro",
+      "Le traité de Maastricht",
+      "La Communauté européenne du charbon et de l'acier (CECA)",
+      "Les accords de Schengen"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "En 1951, six pays dont la France et l'Allemagne créent la CECA (Communauté européenne du charbon et de l'acier), première étape de la construction européenne, pour garantir la paix par la coopération économique."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-021-qui-etait-une-figure-de-la-resistance-francaise",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "options": ["Jean Moulin", "Georges Clemenceau", "Napoléon III", "Jules Ferry"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Jean Moulin a unifié les mouvements de la Résistance intérieure au sein du Conseil national de la Résistance en 1943. Arrêté et torturé, il est mort sans avoir parlé. Ses cendres reposent au Panthéon."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-022-le-11-novembre-est-un-jour-ferie-a",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+    "options": [
+      "À la fin de la Seconde Guerre mondiale",
+      "À la fête de la Toussaint",
+      "À l'armistice de 1918, qui met fin à la Première Guerre mondiale",
+      "À la naissance du général de Gaulle"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le 11 novembre 1918, l'armistice signé entre les Alliés et l'Allemagne met fin aux combats de la Première Guerre mondiale. Ce jour férié rend hommage aux soldats morts pour la France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-023-depuis-quand-l-esclavage-a-t-il-ete",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+    "options": ["Depuis 1789", "Depuis 1848", "Depuis 1905", "Depuis 1945"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'esclavage a été définitivement aboli en France en 1848, par un décret porté par Victor Schœlcher. La France reconnaît depuis 2001 l'esclavage et la traite comme crimes contre l'humanité."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-024-qui-a-aboli-l-esclavage-en-france",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui a aboli l'esclavage en France ?",
+    "options": ["Napoléon Ier", "Jules Ferry", "Victor Hugo", "Victor Schœlcher"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Victor Schœlcher a fait adopter le décret d'abolition définitive de l'esclavage le 27 avril 1848. Napoléon Ier avait au contraire rétabli l'esclavage en 1802 après une première abolition en 1794."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-025-depuis-quelle-annee-l-ecole-publique-est-elle",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Depuis quelle année l'école publique est-elle gratuite ?",
+    "options": ["1881", "1905", "1936", "1958"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Les lois de Jules Ferry (1881-1882) ont rendu l'école publique gratuite, puis l'instruction obligatoire et l'enseignement public laïque. Ce sont des fondements de l'école républicaine."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-026-en-1944-qu-est-ce-qui-a-change",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+    "options": [
+      "Elles ont obtenu le droit de travailler",
+      "Elles ont obtenu le droit de vote",
+      "Elles ont obtenu le droit d'ouvrir un compte bancaire",
+      "Elles ont obtenu l'égalité salariale"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'ordonnance du 21 avril 1944 accorde le droit de vote et d'éligibilité aux femmes françaises. Elles votent pour la première fois aux élections municipales d'avril 1945."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-027-quelle-organisation-a-ete-creee-en-1945-apres",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+    "options": [
+      "L'Union européenne",
+      "La Société des Nations",
+      "L'Organisation des Nations unies (ONU)",
+      "L'OTAN"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'ONU a été créée en 1945 pour maintenir la paix et la sécurité internationales après la Seconde Guerre mondiale. La France est l'un des cinq membres permanents de son Conseil de sécurité."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-028-en-quelle-annee-l-euro-est-il-devenu",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+    "options": ["En 1992", "En 2002", "En 1999", "En 2005"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002, remplaçant le franc. L'euro existait depuis 1999 pour les paiements scripturaux."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-029-lors-de-la-seconde-guerre-mondiale-a-quelle",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+    "options": ["Le 6 juin 1944", "Le 8 mai 1945", "Le 25 août 1944", "Le 11 novembre 1944"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Paris a été libérée le 25 août 1944, par la 2e division blindée du général Leclerc et la Résistance, deux mois et demi après le débarquement de Normandie du 6 juin 1944."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-030-quel-etait-le-principal-port-francais-implique-dans",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "reperes_historiques",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+    "options": ["Marseille", "Nantes", "Le Havre", "Toulon"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Nantes fut le premier port négrier français au XVIIIe siècle. La ville abrite aujourd'hui un Mémorial de l'abolition de l'esclavage, au titre du devoir de mémoire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-031-quel-celebre-philosophe-des-lumieres-a-denonce-l",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+    "options": ["Montesquieu", "Descartes", "Pascal", "Molière"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Montesquieu, philosophe des Lumières, a dénoncé l'esclavage dans « De l'esprit des lois » (1748) par une ironie restée célèbre. Les Lumières (Montesquieu, Voltaire, Condorcet…) ont combattu l'esclavage au nom de l'égalité des hommes."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-032-quel-peintre-est-francais",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel peintre est français ?",
+    "options": ["Vincent Van Gogh", "Pablo Picasso", "Claude Monet", "Salvador Dalí"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Claude Monet (1840-1926) est un peintre français, chef de file de l'impressionnisme, célèbre pour ses Nymphéas. Van Gogh était néerlandais, Picasso et Dalí espagnols — même s'ils ont beaucoup travaillé en France."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-033-quel-plat-est-une-specialite-de-la-cuisine",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel plat est une spécialité de la cuisine française ?",
+    "options": ["La paella", "Le bœuf bourguignon", "La pizza", "Le sushi"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le bœuf bourguignon, originaire de Bourgogne, est un plat emblématique de la cuisine française. Le « repas gastronomique des Français » est inscrit au patrimoine immatériel de l'UNESCO."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-034-qui-etait-marie-curie",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "personnages",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui était Marie Curie ?",
+    "options": [
+      "Une romancière du XIXe siècle",
+      "La première femme ministre en France",
+      "Une résistante de la Seconde Guerre mondiale",
+      "Une scientifique, deux fois prix Nobel, pionnière de la radioactivité"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Marie Curie (1867-1934), physicienne et chimiste d'origine polonaise devenue française, a reçu deux prix Nobel (physique 1903, chimie 1911) pour ses travaux sur la radioactivité. Elle repose au Panthéon."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-035-qui-a-peint-la-liberte-guidant-le-peuple",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui a peint \"La liberté guidant le peuple\" ?",
+    "options": ["Eugène Delacroix", "Claude Monet", "Auguste Renoir", "Paul Cézanne"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "« La Liberté guidant le peuple » (1830) est l'œuvre d'Eugène Delacroix. Ce tableau, exposé au Louvre, représente la révolution de juillet 1830 et est devenu un symbole de la liberté."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-036-dans-quel-grand-musee-parisien-est-exposee-la",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Dans quel grand musée parisien est exposée la Joconde ?",
+    "options": ["Le musée d'Orsay", "Le Louvre", "Le Centre Pompidou", "Le musée Rodin"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La Joconde, peinte par Léonard de Vinci, est exposée au musée du Louvre à Paris, le plus grand musée d'art du monde. François Ier l'avait acquise au XVIe siècle."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-037-quel-chateau-celebre-se-trouve-pres-de-paris",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+    "options": ["Le château de Chambord", "Le château de Chenonceau", "Le château de Versailles", "Le château d'Amboise"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le château de Versailles, agrandi par Louis XIV qui y installa la cour en 1682, symbolise la monarchie absolue. Il est inscrit au patrimoine mondial de l'UNESCO. Chambord et Chenonceau sont des châteaux de la Loire."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "histoire_culture-038-ou-peut-on-voir-des-peintures-prehistoriques-en",
+    "theme": "Histoire, géographie et culture",
+    "themeKey": "histoire_culture",
+    "subTheme": "culture_patrimoine",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où peut-on voir des peintures préhistoriques en France ?",
+    "options": [
+      "Dans la grotte de Lascaux",
+      "Au château de Versailles",
+      "Dans les catacombes de Paris",
+      "Au Mont-Saint-Michel"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La grotte de Lascaux, en Dordogne, abrite des peintures préhistoriques d'environ 18 000 ans, surnommée la « chapelle Sixtine de la préhistoire ». Une réplique (Lascaux IV) se visite pour préserver l'original."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]

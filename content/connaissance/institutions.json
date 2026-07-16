@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "institutions-001-comment-est-designe-le-premier-ministre",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Comment est désigné le Premier ministre ?",
+    "options": [
+      "Il est élu au suffrage universel direct",
+      "Il est nommé par le Président de la République",
+      "Il est désigné par le Sénat",
+      "Il est tiré au sort parmi les députés"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le Premier ministre est nommé par le Président de la République (article 8 de la Constitution). Il doit ensuite disposer de la confiance de l'Assemblée nationale pour gouverner."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-002-qui-peut-se-presenter-aux-elections-presidentielles",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui peut se présenter aux élections présidentielles ?",
+    "options": [
+      "Uniquement les membres des grands partis politiques",
+      "Uniquement les personnes nées en France",
+      "Tout citoyen français majeur, électeur, ayant recueilli 500 parrainages d'élus",
+      "Uniquement les anciens ministres"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Peut se présenter tout citoyen français majeur jouissant de ses droits civiques, à condition de recueillir 500 parrainages d'élus. Il n'est pas nécessaire d'être né en France ni d'appartenir à un parti."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-003-a-qui-appartient-la-souverainete-nationale",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À qui appartient la souveraineté nationale ?",
+    "options": [
+      "Au peuple, qui l'exerce par ses représentants et par référendum",
+      "Au Président de la République",
+      "Aux juges de la Cour de cassation",
+      "À l'Union européenne"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "L'article 3 de la Constitution dispose que la souveraineté nationale appartient au peuple, qui l'exerce par ses représentants élus et par la voie du référendum. Aucun individu ne peut s'en attribuer l'exercice."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-004-qui-est-elu-lors-des-elections-municipales",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui est élu lors des élections municipales ?",
+    "options": [
+      "Le préfet",
+      "Les conseillers municipaux",
+      "Les députés",
+      "Le président du département"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les élections municipales permettent d'élire les conseillers municipaux de la commune. Ce sont ensuite eux qui élisent le maire parmi leurs membres."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-005-l-inscription-sur-les-listes-electorales-est",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "L'inscription sur les listes électorales est :",
+    "options": [
+      "Payante",
+      "Réservée aux personnes nées en France",
+      "Obligatoire, et automatique à 18 ans pour les jeunes recensés",
+      "Possible uniquement l'année d'une élection"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'inscription sur les listes électorales est obligatoire pour voter. Elle est automatique à 18 ans pour les jeunes recensés et pour les personnes qui viennent d'être naturalisées ; sinon, elle se fait en mairie ou en ligne, gratuitement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-006-quelle-condition-est-necessaire-pour-voter-aux-elections",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+    "options": [
+      "Payer des impôts en France",
+      "Être de nationalité française, majeur et inscrit sur les listes électorales",
+      "Résider en France depuis au moins 10 ans",
+      "Être propriétaire de son logement"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Pour voter à l'élection présidentielle, il faut être de nationalité française, avoir 18 ans, jouir de ses droits civiques et être inscrit sur les listes électorales. Les citoyens européens ne peuvent voter qu'aux municipales et aux européennes."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-007-quelle-condition-faut-il-remplir-pour-etre-candidat",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+    "options": [
+      "Être âgé d'au moins 30 ans",
+      "Être né dans la commune",
+      "Être fonctionnaire municipal",
+      "Avoir 18 ans, être électeur et avoir une attache avec la commune"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Pour être candidat aux municipales, il faut avoir 18 ans, jouir de ses droits civiques et être électeur de la commune ou y payer des impôts locaux. Les citoyens de l'Union européenne résidant en France peuvent aussi être candidats."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-008-parmi-ces-autorites-laquelle-est-elue",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Parmi ces autorités, laquelle est élue ?",
+    "options": [
+      "Le préfet",
+      "Le maire",
+      "Le recteur d'académie",
+      "Le commissaire de police"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le maire est élu par le conseil municipal, lui-même élu par les habitants de la commune. Le préfet, le recteur et le commissaire sont des fonctionnaires nommés par l'État."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-009-quelles-sont-les-fonctions-du-maire",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelles sont les fonctions du maire ?",
+    "options": [
+      "Il dirige la commune : état civil, ordre public local, exécution des décisions du conseil municipal",
+      "Il vote les lois nationales",
+      "Il juge les litiges entre les habitants",
+      "Il dirige la police nationale"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le maire dirige la commune : il exécute les décisions du conseil municipal, célèbre les mariages en tant qu'officier d'état civil, assure l'ordre public local et représente l'État dans la commune pour certaines missions."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-010-une-personne-n-ayant-pas-d-acces-a",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?",
+    "options": [
+      "Au commissariat de police",
+      "À la préfecture uniquement",
+      "À la mairie de sa commune",
+      "Au tribunal judiciaire"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "L'inscription sur les listes électorales se fait à la mairie de sa commune (ou en ligne pour ceux qui ont internet). Il faut présenter une pièce d'identité et un justificatif de domicile."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-011-a-quel-age-peut-on-devenir-electeur",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "À quel âge peut-on devenir électeur ?",
+    "options": ["À 16 ans", "À 21 ans", "À 25 ans", "À 18 ans"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Le droit de vote s'acquiert à 18 ans, âge de la majorité. Il faut aussi être de nationalité française, jouir de ses droits civiques et être inscrit sur les listes électorales."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-012-en-france-est-ce-obligatoire-de-voter",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En France, est-ce obligatoire de voter ?",
+    "options": [
+      "Oui, une amende est prévue en cas d'abstention",
+      "Non, voter est un droit et un devoir civique, mais ce n'est pas une obligation légale",
+      "Oui, pour les élections présidentielles uniquement",
+      "Non, sauf pour les fonctionnaires"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "En France, le vote n'est pas obligatoire (sauf pour les élections sénatoriales, où les grands électeurs doivent voter). C'est un droit et un devoir civique : chacun est libre de voter ou de s'abstenir."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-013-a-t-on-le-droit-de-ne-pas",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "A-t-on le droit de ne pas respecter une loi ?",
+    "options": [
+      "Oui, si on la trouve injuste",
+      "Oui, si sa religion l'exige",
+      "Non, la loi s'impose à tous ; on peut seulement la contester par des voies légales",
+      "Oui, dans sa vie privée"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Nul n'est au-dessus de la loi : elle s'applique à tous, même si on la désapprouve. Dans une démocratie, on peut chercher à la faire changer par le vote, le débat public ou les recours en justice, mais pas l'enfreindre."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-014-comment-sont-designes-les-deputes",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Comment sont désignés les députés ?",
+    "options": [
+      "Ils sont élus au suffrage universel direct lors des élections législatives",
+      "Ils sont nommés par le Président de la République",
+      "Ils sont élus par les maires",
+      "Ils sont tirés au sort parmi les citoyens"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Les 577 députés de l'Assemblée nationale sont élus pour 5 ans au suffrage universel direct, lors des élections législatives. Les sénateurs, eux, sont élus au suffrage indirect par les grands électeurs."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-015-qui-vote-les-lois",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui vote les lois ?",
+    "options": [
+      "Le Président de la République",
+      "Le Parlement (Assemblée nationale et Sénat)",
+      "Le Conseil constitutionnel",
+      "Les préfets"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les lois sont votées par le Parlement, composé de l'Assemblée nationale et du Sénat. Le Président promulgue ensuite la loi, et le Conseil constitutionnel peut en vérifier la conformité à la Constitution."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-016-la-separation-des-pouvoirs-est-un-principe-fondamental",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+    "options": [
+      "Le pouvoir civil, le pouvoir militaire et le pouvoir religieux",
+      "Le pouvoir national, le pouvoir régional et le pouvoir local",
+      "Le pouvoir législatif, le pouvoir exécutif et le pouvoir judiciaire",
+      "Le pouvoir politique, le pouvoir économique et le pouvoir médiatique"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La séparation des pouvoirs distingue le législatif (le Parlement fait la loi), l'exécutif (le Président et le Gouvernement l'appliquent) et le judiciaire (les juges la font respecter). Elle empêche la concentration du pouvoir."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-017-qu-est-ce-que-l-etat-de-droit",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qu'est-ce que l'État de droit ?",
+    "options": [
+      "Un État où le droit s'impose à tous, y compris à l'État lui-même",
+      "Un État dirigé par des juges",
+      "Un État où seuls les citoyens doivent respecter la loi",
+      "Un État sans constitution"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Dans un État de droit, la loi s'impose à tous : citoyens, entreprises, mais aussi l'État et ses dirigeants. Des juges indépendants peuvent sanctionner l'État s'il viole le droit."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-018-quelles-sont-les-durees-du-mandat-du-conseil",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+    "options": ["4 ans", "5 ans", "6 ans", "7 ans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le conseil municipal est élu pour 6 ans, et le maire, élu par le conseil, exerce également un mandat de 6 ans. Les mandats sont renouvelables."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-019-qui-est-elu-lors-des-elections-legislatives",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui est élu lors des élections législatives ?",
+    "options": ["Les sénateurs", "Les députés", "Les conseillers régionaux", "Les maires"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les élections législatives permettent d'élire les députés, qui siègent à l'Assemblée nationale pour 5 ans. Ils votent les lois et contrôlent le Gouvernement."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-020-quelle-est-la-duree-du-mandat-du-president",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la durée du mandat du Président de la République française ?",
+    "options": ["7 ans", "4 ans", "6 ans", "5 ans"],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Depuis le référendum de 2000, le Président de la République est élu pour 5 ans (quinquennat), renouvelable une fois consécutivement. Avant 2000, le mandat durait 7 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-021-quelle-est-la-duree-du-mandat-des-deputes",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la durée du mandat des députés ?",
+    "options": ["5 ans", "6 ans", "4 ans", "9 ans"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Les députés sont élus pour 5 ans lors des élections législatives, sauf dissolution de l'Assemblée nationale par le Président, qui provoque de nouvelles élections."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-022-quelle-est-la-duree-du-mandat-des-senateurs",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est la durée du mandat des sénateurs ?",
+    "options": ["5 ans", "3 ans", "6 ans", "7 ans"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les sénateurs sont élus pour 6 ans, au suffrage universel indirect, par les grands électeurs (députés, conseillers régionaux et départementaux, représentants des communes). Le Sénat est renouvelé par moitié tous les 3 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-023-qui-dirige-l-action-du-gouvernement",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui dirige l'action du gouvernement ?",
+    "options": [
+      "Le président de l'Assemblée nationale",
+      "Le Premier ministre",
+      "Le Président de la République",
+      "Le ministre de l'Intérieur"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Selon l'article 21 de la Constitution, le Premier ministre dirige l'action du Gouvernement. Il coordonne le travail des ministres et assure l'exécution des lois."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-024-en-france-est-ce-possible-d-adherer-a",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En France, est-ce possible d'adhérer à un parti politique ?",
+    "options": [
+      "Non, les partis sont réservés aux élus",
+      "Oui, mais uniquement pour les personnes de nationalité française",
+      "Oui, chacun est libre d'adhérer au parti de son choix ou de n'adhérer à aucun",
+      "Oui, mais l'adhésion est obligatoire pour voter"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La liberté d'association et le pluralisme politique garantissent à chacun le droit d'adhérer au parti de son choix, d'en changer ou de n'appartenir à aucun. Les partis concourent à l'expression du suffrage (article 4 de la Constitution)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-025-qui-sanctionne-l-auteur-d-un-vol",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "justice",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui sanctionne l'auteur d'un vol ?",
+    "options": [
+      "La justice, par un tribunal",
+      "La police",
+      "Le maire de la commune",
+      "La victime elle-même"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Seule la justice peut prononcer une sanction pénale : le vol est jugé par le tribunal correctionnel. La police constate l'infraction et interpelle, mais elle ne juge pas ; se faire justice soi-même est interdit."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-026-qui-gere-les-colleges-publics",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui gère les collèges publics ?",
+    "options": ["La commune", "La région", "Le département", "L'État uniquement"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La répartition est : la commune gère les écoles primaires et maternelles, le département gère les collèges, la région gère les lycées. L'État reste responsable des programmes et des enseignants."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-027-qui-gere-les-ecoles-primaires-et-maternelles-publiques",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui gère les écoles primaires et maternelles publiques ?",
+    "options": ["Le département", "La commune", "La région", "Le rectorat seul"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Les écoles maternelles et primaires publiques sont gérées par la commune (bâtiments, cantines, personnel non enseignant). Les collèges relèvent du département et les lycées de la région."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-028-comment-sont-designes-les-maires",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Comment sont désignés les maires ?",
+    "options": [
+      "Ils sont nommés par le préfet",
+      "Ils sont élus directement par les habitants",
+      "Ils sont élus par le conseil municipal parmi ses membres",
+      "Ils sont désignés par le Président de la République"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les habitants élisent les conseillers municipaux, puis le conseil municipal élit le maire parmi ses membres, lors de sa première réunion. Le mandat est de 6 ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-029-quelle-collectivite-territoriale-est-responsable-des-transports-regionaux",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+    "options": ["La commune", "Le département", "La région", "La métropole uniquement"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La région organise les transports régionaux, notamment les trains express régionaux (TER) et de nombreux cars interurbains. Elle gère aussi les lycées et le développement économique."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-030-quelle-est-l-une-des-voies-possibles-pour",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "parlement_lois",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+    "options": [
+      "Un décret du Premier ministre",
+      "Le référendum ou le vote du Parlement réuni en Congrès",
+      "Une décision du Conseil d'État",
+      "Un vote du conseil des ministres"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La Constitution peut être révisée soit par référendum, soit par le Parlement réuni en Congrès à Versailles, qui doit approuver la révision à la majorité des trois cinquièmes des suffrages exprimés."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-031-qui-assure-l-interim-du-president-de-la",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui assure l'intérim du président de la République en cas de décès ?",
+    "options": [
+      "Le Premier ministre",
+      "Le président de l'Assemblée nationale",
+      "Le président du Sénat",
+      "Le ministre de l'Intérieur"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "En cas de vacance de la présidence (décès, démission), c'est le président du Sénat qui assure l'intérim, jusqu'à l'élection d'un nouveau Président. Cela s'est produit en 1969 et 1974 avec Alain Poher."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-032-quel-est-le-role-du-conseil-constitutionnel",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "justice",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le rôle du Conseil constitutionnel ?",
+    "options": [
+      "Vérifier la conformité des lois à la Constitution",
+      "Juger les criminels",
+      "Voter le budget de l'État",
+      "Nommer les ministres"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution et veille à la régularité des élections nationales et des référendums. Il est composé de neuf membres nommés pour neuf ans."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-033-quelle-condition-est-obligatoire-pour-se-presenter-a",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "democratie_elections",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+    "options": [
+      "Être né en France",
+      "Avoir au moins 40 ans",
+      "Être diplômé de l'université",
+      "Être de nationalité française"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Pour être candidat à la présidentielle, il faut être de nationalité française, avoir 18 ans, être électeur et recueillir 500 parrainages d'élus. Il n'y a aucune condition de lieu de naissance ou de diplôme."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-034-combien-y-a-t-il-de-departements-en",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Combien y a-t-il de départements en France ?",
+    "options": ["96", "101", "108", "88"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La France compte 101 départements : 96 en métropole et 5 outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-035-comment-est-organise-le-decoupage-administratif-de-la",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Comment est organisé le découpage administratif de la France ?",
+    "options": [
+      "En communes, départements et régions",
+      "En provinces et duchés",
+      "En cantons uniquement",
+      "En États fédérés"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le territoire français est organisé en trois niveaux principaux de collectivités : environ 35 000 communes, 101 départements et 18 régions (dont 5 d'outre-mer)."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-036-qui-represente-l-etat-dans-un-departement",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "collectivites",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui représente l'État dans un département ?",
+    "options": [
+      "Le président du conseil départemental",
+      "Le préfet",
+      "Le maire du chef-lieu",
+      "Le sénateur"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le préfet, nommé par le Président de la République, représente l'État dans le département : il veille à l'application des lois, à l'ordre public et coordonne les services de l'État."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-037-quel-est-le-role-du-president-de-la",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le rôle du Président de la République ?",
+    "options": [
+      "Il vote les lois à l'Assemblée nationale",
+      "Il juge les affaires les plus graves",
+      "Il est le chef de l'État : garant de la Constitution, chef des armées, il conduit la politique étrangère",
+      "Il gère les impôts locaux"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le Président de la République est le chef de l'État : il veille au respect de la Constitution, est le chef des armées, conduit la diplomatie, nomme le Premier ministre et peut dissoudre l'Assemblée nationale."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-038-quel-est-le-role-du-premier-ministre",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "president_executif",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le rôle du Premier ministre ?",
+    "options": [
+      "Il préside le Conseil constitutionnel",
+      "Il dirige l'action du Gouvernement et assure l'exécution des lois",
+      "Il commande les armées",
+      "Il préside le Sénat"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le Premier ministre dirige l'action du Gouvernement, assure l'exécution des lois et coordonne le travail des ministres. Il est responsable devant l'Assemblée nationale, qui peut le renverser par une motion de censure."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-039-quel-est-le-role-du-defenseur-des-droits",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "justice",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est le rôle du Défenseur des droits ?",
+    "options": [
+      "Défendre gratuitement les accusés devant les tribunaux",
+      "Rédiger les lois sur les droits de l'homme",
+      "Diriger la police nationale",
+      "Défendre les citoyens face aux administrations et lutter contre les discriminations"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "fr": "Le Défenseur des droits est une autorité indépendante que chacun peut saisir gratuitement : il défend les usagers face aux services publics, lutte contre les discriminations et protège les droits de l'enfant."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-040-en-quelle-annee-la-citoyennete-europeenne-a-t",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+    "options": ["En 1957", "En 1992", "En 2002", "En 1986"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La citoyenneté européenne a été créée par le traité de Maastricht, signé en 1992. Toute personne ayant la nationalité d'un État membre est aussi citoyenne de l'Union européenne."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-041-qui-a-compose-l-hymne-de-l-union",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui a composé l'hymne de l'Union européenne ?",
+    "options": ["Mozart", "Ludwig van Beethoven", "Chopin", "Verdi"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'hymne européen est l'« Ode à la joie », extrait de la 9e symphonie de Ludwig van Beethoven. Il symbolise les idéaux de liberté, de paix et de solidarité de l'Europe."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-042-quand-est-celebree-la-journee-de-l-europe",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quand est célébrée la journée de l'Europe ?",
+    "options": ["Le 9 mai", "Le 14 juillet", "Le 1er janvier", "Le 9 décembre"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "La journée de l'Europe est célébrée le 9 mai, en mémoire de la déclaration de Robert Schuman du 9 mai 1950, considérée comme l'acte fondateur de la construction européenne."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-043-ou-est-le-siege-de-la-banque-centrale",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où est le siège de la Banque centrale européenne ?",
+    "options": ["À Bruxelles", "À Strasbourg", "À Francfort", "À Luxembourg"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "La Banque centrale européenne (BCE) siège à Francfort, en Allemagne. Elle gère l'euro et la politique monétaire de la zone euro."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-044-ou-est-le-siege-de-la-commission-europeenne",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où est le siège de la Commission européenne ?",
+    "options": ["À Strasbourg", "À Bruxelles", "À Paris", "À Francfort"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "La Commission européenne siège à Bruxelles, en Belgique. Elle propose les lois européennes et veille à l'application des traités."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-045-qui-siege-au-parlement-europeen",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui siège au Parlement européen ?",
+    "options": [
+      "Les ambassadeurs des États membres",
+      "Les chefs d'État des pays membres",
+      "Les députés européens élus par les citoyens des États membres",
+      "Les commissaires européens"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le Parlement européen est composé de députés européens élus tous les 5 ans au suffrage universel direct par les citoyens de chaque État membre. Il vote les lois européennes avec le Conseil."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-046-combien-d-etats-font-partie-de-l-union",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+    "options": ["25", "27", "28", "30"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'Union européenne compte 27 États membres depuis le départ du Royaume-Uni (Brexit) en 2020. La France en est un membre fondateur."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-047-en-quelle-annee-le-traite-de-maastricht-qui",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "options": ["En 1957", "En 1986", "En 1992", "En 2000"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le traité de Maastricht a été signé en 1992. Il fonde l'Union européenne, crée la citoyenneté européenne et prépare la monnaie unique, l'euro."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-048-quel-traite-concerne-la-construction-de-l-union",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel traité concerne la construction de l'Union européenne ?",
+    "options": [
+      "Le traité de Versailles",
+      "Le traité de Maastricht",
+      "Le protocole de Kyoto",
+      "Les accords d'Évian"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le traité de Maastricht (1992) fonde l'Union européenne, dans la continuité du traité de Rome (1957) qui avait créé la Communauté économique européenne. Versailles (1919) conclut la Première Guerre mondiale et Kyoto concerne le climat."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-049-quel-etat-a-quitte-l-union-europeenne-en",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel État a quitté l'Union Européenne en 2020 ?",
+    "options": ["La Norvège", "La Suisse", "Le Royaume-Uni", "L'Irlande"],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Le Royaume-Uni a quitté l'Union européenne le 31 janvier 2020, à la suite du référendum de 2016 sur le « Brexit ». La Norvège et la Suisse n'ont jamais été membres de l'UE."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-050-quel-est-l-hymne-de-l-union-europeenne",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Quel est l'hymne de l'Union Européenne ?",
+    "options": ["La Marseillaise", "L'Ode à la joie", "Le Chant des partisans", "L'Hymne à l'amour"],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "L'hymne européen est l'« Ode à la joie », tirée de la 9e symphonie de Beethoven. Il est joué lors des cérémonies européennes, sans paroles pour respecter la diversité des langues."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-051-de-quoi-est-compose-le-drapeau-europeen",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "De quoi est composé le drapeau européen ?",
+    "options": [
+      "De 27 étoiles jaunes sur fond bleu, une par État membre",
+      "De douze étoiles d'or disposées en cercle sur fond bleu",
+      "De bandes bleues et jaunes horizontales",
+      "D'une colombe blanche sur fond bleu"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "fr": "Le drapeau européen porte douze étoiles d'or en cercle sur fond bleu. Le chiffre douze, symbole de perfection et d'harmonie, est fixe : il ne correspond pas au nombre d'États membres."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-052-qui-elit-les-deputes-europeens",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Qui élit les députés européens ?",
+    "options": [
+      "Les parlements nationaux",
+      "Les gouvernements des États membres",
+      "Les citoyens de l'Union européenne, au suffrage universel direct",
+      "La Commission européenne"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "fr": "Les députés européens sont élus tous les 5 ans au suffrage universel direct par les citoyens de l'Union. En France, tout électeur français ou citoyen européen résidant en France peut voter à ces élections."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  },
+  {
+    "id": "institutions-053-ou-est-le-siege-du-parlement-europeen",
+    "theme": "Système institutionnel et politique",
+    "themeKey": "institutions",
+    "subTheme": "ue",
+    "mention": "naturalisation",
+    "kind": "connaissance",
+    "prompt": "Où est le siège du Parlement européen ?",
+    "options": ["À Strasbourg", "À Bruxelles", "À Francfort", "À La Haye"],
+    "correctIndex": 0,
+    "explanation": {
+      "fr": "Le siège officiel du Parlement européen est à Strasbourg, en France, où se tiennent les sessions plénières. Des travaux se déroulent aussi à Bruxelles et le secrétariat est à Luxembourg."
+    },
+    "source": {
+      "type": "officiel",
+      "label": "Ministère de l'Intérieur — arrêté du 10 octobre 2025, annexe I",
+      "url": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+      "license": "Etalab-2.0"
+    },
+    "review": false
+  }
+]
