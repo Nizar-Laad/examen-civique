@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Dashboard from './views/Dashboard';
-import Practice from './views/Practice';
+import Practice, { type Selection } from './views/Practice';
 import Exam from './views/Exam';
 import { useAppState } from './lib/store';
 import { isDue } from './lib/scheduler';
@@ -16,8 +16,20 @@ const TABS: { id: Tab; ico: string; label: string }[] = [
 
 export default function App() {
   const [tab, setTab] = useState<Tab>('accueil');
+  // séance à lancer directement en arrivant sur l'onglet Entraîner (ex: drill erreurs)
+  const [practiceStart, setPracticeStart] = useState<Selection | undefined>();
   const state = useAppState();
   const dueCount = Object.values(state.cards).filter((c) => isDue(c)).length;
+
+  function go(dest: string) {
+    if (dest === 'erreurs') {
+      setPracticeStart('erreurs');
+      setTab('entrainer');
+    } else {
+      setPracticeStart(undefined);
+      setTab(dest as Tab);
+    }
+  }
 
   return (
     <>
@@ -26,14 +38,23 @@ export default function App() {
         <span className="sub">entraînement · naturalisation</span>
       </header>
 
-      {tab === 'accueil' && <Dashboard go={(t) => setTab(t as Tab)} />}
+      {tab === 'accueil' && <Dashboard go={go} />}
       {tab === 'reviser' && <Practice key="reviser" initial="revision" />}
-      {tab === 'entrainer' && <Practice key="entrainer" />}
+      {tab === 'entrainer' && (
+        <Practice key={'entrainer-' + (practiceStart ?? 'menu')} initial={practiceStart} />
+      )}
       {tab === 'examen' && <Exam />}
 
       <nav className="tabbar">
         {TABS.map((t) => (
-          <button key={t.id} className={tab === t.id ? 'active' : ''} onClick={() => setTab(t.id)}>
+          <button
+            key={t.id}
+            className={tab === t.id ? 'active' : ''}
+            onClick={() => {
+              setPracticeStart(undefined);
+              setTab(t.id);
+            }}
+          >
             <span className="ico">{t.ico}</span>
             <span>
               {t.label}

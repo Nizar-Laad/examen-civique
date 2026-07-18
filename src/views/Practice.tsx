@@ -6,11 +6,12 @@ import { drawPractice } from '../lib/draw';
 import { getState, logAttempt, useAppState } from '../lib/store';
 import { isDue } from '../lib/scheduler';
 import { byId } from '../lib/content';
+import { mistakeJournal } from '../lib/stats';
 import QuestionPlay from '../components/QuestionPlay';
 
 const SESSION_SIZE = 10;
 
-type Selection = ThemeKey | 'situations' | 'cible' | 'revision';
+export type Selection = ThemeKey | 'situations' | 'cible' | 'revision' | 'erreurs';
 
 export default function Practice({ initial }: { initial?: Selection }) {
   const [selection, setSelection] = useState<Selection | null>(initial ?? null);
@@ -24,6 +25,7 @@ export default function Practice({ initial }: { initial?: Selection }) {
     () => Object.entries(state.cards).filter(([, c]) => isDue(c)).length,
     [state.cards],
   );
+  const mistakeCount = useMemo(() => mistakeJournal(state.attempts).length, [state.attempts]);
 
   // ouverture directe (onglet Réviser) : lancer la séance sans clic supplémentaire
   useEffect(() => {
@@ -40,6 +42,10 @@ export default function Practice({ initial }: { initial?: Selection }) {
         .map(([qid]) => byId.get(qid)!)
         .filter(Boolean)
         .slice(0, SESSION_SIZE * 2);
+    } else if (sel === 'erreurs') {
+      qs = mistakeJournal(s.attempts)
+        .slice(0, SESSION_SIZE)
+        .map((e) => e.question);
     } else if (sel === 'cible') {
       qs = drawPractice(s.attempts, SESSION_SIZE);
     } else {
@@ -64,6 +70,11 @@ export default function Practice({ initial }: { initial?: Selection }) {
         </button>
         <button className="btn" onClick={() => start('revision')}>
           📆 À réviser aujourd'hui {dueCount > 0 && <span className="pill-count">{dueCount}</span>}
+        </button>
+        <button className="btn" onClick={() => start('erreurs')}>
+          📕 Mes erreurs{' '}
+          {mistakeCount > 0 && <span className="pill-count">{mistakeCount}</span>}{' '}
+          <span className="badge premium">Premium</span>
         </button>
         <h3>Par thème</h3>
         {THEME_KEYS.map((t) => (

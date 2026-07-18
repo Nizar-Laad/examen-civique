@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Question } from '../lib/types';
-import { PRINCIPLE_LABELS, SUBTHEME_LABELS } from '../lib/examModel';
+import { SUBTHEME_LABELS } from '../lib/examModel';
 import { shuffledOptionOrder } from '../lib/draw';
+import Explanation from './Explanation';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -81,19 +82,7 @@ export default function QuestionPlay({ question, mode, onDone, initialChoice, on
       )}
 
       {mode === 'practice' && revealed && (
-        <>
-          {question.kind === 'situation' && question.principle && (
-            <div className="explanation principle-box">
-              <strong>Principe testé : {PRINCIPLE_LABELS[question.principle] ?? question.principle}</strong>
-              <div style={{ marginTop: 6 }}>{question.explanation.fr}</div>
-            </div>
-          )}
-          {question.kind !== 'situation' && (
-            <div className="explanation">
-              <strong>{correct ? 'Correct.' : 'Incorrect.'}</strong> {question.explanation.fr}
-            </div>
-          )}
-        </>
+        <Explanation question={question} verdict={correct ? 'Correct.' : 'Incorrect.'} />
       )}
     </div>
   );

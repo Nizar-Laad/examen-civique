@@ -20,6 +20,27 @@ const questions = [
   ...loadDir(join(root, 'content', 'situations')),
 ].sort((a, b) => a.id.localeCompare(b.id));
 
+// Fusion des traductions d'explications : content/translations/*.i18n.json
+// au format { "<question-id>": { "ar": "...", "en": "..." } }
+const translationsDir = join(root, 'content', 'translations');
+const translations = new Map();
+if (existsSync(translationsDir)) {
+  for (const f of readdirSync(translationsDir).filter((f) => f.endsWith('.i18n.json'))) {
+    const data = JSON.parse(readFileSync(join(translationsDir, f), 'utf8'));
+    for (const [id, langs] of Object.entries(data)) {
+      translations.set(id, { ...(translations.get(id) ?? {}), ...langs });
+    }
+  }
+}
+let translated = 0;
+for (const q of questions) {
+  const t = translations.get(q.id);
+  if (t) {
+    q.explanation = { ...q.explanation, ...t };
+    translated++;
+  }
+}
+
 const outDir = join(root, 'src', 'generated');
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'questions.json'), JSON.stringify(questions, null, 1), 'utf8');
@@ -27,3 +48,4 @@ writeFileSync(join(outDir, 'questions.json'), JSON.stringify(questions, null, 1)
 const byKind = {};
 for (const q of questions) byKind[q.kind] = (byKind[q.kind] ?? 0) + 1;
 console.log(`✓ src/generated/questions.json — ${questions.length} questions`, byKind);
+console.log(`  traductions fusionnées : ${translated}/${questions.length} questions`);

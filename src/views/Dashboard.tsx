@@ -1,7 +1,14 @@
 import { useMemo } from 'react';
-import { resetAll, useAppState } from '../lib/store';
+import { resetAll, setExplanationLang, useAppState } from '../lib/store';
 import { computeReadiness } from '../lib/readiness';
-import { themeAccuracy, luckyGuesses } from '../lib/stats';
+import { themeAccuracy, luckyGuesses, mistakeJournal } from '../lib/stats';
+import type { ExplanationLang } from '../lib/types';
+
+const LANGS: { id: ExplanationLang; label: string }[] = [
+  { id: 'fr', label: 'Français' },
+  { id: 'ar', label: 'العربية' },
+  { id: 'en', label: 'English' },
+];
 import { EXAM, THEME_KEYS, THEME_LABELS, SUBTHEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
 import { QUESTIONS, connaissance, situations } from '../lib/content';
 import { isDue } from '../lib/scheduler';
@@ -30,6 +37,7 @@ export default function Dashboard({ go }: { go: (tab: string) => void }) {
     [state.cards],
   );
   const lucky = useMemo(() => luckyGuesses(state.attempts).length, [state.attempts]);
+  const mistakes = useMemo(() => mistakeJournal(state.attempts), [state.attempts]);
   const hasData = state.attempts.length > 0;
 
   const txt = LEVEL_TEXT[readiness.level];
@@ -97,6 +105,46 @@ export default function Dashboard({ go }: { go: (tab: string) => void }) {
       </button>
       <button className="btn" onClick={() => go('entrainer')}>🎯 Séance d'entraînement</button>
       <button className="btn" onClick={() => go('examen')}>⏱ Examen blanc (conditions réelles)</button>
+
+      {mistakes.length > 0 && (
+        <div className="card">
+          <h3 className="mt0">
+            📕 Journal d'erreurs <span className="badge premium">Premium</span>
+          </h3>
+          {mistakes.slice(0, 5).map((m) => (
+            <div className="theme-row" key={m.question.id}>
+              <span className="name mistake-prompt">{m.question.prompt}</span>
+              <span className="pct" style={{ width: 'auto', color: 'var(--rouge)' }}>
+                {m.wrong}✗/{m.attempts}
+              </span>
+            </div>
+          ))}
+          <button className="btn ghost" onClick={() => go('erreurs')}>
+            Rejouer mes erreurs ({mistakes.length})
+          </button>
+        </div>
+      )}
+
+      <div className="card">
+        <h3 className="mt0">
+          🌍 Langue des explications <span className="badge premium">Premium</span>
+        </h3>
+        <p className="notice mt0">
+          Les questions restent en français, comme à l'examen. Les explications s'affichent dans
+          votre langue, avec le texte français en dessous.
+        </p>
+        <div className="lang-row">
+          {LANGS.map((l) => (
+            <button
+              key={l.id}
+              className={`btn lang-chip ${state.settings.explanationLang === l.id ? 'active' : ''}`}
+              onClick={() => setExplanationLang(l.id)}
+            >
+              {l.label}
+            </button>
+          ))}
+        </div>
+      </div>
 
       {hasData && (
         <div className="card">

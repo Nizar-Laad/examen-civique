@@ -1,29 +1,35 @@
 import { useSyncExternalStore } from 'react';
 import type { Card } from 'ts-fsrs';
-import type { AttemptLog, MockResult } from './types';
+import type { AttemptLog, ExplanationLang, MockResult } from './types';
 import { newCard, rate } from './scheduler';
+
+export interface AppSettings {
+  explanationLang: ExplanationLang;
+}
 
 export interface AppState {
   version: 1;
   attempts: AttemptLog[];
   cards: Record<string, Card>; // par question de connaissance
   mocks: MockResult[];
+  settings: AppSettings;
 }
 
 const KEY = 'examen-civique-v1';
 const MAX_ATTEMPTS = 5000;
+const DEFAULT_SETTINGS: AppSettings = { explanationLang: 'fr' };
 
 function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const s = JSON.parse(raw) as AppState;
-      if (s.version === 1) return s;
+      if (s.version === 1) return { ...s, settings: { ...DEFAULT_SETTINGS, ...s.settings } };
     }
   } catch {
     // stockage corrompu → repartir de zéro
   }
-  return { version: 1, attempts: [], cards: {}, mocks: [] };
+  return { version: 1, attempts: [], cards: {}, mocks: [], settings: { ...DEFAULT_SETTINGS } };
 }
 
 let state: AppState = load();
@@ -67,6 +73,11 @@ export function logMock(m: MockResult) {
   commit({ ...state, mocks: [...state.mocks, m] });
 }
 
+export function setExplanationLang(lang: ExplanationLang) {
+  commit({ ...state, settings: { ...state.settings, explanationLang: lang } });
+}
+
 export function resetAll() {
-  commit({ version: 1, attempts: [], cards: {}, mocks: [] });
+  // la préférence de langue survit à la réinitialisation de la progression
+  commit({ version: 1, attempts: [], cards: {}, mocks: [], settings: state.settings });
 }

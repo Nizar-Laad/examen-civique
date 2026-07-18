@@ -123,6 +123,24 @@ button { font: inherit; cursor: pointer; }
 .tabbar button .ico { font-size: 1.25rem; line-height: 1; }
 .tabbar button.active { color: var(--bleu); background: #eef2ff; }
 
+.badge.premium { background: linear-gradient(120deg, #fbe8c0, #f6d47e); color: #7a5300; }
+
+.lang-row { display: flex; gap: 8px; }
+.lang-chip { flex: 1; text-align: center; font-weight: 600; padding: 10px 8px; }
+.lang-chip.active { border-color: var(--bleu); background: #eef2ff; color: var(--bleu); }
+
+.explanation-main { margin-top: 6px; }
+.explanation-main[dir='rtl'] { font-size: 1.05rem; line-height: 1.7; }
+.explanation-fr-fallback {
+  margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);
+  font-size: 0.82rem; color: var(--muted);
+}
+
+.mistake-prompt {
+  overflow: hidden; text-overflow: ellipsis; display: -webkit-box;
+  -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+
 .notice { font-size: 0.78rem; color: var(--muted); line-height: 1.45; }
 .center { text-align: center; }
 .mt0 { margin-top: 0; }

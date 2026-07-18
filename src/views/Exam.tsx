@@ -4,6 +4,7 @@ import { EXAM } from '../lib/examModel';
 import { drawExam } from '../lib/draw';
 import { logAttempt, logMock } from '../lib/store';
 import QuestionPlay from '../components/QuestionPlay';
+import Explanation from '../components/Explanation';
 import { PRINCIPLE_LABELS } from '../lib/examModel';
 
 type Phase = 'intro' | 'running' | 'done';
@@ -148,9 +149,7 @@ export default function Exam() {
             <p>
               Bonne réponse : <strong style={{ color: 'var(--vert)' }}>{q.options[q.correctIndex]}</strong>
             </p>
-            <div className={`explanation ${q.kind === 'situation' ? 'principle-box' : ''}`}>
-              {q.explanation.fr}
-            </div>
+            <Explanation question={q} />
           </div>
         ))}
         <button className="btn primary" onClick={() => setPhase('intro')}>Refaire un examen blanc</button>

@@ -96,6 +96,27 @@ const missing = seed.questions.filter((q) => !authoredIds.has(q.id));
 if (missing.length > 0)
   errors.push(`${missing.length}/${seed.questions.length} questions du seed non authorées (ex: ${missing.slice(0, 3).map((q) => q.id).join(', ')})`);
 
+// Traductions : ids orphelins = erreur ; couverture incomplète = simple info.
+const translationsDir = join(contentDir, 'translations');
+if (existsSync(translationsDir)) {
+  const allIds = new Set(all.map(({ q }) => q.id));
+  const translatedIds = new Set();
+  for (const f of readdirSync(translationsDir).filter((f) => f.endsWith('.i18n.json'))) {
+    try {
+      const data = JSON.parse(readFileSync(join(translationsDir, f), 'utf8'));
+      for (const [id, langs] of Object.entries(data)) {
+        if (!allIds.has(id)) errors.push(`translations/${f}: id inconnu "${id}"`);
+        else if (!langs || typeof langs !== 'object' || Object.values(langs).some((v) => typeof v !== 'string' || !v.trim()))
+          errors.push(`translations/${f}: traduction vide ou invalide pour "${id}"`);
+        else translatedIds.add(id);
+      }
+    } catch (e) {
+      errors.push(`translations/${f}: JSON invalide — ${e.message}`);
+    }
+  }
+  console.log(`Traductions: ${translatedIds.size}/${allIds.size} questions couvertes`);
+}
+
 console.log(`Connaissance: ${connaissance.length} · Situations: ${situations.length}`);
 if (warnings.length) console.log(`⚠ ${warnings.length} question(s) à revoir (review:true)`);
 if (errors.length) {

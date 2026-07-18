@@ -48,6 +48,39 @@ export function themeAccuracy(attempts: AttemptLog[]): Map<string, { n: number; 
   return new Map([...per].map(([k, { n, c }]) => [k, { n, acc: n ? c / n : 0 }]));
 }
 
+export interface MistakeEntry {
+  question: Question;
+  wrong: number;
+  attempts: number;
+  lastWasWrong: boolean;
+}
+
+/**
+ * Journal d'erreurs : questions dont la dernière réponse est fausse, ou
+ * ratées au moins deux fois. Triées par ce qui fait le plus mal
+ * (taux d'erreur, puis nombre d'erreurs).
+ */
+export function mistakeJournal(attempts: AttemptLog[]): MistakeEntry[] {
+  const per = new Map<string, { wrong: number; total: number; lastWasWrong: boolean }>();
+  for (const a of attempts) {
+    const e = per.get(a.qid) ?? { wrong: 0, total: 0, lastWasWrong: false };
+    e.total++;
+    if (!a.correct) e.wrong++;
+    e.lastWasWrong = !a.correct;
+    per.set(a.qid, e);
+  }
+  const out: MistakeEntry[] = [];
+  for (const [qid, e] of per) {
+    if (!e.lastWasWrong && e.wrong < 2) continue;
+    const question = byId.get(qid);
+    if (!question) continue;
+    out.push({ question, wrong: e.wrong, attempts: e.total, lastWasWrong: e.lastWasWrong });
+  }
+  return out.sort(
+    (a, b) => b.wrong / b.attempts - a.wrong / a.attempts || b.wrong - a.wrong,
+  );
+}
+
 /** "Deviné juste" : correct mais déclaré pas sûr — à retravailler. */
 export function luckyGuesses(attempts: AttemptLog[]): Question[] {
   const latest = new Map<string, AttemptLog>();

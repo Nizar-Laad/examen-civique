@@ -26,8 +26,17 @@ de réussir la prochaine vraie tentative** (40 questions / 45 min / réussite à
   chaque mauvaise option viole le principe — la compétence se généralise à des cas inédits.
 - **Score de préparation** : maîtrise pondérée par les quotas, pénalités de couverture inégale
   et de lenteur sous chrono. Vert seulement si ≥ 90 % **et** 3 examens blancs complets ≥ 36/40.
+- **Explications bilingues** : la question reste en français (comme l'examen), l'explication
+  s'affiche en arabe (RTL) ou en anglais, avec le texte français en dessous. Traductions dans
+  `content/translations/*.i18n.json`, fusionnées au build.
+- **Journal d'erreurs** : questions dont la dernière réponse est fausse (ou ratées ≥2 fois),
+  triées par taux d'erreur, avec drill « Rejouer mes erreurs ».
 - **PWA installable et hors-ligne** : contenu embarqué dans le bundle, service worker,
   progression en localStorage.
+
+Les fonctionnalités destinées au futur tier payant (bilingue, journal d'erreurs) sont
+marquées « Premium » dans l'UI mais débloquées pour tous pendant la phase de validation.
+Le point de branchement du paywall est unique : [src/lib/entitlements.ts](src/lib/entitlements.ts).
 
 ## Démarrer
 
