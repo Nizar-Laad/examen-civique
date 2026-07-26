@@ -125,8 +125,8 @@ button { font: inherit; cursor: pointer; }
 
 .badge.premium { background: linear-gradient(120deg, #fbe8c0, #f6d47e); color: #7a5300; }
 
-.lang-row { display: flex; gap: 8px; }
-.lang-chip { flex: 1; text-align: center; font-weight: 600; padding: 10px 8px; }
+.lang-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.lang-chip { text-align: center; font-weight: 600; padding: 10px 6px; margin: 0 !important; }
 .lang-chip.active { border-color: var(--bleu); background: #eef2ff; color: var(--bleu); }
 
 .explanation-main { margin-top: 6px; }

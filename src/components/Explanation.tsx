@@ -3,6 +3,8 @@ import { PRINCIPLE_LABELS } from '../lib/examModel';
 import { useAppState } from '../lib/store';
 import { isPremium } from '../lib/entitlements';
 
+const RTL_LANGS = new Set(['ar', 'fa']);
+
 /**
  * Explication d'une question, dans la langue choisie par l'utilisateur.
  * La question reste en français (comme à l'examen) ; seule l'explication
@@ -25,7 +27,7 @@ export default function Explanation({ question, verdict }: { question: Question;
       {verdict && !isSituation && <strong>{verdict}</strong>}
       {translated ? (
         <>
-          <div lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} className="explanation-main">
+          <div lang={lang} dir={RTL_LANGS.has(lang) ? 'rtl' : 'ltr'} className="explanation-main">
             {translated}
           </div>
           <div className="explanation-fr-fallback">{question.explanation.fr}</div>

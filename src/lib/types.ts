@@ -37,7 +37,17 @@ export interface Question {
 export type SessionMode = 'practice' | 'exam' | 'review';
 
 /** langue d'affichage des explications (la question reste en français, comme l'examen) */
-export type ExplanationLang = 'fr' | 'ar' | 'en';
+export type ExplanationLang =
+  | 'fr'
+  | 'ar'
+  | 'en'
+  | 'tr'
+  | 'es'
+  | 'pt'
+  | 'ru'
+  | 'ta'
+  | 'zh'
+  | 'fa';
 
 export interface AttemptLog {
   qid: string;

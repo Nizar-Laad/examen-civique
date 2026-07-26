@@ -8,6 +8,13 @@ const LANGS: { id: ExplanationLang; label: string }[] = [
   { id: 'fr', label: 'Français' },
   { id: 'ar', label: 'العربية' },
   { id: 'en', label: 'English' },
+  { id: 'tr', label: 'Türkçe' },
+  { id: 'es', label: 'Español' },
+  { id: 'pt', label: 'Português' },
+  { id: 'ru', label: 'Русский' },
+  { id: 'ta', label: 'தமிழ்' },
+  { id: 'zh', label: '中文' },
+  { id: 'fa', label: 'فارسی' },
 ];
 import { EXAM, THEME_KEYS, THEME_LABELS, SUBTHEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
 import { QUESTIONS, connaissance, situations } from '../lib/content';
