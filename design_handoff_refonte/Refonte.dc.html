@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300..800;1,400&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Arabic:wght@400..700&display=swap" rel="stylesheet"><style>body{margin:0;background:#e8e6e1;font-family:'Public Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#1d3a8a}a:hover{color:#14285f}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}*{box-sizing:border-box}.sx::-webkit-scrollbar{width:0}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}</style></helmet>
+
+<section style="padding:40px 44px 52px">
+<div style="display:flex;align-items:baseline;gap:10px;margin:0 0 6px"><a href="#t1" style="font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#1a1a1a;color:#fff;border-radius:4px;text-decoration:none">1</a><span style="font:600 13px system-ui,sans-serif;color:#1a1a1a">Refonte — prototype interactif + variantes d'accueil</span></div>
+<p style="font:400 12px/1.6 system-ui,sans-serif;color:rgba(0,0,0,.55);max-width:780px;margin:0 0 8px"><strong>Principe directeur :</strong> l'app garde tout son moteur (FSRS, calibration, score de préparation) mais n'affiche plus les mécaniques — elle affiche <em>la prochaine décision</em>. Un seul bouton compte sur l'accueil : la séance du jour. Le reste est consultable, jamais imposé. Typo Public Sans + Instrument Serif, palette dérivée de vos variables (<code>--bleu #1d3a8a</code>, <code>--rouge #c8102e</code>, <code>--vert #1a7f37</code>) sur un fond papier chaud plutôt que le gris-bleu par défaut.</p>
+<p style="font:400 12px/1.6 system-ui,sans-serif;color:rgba(0,0,0,.55);max-width:780px;margin:0 0 26px"><a href="#1a">1a</a> est cliquable de bout en bout : choix de langue → date d'examen → accueil → séance (réponse, confiance, correction) → examen blanc chronométré → résultat. <a href="#1b">1b</a> et <a href="#1c">1c</a> sont deux autres façons de dire « êtes-vous prêt ? ». <a href="#1d">1d</a> montre le même accueil en arabe RTL.</p>
+
+<div style="display:flex;flex-wrap:wrap;gap:30px;align-items:flex-start">
+
+<div id="1a" style="display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;align-items:baseline;gap:8px;font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)"><a href="#1a" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none">1a</a>Prototype interactif complet — cliquez</div>
+<div style="width:398px;padding:4px;background:#1a1a1c;border-radius:46px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)">
+<div style="width:390px;height:812px;background:#f5f3ef;border-radius:42px;overflow:hidden;position:relative;color:#16181d">
+<div style="position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px 6px;font:600 12px 'Public Sans';color:#16181d;z-index:6;pointer-events:none"><span>9:41</span><span style="letter-spacing:2px">▮▮▮</span></div>
+
+<sc-if value="{{ isOb1 }}" hint-placeholder-val="{{ true }}">
+<div style="position:absolute;inset:0;background:#14285f;color:#fff;padding:88px 28px 32px;display:flex;flex-direction:column">
+<div style="display:flex;gap:0;width:52px;height:4px;border-radius:2px;overflow:hidden;margin-bottom:28px"><span style="flex:1;background:#1d3a8a"></span><span style="flex:1;background:#fff"></span><span style="flex:1;background:#c8102e"></span></div>
+<div style="font:400 40px/1.05 'Instrument Serif',serif;letter-spacing:-.01em">Choisissez votre langue</div>
+<p style="font:400 14px/1.55 'Public Sans';color:rgba(255,255,255,.62);margin:12px 0 26px">Les questions restent en français, comme à l'examen. Les explications s'affichent dans votre langue.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<sc-for list="{{ langs }}" as="l" hint-placeholder-count="6">
+<button onClick="{{ l.pick }}" style="{{ l.style }}"><span style="font:600 16px 'Public Sans'">{{ l.native }}</span><span style="font:400 12px 'Public Sans';opacity:.55">{{ l.name }}</span></button>
+</sc-for>
+</div>
+<div style="flex:1"></div>
+<button onClick="{{ toOb2 }}" style="width:100%;padding:17px;border:none;border-radius:16px;background:#fff;color:#14285f;font:700 16px 'Public Sans'">Continuer</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isOb2 }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;background:#14285f;color:#fff;padding:88px 28px 32px;display:flex;flex-direction:column">
+<div style="display:flex;width:52px;height:4px;border-radius:2px;overflow:hidden;margin-bottom:28px"><span style="flex:1;background:#1d3a8a"></span><span style="flex:1;background:#fff"></span><span style="flex:1;background:#c8102e"></span></div>
+<div style="font:400 40px/1.05 'Instrument Serif',serif">Quand passez-vous l'examen ?</div>
+<p style="font:400 14px/1.55 'Public Sans';color:rgba(255,255,255,.62);margin:12px 0 26px">Ça nous sert à calculer votre objectif quotidien. Vous pourrez le changer.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{ dates }}" as="d" hint-placeholder-count="4">
+<button onClick="{{ d.pick }}" style="{{ d.style }}"><span style="font:600 16px 'Public Sans'">{{ d.label }}</span><span style="font:400 13px 'Public Sans';opacity:.6">{{ d.sub }}</span></button>
+</sc-for>
+</div>
+<div style="flex:1"></div>
+<button onClick="{{ finishOb }}" style="width:100%;padding:17px;border:none;border-radius:16px;background:#fff;color:#14285f;font:700 16px 'Public Sans'">C'est parti</button>
+<button onClick="{{ finishOb }}" style="width:100%;margin-top:6px;padding:12px;border:none;background:none;color:rgba(255,255,255,.5);font:500 13px 'Public Sans'">Je ne sais pas encore</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}">
+<div class="sx" style="position:absolute;inset:0;overflow-y:auto;padding:44px 0 96px">
+<div style="background:#14285f;color:#fff;padding:22px 22px 26px;border-radius:0 0 28px 28px">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:9px"><span style="display:flex;width:22px;height:14px;border-radius:2px;overflow:hidden"><span style="flex:1;background:#1d3a8a"></span><span style="flex:1;background:#fff"></span><span style="flex:1;background:#c8102e"></span></span><span style="font:600 13px 'Public Sans';letter-spacing:.02em">Examen civique</span></div>
+<button onClick="{{ goProgress }}" style="border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font:600 11.5px 'Public Sans';padding:6px 11px;border-radius:99px">{{ examCountdown }}</button>
+</div>
+<div style="display:flex;align-items:flex-end;gap:16px;margin-top:22px">
+<div style="position:relative;width:104px;height:104px;flex:none">
+<div style="position:absolute;inset:0;border-radius:50%;background:{{ arc }}"></div>
+<div style="position:absolute;inset:9px;border-radius:50%;background:#14285f;display:grid;place-items:center"><div style="text-align:center"><div style="font:400 34px/1 'Instrument Serif',serif">{{ readiness }}<span style="font-size:18px">%</span></div><div style="font:600 8.5px 'Public Sans';letter-spacing:.09em;color:rgba(255,255,255,.5);margin-top:3px">PRÉPARATION</div></div></div>
+</div>
+<div style="padding-bottom:6px">
+<div style="font:400 26px/1.12 'Instrument Serif',serif">Presque prêt.</div>
+<p style="font:400 13px/1.45 'Public Sans';color:rgba(255,255,255,.62);margin:6px 0 0">Vous passeriez probablement, mais c'est fragile. Encore 2 examens blancs réussis.</p>
+</div>
+</div>
+</div>
+
+<div style="padding:0 18px">
+<div style="margin-top:-14px;background:#fff;border:1px solid #e4e1da;border-radius:22px;padding:18px;box-shadow:0 10px 24px -16px rgba(20,40,95,.35)">
+<div style="display:flex;align-items:center;justify-content:space-between"><span style="font:700 10.5px 'Public Sans';letter-spacing:.1em;color:#b45309">VOTRE SÉANCE DU JOUR</span><span style="font:500 12px 'Public Sans';color:#6b6f7a">~9 min</span></div>
+<div style="font:600 19px/1.3 'Public Sans';margin:9px 0 4px">12 questions, choisies là où vous perdez des points</div>
+<p style="font:400 13px/1.45 'Public Sans';color:#6b6f7a;margin:0 0 14px">7 à réviser · 3 repères historiques · 2 mises en situation</p>
+<button onClick="{{ startSession }}" style="width:100%;padding:16px;border:none;border-radius:15px;background:#1d3a8a;color:#fff;font:700 16px 'Public Sans'">Commencer</button>
+</div>
+
+<div style="display:flex;align-items:center;gap:7px;margin:16px 2px 14px">
+<span style="font:600 12px 'Public Sans';color:#6b6f7a;margin-right:2px">5 jours d'affilée</span>
+<sc-for list="{{ streakDots }}" as="d" hint-placeholder-count="7">
+<span style="{{ d.style }}"></span>
+</sc-for>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<button onClick="{{ startExam }}" style="text-align:left;background:#fff;border:1px solid #e4e1da;border-radius:18px;padding:15px 15px 16px">
+<div style="width:30px;height:30px;border-radius:9px;background:#eef2ff;display:grid;place-items:center;font:700 13px 'Public Sans';color:#1d3a8a">45'</div>
+<div style="font:600 14.5px 'Public Sans';margin-top:10px">Examen blanc</div>
+<div style="font:400 12px/1.35 'Public Sans';color:#6b6f7a;margin-top:2px">40 q · conditions réelles</div>
+</button>
+<button onClick="{{ startSession }}" style="text-align:left;background:#fff;border:1px solid #e4e1da;border-radius:18px;padding:15px 15px 16px">
+<div style="width:30px;height:30px;border-radius:9px;background:#fdeeee;display:grid;place-items:center;font:700 13px 'Public Sans';color:#c8102e">11</div>
+<div style="font:600 14.5px 'Public Sans';margin-top:10px">Mes erreurs</div>
+<div style="font:400 12px/1.35 'Public Sans';color:#6b6f7a;margin-top:2px">à rejouer</div>
+</button>
+</div>
+
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:20px;padding:16px 16px 8px;margin-top:12px">
+<div style="font:600 14.5px 'Public Sans';margin-bottom:3px">Ce qui vous coûte le plus de points</div>
+<div style="font:400 12px 'Public Sans';color:#6b6f7a;margin-bottom:12px">Classé par points perdus à l'examen réel, pas par score.</div>
+<sc-for list="{{ weak }}" as="w" hint-placeholder-count="3">
+<button onClick="{{ startSession }}" style="width:100%;display:flex;align-items:center;gap:12px;padding:11px 0;background:none;border:none;border-top:1px solid #f0eee9;text-align:left">
+<span style="flex:1"><span style="display:block;font:500 13.5px 'Public Sans';color:#16181d">{{ w.name }}</span><span style="display:block;font:400 11.5px 'Public Sans';color:#6b6f7a;margin-top:1px">{{ w.cost }}</span></span>
+<span style="width:52px;height:6px;border-radius:3px;background:#f0eee9;overflow:hidden;flex:none"><span style="{{ w.bar }}"></span></span>
+<span style="font:600 12px 'Public Sans';color:#6b6f7a;width:30px;text-align:right">{{ w.pct }}</span>
+</button>
+</sc-for>
+</div>
+<p style="font:400 11px/1.5 'Public Sans';color:#9a9ba2;text-align:center;margin:16px 8px 0">Application d'entraînement non officielle · questions de connaissance : Ministère de l'Intérieur (Licence Ouverte)</p>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isProgress }}" hint-placeholder-val="{{ false }}">
+<div class="sx" style="position:absolute;inset:0;overflow-y:auto;padding:56px 18px 96px">
+<div style="font:400 32px/1.1 'Instrument Serif',serif;margin-bottom:4px">Ma progression</div>
+<p style="font:400 13px/1.5 'Public Sans';color:#6b6f7a;margin:0 0 18px">Le vert n'arrive qu'à 90 % de préparation <em>et</em> 3 examens blancs à 36/40 ou plus.</p>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:20px;padding:16px">
+<div style="font:600 14.5px 'Public Sans';margin-bottom:12px">Précision par thème</div>
+<sc-for list="{{ themes }}" as="t" hint-placeholder-count="6">
+<div style="display:flex;align-items:center;gap:11px;padding:8px 0"><span style="flex:1;font:400 13px 'Public Sans'">{{ t.name }}</span><span style="width:76px;height:7px;border-radius:4px;background:#f0eee9;overflow:hidden;flex:none"><span style="{{ t.bar }}"></span></span><span style="font:600 12px 'Public Sans';color:#6b6f7a;width:32px;text-align:right">{{ t.pct }}</span></div>
+</sc-for>
+</div>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:20px;padding:16px;margin-top:12px">
+<div style="font:600 14.5px 'Public Sans';margin-bottom:2px">Examens blancs</div>
+<div style="font:400 12px 'Public Sans';color:#6b6f7a;margin-bottom:10px">Seuil de réussite : 32/40</div>
+<sc-for list="{{ mocks }}" as="m" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #f0eee9"><span style="flex:1;font:400 13px 'Public Sans'">{{ m.date }}</span><span style="font:700 14px 'Public Sans';color:{{ m.color }}">{{ m.score }}</span></div>
+</sc-for>
+</div>
+<div style="background:#fdf1e3;border:1px solid #f3dfc0;border-radius:20px;padding:15px;margin-top:12px">
+<div style="font:600 13.5px 'Public Sans';color:#8a4a08">4 bonnes réponses « pas sûr(e) »</div>
+<p style="font:400 12.5px/1.5 'Public Sans';color:#8a4a08;margin:5px 0 0;opacity:.8">Elles restent dans votre file de révision. Deviner juste n'est pas savoir.</p>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSession }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;background:#f5f3ef">
+<div style="padding:52px 18px 0">
+<div style="display:flex;align-items:center;gap:12px">
+<button onClick="{{ quit }}" style="width:34px;height:34px;border-radius:50%;border:1px solid #e4e1da;background:#fff;color:#6b6f7a;font:400 18px/1 'Public Sans';flex:none">×</button>
+<span style="flex:1;height:7px;border-radius:4px;background:#e4e1da;overflow:hidden"><span style="display:block;height:100%;border-radius:4px;background:#1d3a8a;transition:width .35s;width:{{ sessProgress }}"></span></span>
+<span style="font:600 12.5px 'Public Sans';color:#6b6f7a;flex:none">{{ sessCount }}</span>
+</div>
+</div>
+<div class="sx" style="flex:1;overflow-y:auto;padding:20px 18px 20px">
+<div style="display:flex;gap:6px;margin-bottom:12px"><span style="font:700 10px 'Public Sans';letter-spacing:.09em;padding:5px 10px;border-radius:99px;background:{{ tagBg }};color:{{ tagFg }}">{{ tag }}</span></div>
+<div style="font:600 21px/1.35 'Public Sans';letter-spacing:-.01em;text-wrap:pretty;margin-bottom:18px">{{ prompt }}</div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<sc-for list="{{ options }}" as="o" hint-placeholder-count="4">
+<button onClick="{{ o.pick }}" style="{{ o.style }}"><span style="{{ o.letterStyle }}">{{ o.letter }}</span><span style="flex:1;font:400 15px/1.4 'Public Sans';text-wrap:pretty">{{ o.text }}</span><span style="font:600 15px 'Public Sans';color:{{ o.markColor }}">{{ o.mark }}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{ revealed }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top:16px;animation:rise .28s ease-out">
+<div style="display:flex;align-items:center;gap:9px;margin-bottom:10px"><span style="font:700 15px 'Public Sans';color:{{ verdictColor }}">{{ verdict }}</span><span style="font:400 12.5px 'Public Sans';color:#6b6f7a">{{ verdictSub }}</span></div>
+<div style="background:#fff;border:1px solid #e4e1da;border-left:3px solid {{ expAccent }};border-radius:6px 16px 16px 6px;padding:14px 15px">
+<div style="font:700 11px 'Public Sans';letter-spacing:.07em;color:{{ expAccent }};margin-bottom:7px">{{ expTitle }}</div>
+<div dir="rtl" lang="ar" style="font:400 15.5px/1.85 'Noto Sans Arabic',sans-serif;color:#16181d">{{ expAr }}</div>
+<div style="margin-top:11px;padding-top:10px;border-top:1px dashed #e4e1da;font:400 13px/1.6 'Public Sans';color:#6b6f7a">{{ expFr }}</div>
+</div>
+</div>
+</sc-if>
+</div>
+<div style="padding:12px 18px 26px;background:#fff;border-top:1px solid #e4e1da">
+<sc-if value="{{ askSure }}" hint-placeholder-val="{{ false }}">
+<div><div style="font:500 12.5px 'Public Sans';color:#6b6f7a;text-align:center;margin-bottom:9px">Vous en êtes sûr(e) ?</div>
+<div style="display:flex;gap:9px"><button onClick="{{ validSure }}" style="flex:1;padding:15px;border-radius:15px;border:none;background:#1d3a8a;color:#fff;font:700 15px 'Public Sans'">Oui, sûr(e)</button><button onClick="{{ validUnsure }}" style="flex:1;padding:15px;border-radius:15px;border:1.5px solid #e4d5b8;background:#fdf7ec;color:#8a4a08;font:700 15px 'Public Sans'">Je devine</button></div></div>
+</sc-if>
+<sc-if value="{{ waitPick }}" hint-placeholder-val="{{ true }}">
+<button disabled style="width:100%;padding:16px;border-radius:15px;border:none;background:#e4e1da;color:#9a9ba2;font:700 16px 'Public Sans'">Choisissez une réponse</button>
+</sc-if>
+<sc-if value="{{ revealed }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ next }}" style="width:100%;padding:16px;border-radius:15px;border:none;background:#16181d;color:#fff;font:700 16px 'Public Sans'">{{ nextLabel }}</button>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSessDone }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;background:#14285f;color:#fff;padding:110px 30px 34px;display:flex;flex-direction:column;text-align:center">
+<div style="font:400 22px 'Instrument Serif',serif;color:rgba(255,255,255,.7)">Séance terminée</div>
+<div style="font:400 92px/1 'Instrument Serif',serif;margin:14px 0 6px">{{ sessScore }}</div>
+<div style="font:400 14px 'Public Sans';color:rgba(255,255,255,.6)">bonnes réponses</div>
+<div style="background:rgba(255,255,255,.09);border-radius:18px;padding:16px;margin-top:26px;text-align:left">
+<div style="font:600 13.5px 'Public Sans';margin-bottom:4px">Préparation : {{ readiness }}% <span style="color:#9fd3ad">+2 pts</span></div>
+<p style="font:400 12.5px/1.5 'Public Sans';color:rgba(255,255,255,.6);margin:0">Les 2 questions ratées reviennent demain. Les 3 devinées reviennent dans 2 jours.</p>
+</div>
+<div style="flex:1"></div>
+<button onClick="{{ startSession }}" style="width:100%;padding:17px;border:none;border-radius:16px;background:#fff;color:#14285f;font:700 16px 'Public Sans'">Encore 12 questions</button>
+<button onClick="{{ quit }}" style="width:100%;margin-top:6px;padding:13px;border:none;background:none;color:rgba(255,255,255,.55);font:600 14px 'Public Sans'">Retour à l'accueil</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isExamIntro }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;padding:64px 24px 30px;display:flex;flex-direction:column;background:#f5f3ef">
+<button onClick="{{ quit }}" style="width:34px;height:34px;border-radius:50%;border:1px solid #e4e1da;background:#fff;color:#6b6f7a;font:400 18px/1 'Public Sans'">×</button>
+<div style="font:400 36px/1.08 'Instrument Serif',serif;margin:22px 0 10px">Examen blanc</div>
+<p style="font:400 14px/1.55 'Public Sans';color:#6b6f7a;margin:0 0 22px">Comme le vrai : aucune correction avant la fin, le chrono ne s'arrête pas.</p>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:20px;overflow:hidden">
+<sc-for list="{{ examFacts }}" as="f" hint-placeholder-count="4">
+<div style="display:flex;align-items:baseline;gap:14px;padding:14px 16px;border-top:1px solid #f0eee9"><span style="font:400 22px/1 'Instrument Serif',serif;color:#1d3a8a;width:54px;flex:none">{{ f.v }}</span><span style="font:400 13.5px/1.4 'Public Sans';color:#16181d">{{ f.k }}</span></div>
+</sc-for>
+</div>
+<div style="flex:1"></div>
+<button onClick="{{ examBegin }}" style="width:100%;padding:17px;border:none;border-radius:16px;background:#1d3a8a;color:#fff;font:700 16px 'Public Sans'">Lancer le chrono</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isExamRun }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;background:#fff">
+<div style="padding:50px 18px 12px;border-bottom:1px solid #f0eee9">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="font:600 13px 'Public Sans';color:#6b6f7a">Question {{ examNo }} <span style="color:#c2c0ba">/ 40</span></span>
+<span style="display:flex;align-items:center;gap:7px"><span style="width:7px;height:7px;border-radius:50%;background:#c8102e"></span><span style="font:700 15px 'Public Sans';font-variant-numeric:tabular-nums">{{ clock }}</span></span>
+</div>
+<div style="display:flex;gap:2px;margin-top:11px">
+<sc-for list="{{ examTicks }}" as="t" hint-placeholder-count="40">
+<span style="{{ t.style }}"></span>
+</sc-for>
+</div>
+</div>
+<div class="sx" style="flex:1;overflow-y:auto;padding:20px 18px">
+<div style="font:600 20px/1.35 'Public Sans';text-wrap:pretty;margin-bottom:18px">{{ prompt }}</div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<sc-for list="{{ examOptions }}" as="o" hint-placeholder-count="4">
+<button onClick="{{ o.pick }}" style="{{ o.style }}"><span style="{{ o.letterStyle }}">{{ o.letter }}</span><span style="flex:1;font:400 15px/1.4 'Public Sans';text-wrap:pretty">{{ o.text }}</span></button>
+</sc-for>
+</div>
+</div>
+<div style="display:flex;gap:9px;padding:12px 18px 26px;border-top:1px solid #f0eee9">
+<button onClick="{{ examPrev }}" style="width:56px;padding:15px 0;border-radius:15px;border:1px solid #e4e1da;background:#fff;color:#16181d;font:600 15px 'Public Sans'">←</button>
+<button onClick="{{ examNext }}" style="flex:1;padding:15px;border-radius:15px;border:none;background:#1d3a8a;color:#fff;font:700 15px 'Public Sans'">{{ examNextLabel }}</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isExamDone }}" hint-placeholder-val="{{ false }}">
+<div class="sx" style="position:absolute;inset:0;overflow-y:auto;background:#f5f3ef">
+<div style="background:#14285f;color:#fff;padding:96px 26px 30px;text-align:center;border-radius:0 0 28px 28px">
+<div style="font:600 11px 'Public Sans';letter-spacing:.12em;color:rgba(255,255,255,.55)">RÉSULTAT · EXAMEN BLANC</div>
+<div style="font:400 86px/1 'Instrument Serif',serif;margin:12px 0 4px">34<span style="font-size:34px;color:rgba(255,255,255,.5)">/40</span></div>
+<div style="display:inline-block;background:#1a7f37;padding:6px 14px;border-radius:99px;font:700 12.5px 'Public Sans';margin-top:6px">Réussi — seuil 32/40</div>
+<p style="font:400 13px/1.5 'Public Sans';color:rgba(255,255,255,.6);margin:16px 0 0">2e examen blanc réussi sur les 3 nécessaires pour passer au vert.</p>
+</div>
+<div style="padding:18px">
+<div style="font:600 15px 'Public Sans';margin-bottom:10px">Les 6 à revoir</div>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:18px;padding:15px">
+<div style="font:600 10px 'Public Sans';letter-spacing:.09em;color:#b45309;margin-bottom:7px">MISE EN SITUATION · LAÏCITÉ</div>
+<div style="font:500 14.5px/1.4 'Public Sans';margin-bottom:11px">Vous venez d'être recruté(e) comme agent d'accueil dans une mairie. Pouvez-vous porter un signe religieux visible pendant votre service ?</div>
+<div style="display:flex;gap:8px;align-items:flex-start;font:400 13px/1.4 'Public Sans';color:#c8102e;margin-bottom:5px"><span style="font-weight:700">✗</span><span>Oui, c'est une liberté personnelle garantie par la Constitution</span></div>
+<div style="display:flex;gap:8px;align-items:flex-start;font:400 13px/1.4 'Public Sans';color:#1a7f37"><span style="font-weight:700">✓</span><span>Non, les agents du service public sont soumis à une stricte neutralité</span></div>
+</div>
+<button onClick="{{ startSession }}" style="width:100%;margin-top:12px;padding:16px;border:none;border-radius:15px;background:#1d3a8a;color:#fff;font:700 15.5px 'Public Sans'">Rejouer ces 6 questions</button>
+<button onClick="{{ quit }}" style="width:100%;margin-top:8px;padding:14px;border:1px solid #e4e1da;border-radius:15px;background:#fff;color:#16181d;font:600 15px 'Public Sans'">Retour à l'accueil</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ showTabs }}" hint-placeholder-val="{{ false }}">
+<nav style="position:absolute;bottom:0;left:0;right:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-top:1px solid #e4e1da;display:flex;padding:9px 12px 26px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<button onClick="{{ t.go }}" style="{{ t.style }}"><span style="{{ t.dotStyle }}"></span><span>{{ t.label }}</span></button>
+</sc-for>
+</nav>
+</sc-if>
+
+</div></div>
+</div>
+
+<div id="1b" style="display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;align-items:baseline;gap:8px;font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)"><a href="#1b" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none">1b</a>Accueil « verdict d'abord » — zéro chiffre en haut</div>
+<div style="width:398px;padding:4px;background:#1a1a1c;border-radius:46px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)">
+<div style="width:390px;height:812px;background:#f5f3ef;border-radius:42px;overflow:hidden;position:relative;color:#16181d">
+<div style="position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px 6px;font:600 12px 'Public Sans'"><span>9:41</span><span style="letter-spacing:2px">▮▮▮</span></div>
+<div style="padding:56px 20px 0">
+<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:26px"><span style="display:flex;align-items:center;gap:9px"><span style="display:flex;width:22px;height:14px;border-radius:2px;overflow:hidden"><span style="flex:1;background:#1d3a8a"></span><span style="flex:1;background:#fff;border-top:1px solid #eee;border-bottom:1px solid #eee"></span><span style="flex:1;background:#c8102e"></span></span><span style="font:600 13px 'Public Sans'">Examen civique</span></span><span style="font:500 12px 'Public Sans';color:#6b6f7a">5 jours d'affilée · 🔥</span></div>
+<div style="font:400 15px 'Public Sans';color:#6b6f7a">Si vous passiez l'examen aujourd'hui :</div>
+<div style="font:400 54px/1.02 'Instrument Serif',serif;margin:10px 0 0;color:#b45309">vous passeriez<br><span style="font-style:italic">de justesse</span>.</div>
+<div style="display:flex;gap:5px;margin:22px 0 8px">
+<span style="flex:1;height:8px;border-radius:4px;background:#1a7f37"></span><span style="flex:1;height:8px;border-radius:4px;background:#1a7f37"></span><span style="flex:1;height:8px;border-radius:4px;background:#b45309"></span><span style="flex:1;height:8px;border-radius:4px;background:#e4e1da"></span><span style="flex:1;height:8px;border-radius:4px;background:#e4e1da"></span>
+</div>
+<div style="display:flex;justify-content:space-between;font:400 11px 'Public Sans';color:#9a9ba2"><span>pas prêt</span><span>de justesse</span><span>confortable</span></div>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:22px;padding:18px;margin-top:22px">
+<div style="font:600 16px 'Public Sans';margin-bottom:12px">Deux choses à corriger</div>
+<div style="display:flex;gap:12px;padding:11px 0;border-top:1px solid #f0eee9"><span style="font:400 20px/1 'Instrument Serif',serif;color:#c8102e;width:34px">−4</span><span style="flex:1"><span style="display:block;font:500 13.5px 'Public Sans'">Repères historiques</span><span style="display:block;font:400 11.5px 'Public Sans';color:#6b6f7a">≈4 points perdus sur 40</span></span></div>
+<div style="display:flex;gap:12px;padding:11px 0;border-top:1px solid #f0eee9"><span style="font:400 20px/1 'Instrument Serif',serif;color:#c8102e;width:34px">−3</span><span style="flex:1"><span style="display:block;font:500 13.5px 'Public Sans'">Parlement et lois</span><span style="display:block;font:400 11.5px 'Public Sans';color:#6b6f7a">≈3 points perdus sur 40</span></span></div>
+<button style="width:100%;margin-top:12px;padding:16px;border:none;border-radius:15px;background:#1d3a8a;color:#fff;font:700 16px 'Public Sans'">Corriger ça maintenant · 12 q</button>
+</div>
+<button style="width:100%;margin-top:10px;padding:15px;border:1px solid #e4e1da;border-radius:15px;background:#fff;text-align:left;font:600 14.5px 'Public Sans'">Examen blanc chronométré <span style="font-weight:400;color:#6b6f7a">— 45 min</span></button>
+<p style="font:400 12px/1.5 'Public Sans';color:#9a9ba2;margin-top:16px">Le détail du score, la couverture du programme et l'historique sont dans l'onglet Progression.</p>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:rgba(255,255,255,.94);border-top:1px solid #e4e1da;display:flex;padding:9px 12px 26px">
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:#1d3a8a"><span style="width:6px;height:6px;border-radius:50%;background:#1d3a8a"></span>Accueil</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>S'entraîner</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>Examen</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>Progression</button>
+</nav>
+</div></div>
+</div>
+
+<div id="1c" style="display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;align-items:baseline;gap:8px;font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)"><a href="#1c" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none">1c</a>Accueil « feuille d'examen » — 40 cases, métaphore du vrai test</div>
+<div style="width:398px;padding:4px;background:#1a1a1c;border-radius:46px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)">
+<div style="width:390px;height:812px;background:#14181f;border-radius:42px;overflow:hidden;position:relative;color:#f4f2ee">
+<div style="position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px 6px;font:600 12px 'Public Sans';color:#f4f2ee"><span>9:41</span><span style="letter-spacing:2px">▮▮▮</span></div>
+<div style="padding:58px 22px 0">
+<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:30px"><span style="font:600 13px 'Public Sans';letter-spacing:.02em">Examen civique</span><span style="border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:5px 11px;font:600 11.5px 'Public Sans';color:rgba(255,255,255,.75)">J−24</span></div>
+<div style="font:400 13px 'Public Sans';color:rgba(255,255,255,.5)">Sur 40 questions, vous en tenez</div>
+<div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 20px"><span style="font:400 74px/1 'Instrument Serif',serif">29</span><span style="font:400 20px 'Instrument Serif',serif;color:rgba(255,255,255,.45)">il en faut 32</span></div>
+<div style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px">
+<span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span>
+<span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span>
+<span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#1a7f37"></span><span style="aspect-ratio:1;border-radius:4px;background:#b45309"></span>
+<span style="aspect-ratio:1;border-radius:4px;background:#b45309"></span><span style="aspect-ratio:1;border-radius:4px;background:#b45309"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09);outline:1.5px dashed rgba(255,255,255,.3);outline-offset:-1px"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span><span style="aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.09)"></span>
+</div>
+<div style="display:flex;gap:16px;margin-top:14px;font:400 11px 'Public Sans';color:rgba(255,255,255,.45)"><span style="display:flex;align-items:center;gap:5px"><span style="width:8px;height:8px;border-radius:2px;background:#1a7f37"></span>acquises</span><span style="display:flex;align-items:center;gap:5px"><span style="width:8px;height:8px;border-radius:2px;background:#b45309"></span>fragiles</span><span style="display:flex;align-items:center;gap:5px"><span style="width:8px;height:8px;border-radius:2px;background:rgba(255,255,255,.15)"></span>à travailler</span></div>
+<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:17px;margin-top:24px">
+<div style="font:700 10.5px 'Public Sans';letter-spacing:.1em;color:#e8b473">GAGNER 3 CASES AUJOURD'HUI</div>
+<div style="font:600 17px/1.3 'Public Sans';margin:8px 0 12px">12 questions sur vos 3 cases les plus fragiles</div>
+<button style="width:100%;padding:16px;border:none;border-radius:14px;background:#f4f2ee;color:#14181f;font:700 15.5px 'Public Sans'">Commencer · 9 min</button>
+</div>
+<div style="display:flex;gap:9px;margin-top:10px">
+<button style="flex:1;padding:14px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:none;color:#f4f2ee;font:600 13.5px 'Public Sans'">Examen blanc</button>
+<button style="flex:1;padding:14px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:none;color:#f4f2ee;font:600 13.5px 'Public Sans'">Mes 11 erreurs</button>
+</div>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:rgba(20,24,31,.9);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.09);display:flex;padding:9px 12px 26px">
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:#f4f2ee"><span style="width:6px;height:6px;border-radius:50%;background:#f4f2ee"></span>Accueil</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:rgba(255,255,255,.4)"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>S'entraîner</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:rgba(255,255,255,.4)"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>Examen</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px 'Public Sans';color:rgba(255,255,255,.4)"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>Progression</button>
+</nav>
+</div></div>
+</div>
+
+<div id="1d" style="display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;align-items:baseline;gap:8px;font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)"><a href="#1d" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none">1d</a>Le même accueil en arabe (RTL) — questions toujours en français</div>
+<div style="width:398px;padding:4px;background:#1a1a1c;border-radius:46px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)">
+<div dir="rtl" lang="ar" style="width:390px;height:812px;background:#f5f3ef;border-radius:42px;overflow:hidden;position:relative;color:#16181d;font-family:'Noto Sans Arabic',sans-serif">
+<div dir="ltr" style="position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px 6px;font:600 12px 'Public Sans'"><span>9:41</span><span style="letter-spacing:2px">▮▮▮</span></div>
+<div style="background:#14285f;color:#fff;padding:66px 22px 26px;border-radius:0 0 28px 28px">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="display:flex;align-items:center;gap:9px"><span style="display:flex;width:22px;height:14px;border-radius:2px;overflow:hidden"><span style="flex:1;background:#1d3a8a"></span><span style="flex:1;background:#fff"></span><span style="flex:1;background:#c8102e"></span></span><span style="font:600 14px 'Noto Sans Arabic'">الامتحان المدني</span></span>
+<span style="border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);padding:6px 11px;border-radius:99px;font:600 12px 'Noto Sans Arabic'">24 يوماً</span>
+</div>
+<div style="display:flex;align-items:flex-end;gap:16px;margin-top:22px">
+<div style="position:relative;width:104px;height:104px;flex:none">
+<div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(#b45309 0turn 0.73turn, rgba(255,255,255,.14) 0.73turn 1turn)"></div>
+<div style="position:absolute;inset:9px;border-radius:50%;background:#14285f;display:grid;place-items:center"><div style="text-align:center"><div dir="ltr" style="font:400 34px/1 'Instrument Serif',serif">73%</div><div style="font:600 9px 'Noto Sans Arabic';color:rgba(255,255,255,.5);margin-top:3px">الاستعداد</div></div></div>
+</div>
+<div style="padding-bottom:6px"><div style="font:700 21px/1.35 'Noto Sans Arabic'">أنت قريب من الجاهزية</div><p style="font:400 13px/1.7 'Noto Sans Arabic';color:rgba(255,255,255,.62);margin:6px 0 0">ستنجح على الأرجح، لكن النتيجة غير مستقرة. تبقى امتحانان تجريبيان.</p></div>
+</div>
+</div>
+<div style="padding:0 18px">
+<div style="margin-top:-14px;background:#fff;border:1px solid #e4e1da;border-radius:22px;padding:18px;box-shadow:0 10px 24px -16px rgba(20,40,95,.35)">
+<div style="display:flex;align-items:center;justify-content:space-between"><span style="font:700 11px 'Noto Sans Arabic';letter-spacing:0;color:#b45309">جلسة اليوم</span><span style="font:500 12px 'Noto Sans Arabic';color:#6b6f7a">9 دقائق</span></div>
+<div style="font:700 18px/1.5 'Noto Sans Arabic';margin:8px 0 4px">12 سؤالاً، مختارة حيث تفقد النقاط</div>
+<p style="font:400 13px/1.7 'Noto Sans Arabic';color:#6b6f7a;margin:0 0 14px">7 للمراجعة · 3 تاريخ · 2 حالات عملية</p>
+<button style="width:100%;padding:16px;border:none;border-radius:15px;background:#1d3a8a;color:#fff;font:700 16px 'Noto Sans Arabic'">ابدأ</button>
+</div>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:20px;padding:16px;margin-top:12px">
+<div style="font:700 15px 'Noto Sans Arabic';margin-bottom:3px">أكثر ما يفقدك النقاط</div>
+<div style="font:400 12.5px/1.7 'Noto Sans Arabic';color:#6b6f7a;margin-bottom:10px">مرتّبة حسب النقاط المفقودة في الامتحان الحقيقي.</div>
+<div style="display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid #f0eee9"><span style="flex:1;font:400 13.5px 'Noto Sans Arabic'">محطات تاريخية</span><span style="width:52px;height:6px;border-radius:3px;background:#f0eee9;overflow:hidden"><span style="display:block;height:100%;width:42%;background:#c8102e;border-radius:3px"></span></span><span dir="ltr" style="font:600 12px 'Public Sans';color:#6b6f7a;width:30px;text-align:left">42%</span></div>
+<div style="display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid #f0eee9"><span style="flex:1;font:400 13.5px 'Noto Sans Arabic'">البرلمان والقوانين</span><span style="width:52px;height:6px;border-radius:3px;background:#f0eee9;overflow:hidden"><span style="display:block;height:100%;width:55%;background:#c8102e;border-radius:3px"></span></span><span dir="ltr" style="font:600 12px 'Public Sans';color:#6b6f7a;width:30px;text-align:left">55%</span></div>
+<div style="display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid #f0eee9"><span style="flex:1;font:400 13.5px 'Noto Sans Arabic'">العلمانية</span><span style="width:52px;height:6px;border-radius:3px;background:#f0eee9;overflow:hidden"><span style="display:block;height:100%;width:67%;background:#b45309;border-radius:3px"></span></span><span dir="ltr" style="font:600 12px 'Public Sans';color:#6b6f7a;width:30px;text-align:left">67%</span></div>
+</div>
+<div style="background:#fff;border:1px solid #e4e1da;border-radius:18px;padding:15px;margin-top:12px">
+<div style="font:400 12px 'Public Sans';color:#9a9ba2;margin-bottom:6px">السؤال يبقى بالفرنسية كما في الامتحان</div>
+<div dir="ltr" style="font:600 14px/1.4 'Public Sans'">Déclarer ses revenus aux services fiscaux est :</div>
+</div>
+<div style="height:96px"></div>
+</div>
+<nav dir="rtl" style="position:absolute;bottom:0;left:0;right:0;background:rgba(255,255,255,.94);border-top:1px solid #e4e1da;display:flex;padding:9px 12px 26px">
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 12px 'Noto Sans Arabic';color:#1d3a8a"><span style="width:6px;height:6px;border-radius:50%;background:#1d3a8a"></span>الرئيسية</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 12px 'Noto Sans Arabic';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>تدرّب</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 12px 'Noto Sans Arabic';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>امتحان</button>
+<button style="flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 12px 'Noto Sans Arabic';color:#9a9ba2"><span style="width:6px;height:6px;border-radius:50%;background:transparent"></span>تقدّمي</button>
+</nav>
+</div></div>
+</div>
+
+</div>
+<p style="margin:26px 0 0;font:12px/1.6 system-ui,sans-serif;color:rgba(0,0,0,.5)">À essayer ensuite : « garde <a href="#1a">1a</a> mais mets le verdict en mots de <a href="#1b">1b</a> » · « décline <a href="#1c">1c</a> sur tout le parcours » · « ajoute l'écran Réviser et le paywall Premium »</p>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1720,&quot;height&quot;:980}}">
+const QS = [
+  {tag:'MISE EN SITUATION · LAÏCITÉ', kind:'situation',
+   prompt:"Vous venez d'être recruté(e) comme agent d'accueil dans une mairie. Pouvez-vous porter un signe religieux visible pendant votre service ?",
+   options:["Oui, c'est une liberté personnelle garantie par la Constitution","Oui, si les usagers ne s'en plaignent pas","Non, sauf autorisation écrite du maire","Non, les agents du service public sont soumis à une stricte neutralité"],
+   correct:3, expTitle:'PRINCIPE TESTÉ · NEUTRALITÉ DU SERVICE PUBLIC',
+   expFr:"Les agents publics sont soumis à une obligation de neutralité : aucun signe religieux visible pendant le service. Cette règle ne vaut pas pour les usagers, qui gardent leur liberté religieuse.",
+   expAr:"يخضع موظفو الخدمة العمومية لواجب الحياد: يُمنع ارتداء أي رمز ديني ظاهر أثناء العمل. هذه القاعدة لا تنطبق على المرتفقين الذين يحتفظون بحريتهم الدينية."},
+  {tag:'ÉGALITÉ', kind:'connaissance',
+   prompt:"Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+   options:["Sa religion","Son expérience professionnelle","Son orientation sexuelle","Son intention d'avoir des enfants"],
+   correct:1, expTitle:'POURQUOI',
+   expFr:"Seules les questions liées au poste sont autorisées : compétences, expérience, formation. Les questions sur la religion, la vie privée ou la santé sont des discriminations interdites par la loi.",
+   expAr:"يُسمح فقط بالأسئلة المتعلقة بالمنصب: المهارات، الخبرة، التكوين. أما الأسئلة عن الدين أو الحياة الخاصة أو الصحة فهي تمييز يحرّمه القانون."},
+  {tag:'DEVISE ET SYMBOLES', kind:'connaissance',
+   prompt:'Complétez les paroles de la Marseillaise « Allons enfants de la patrie… »',
+   options:['« …la liberté guide nos pas »','« …le jour de gloire est arrivé »','« …aux armes citoyens »',"« …l'étendard sanglant est levé »"],
+   correct:1, expTitle:'POURQUOI',
+   expFr:"Le premier vers est : « Allons enfants de la patrie, le jour de gloire est arrivé ! ». Écrite par Rouget de Lisle en 1792, la Marseillaise est l'hymne national.",
+   expAr:"البيت الأول هو: « Allons enfants de la patrie, le jour de gloire est arrivé ! ». كتبها روجيه دو ليل عام 1792، وهي النشيد الوطني الفرنسي."}
+];
+
+const LANGS = [
+  {native:'Français', name:'français'},{native:'العربية', name:'arabe'},
+  {native:'English', name:'anglais'},{native:'Türkçe', name:'turc'},
+  {native:'Português', name:'portugais'},{native:'Русский', name:'russe'}
+];
+
+const DATES = [
+  {label:'Dans moins d\u2019un mois', sub:'objectif : 20 questions/jour'},
+  {label:'Dans 1 à 3 mois', sub:'objectif : 12 questions/jour'},
+  {label:'Dans plus de 3 mois', sub:'objectif : 6 questions/jour'},
+];
+
+const OPT_BASE = 'display:flex;gap:11px;align-items:center;width:100%;padding:15px 14px;border-radius:16px;text-align:left;transition:background .15s,border-color .15s;';
+const LET_BASE = 'flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:700 13px "Public Sans";';
+
+class Component extends DCLogic {
+  state = { screen:'ob1', lang:1, dateIdx:1, qi:0, sel:null, revealed:false, sure:null, score:0, examI:13, examSel:null, secs:31*60+7 };
+
+  componentDidMount(){ this.t = setInterval(()=>{ if(this.state.screen==='examRun') this.setState(s=>({secs:Math.max(0,s.secs-1)})); },1000); }
+  componentWillUnmount(){ clearInterval(this.t); }
+
+  go = (screen)=>this.setState({screen});
+
+  renderVals(){
+    const s = this.state, q = QS[s.qi % QS.length];
+    const readiness = 73 + s.score * 2;
+    const sc = s.screen;
+
+    const optStyle = (i)=>{
+      if(!s.revealed) return OPT_BASE + (s.sel===i
+        ? 'border:1.5px solid #1d3a8a;background:#eef2ff;'
+        : 'border:1.5px solid #e4e1da;background:#fff;');
+      if(i===q.correct) return OPT_BASE+'border:1.5px solid #1a7f37;background:#e9f7ee;';
+      if(i===s.sel) return OPT_BASE+'border:1.5px solid #c8102e;background:#fdeeee;';
+      return OPT_BASE+'border:1.5px solid #ece9e3;background:#fff;opacity:.55;';
+    };
+    const letStyle = (i)=>{
+      if(!s.revealed) return LET_BASE + (s.sel===i?'background:#1d3a8a;color:#fff;':'background:#f5f3ef;color:#6b6f7a;');
+      if(i===q.correct) return LET_BASE+'background:#1a7f37;color:#fff;';
+      if(i===s.sel) return LET_BASE+'background:#c8102e;color:#fff;';
+      return LET_BASE+'background:#f5f3ef;color:#9a9ba2;';
+    };
+    const correct = s.sel===q.correct;
+
+    return {
+      isOb1: sc==='ob1', isOb2: sc==='ob2', isHome: sc==='home', isProgress: sc==='progress',
+      isSession: sc==='session', isSessDone: sc==='sessDone',
+      isExamIntro: sc==='examIntro', isExamRun: sc==='examRun', isExamDone: sc==='examDone',
+      showTabs: sc==='home' || sc==='progress',
+
+      langs: LANGS.map((l,i)=>({...l, pick:()=>this.setState({lang:i}),
+        style:'display:flex;flex-direction:column;gap:2px;align-items:flex-start;padding:14px;border-radius:15px;color:#fff;text-align:left;'+(s.lang===i?'border:1.5px solid #fff;background:rgba(255,255,255,.16);':'border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);')})),
+      toOb2: ()=>this.go('ob2'),
+      dates: DATES.map((d,i)=>({...d, pick:()=>this.setState({dateIdx:i}),
+        style:'display:flex;flex-direction:column;gap:2px;align-items:flex-start;padding:15px 16px;border-radius:15px;color:#fff;text-align:left;width:100%;'+(s.dateIdx===i?'border:1.5px solid #fff;background:rgba(255,255,255,.16);':'border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);')})),
+      finishOb: ()=>this.go('home'),
+
+      readiness,
+      arc: 'conic-gradient(#b45309 0turn '+(readiness/100)+'turn, rgba(255,255,255,.14) '+(readiness/100)+'turn 1turn)',
+      examCountdown: 'Examen dans 24 j',
+      goProgress: ()=>this.go('progress'),
+      startSession: ()=>this.setState({screen:'session', qi:0, sel:null, revealed:false, sure:null, score:0}),
+      startExam: ()=>this.go('examIntro'),
+      quit: ()=>this.go('home'),
+      streakDots: [1,1,1,1,1,0,0].map(v=>({style:'width:20px;height:20px;border-radius:7px;flex:none;'+(v?'background:#1d3a8a;':'background:#e4e1da;')})),
+      weak: [
+        {name:'Repères historiques', cost:'≈4 points perdus sur 40', pct:'42%', bar:'display:block;height:100%;width:42%;background:#c8102e;border-radius:3px'},
+        {name:'Parlement et lois', cost:'≈3 points perdus sur 40', pct:'55%', bar:'display:block;height:100%;width:55%;background:#c8102e;border-radius:3px'},
+        {name:'Laïcité (mises en situation)', cost:'≈2 points perdus sur 40', pct:'67%', bar:'display:block;height:100%;width:67%;background:#b45309;border-radius:3px'}
+      ],
+      themes: [
+        ['Principes et valeurs',88,'#1a7f37'],['Institutions',61,'#b45309'],['Droits et devoirs',79,'#b45309'],
+        ['Histoire et culture',47,'#c8102e'],['Vivre en société',84,'#1a7f37'],['Mises en situation',71,'#b45309']
+      ].map(([name,p,c])=>({name, pct:p+'%', bar:'display:block;height:100%;width:'+p+'%;background:'+c+';border-radius:4px'})),
+      mocks: [
+        {date:'12 juillet', score:'34/40', color:'#1a7f37'},
+        {date:'3 juillet · temps écoulé', score:'29/40', color:'#c8102e'},
+        {date:'24 juin', score:'26/40', color:'#c8102e'}
+      ],
+
+      tag: q.tag, tagBg: q.kind==='situation'?'#fdf1e3':'#eef2ff', tagFg: q.kind==='situation'?'#8a4a08':'#1d3a8a',
+      prompt: q.prompt,
+      sessProgress: Math.round((s.qi/12)*100)+'%',
+      sessCount: (s.qi+1)+' / 12',
+      options: q.options.map((text,i)=>({
+        text, letter:'ABCD'[i], pick:()=>{ if(!s.revealed) this.setState({sel:i}); },
+        style:optStyle(i), letterStyle:letStyle(i),
+        mark: s.revealed ? (i===q.correct?'✓':(i===s.sel?'✗':'')) : '',
+        markColor: i===q.correct?'#1a7f37':'#c8102e'
+      })),
+      revealed: s.revealed, askSure: s.sel!==null && !s.revealed, waitPick: s.sel===null && !s.revealed,
+      validSure: ()=>this.setState(p=>({revealed:true, sure:true, score:p.sel===q.correct?p.score+1:p.score})),
+      validUnsure: ()=>this.setState(p=>({revealed:true, sure:false, score:p.sel===q.correct?p.score+1:p.score})),
+      verdict: correct ? (s.sure?'Correct.':'Correct — mais devinée.') : 'Incorrect.',
+      verdictColor: correct ? (s.sure?'#1a7f37':'#b45309') : '#c8102e',
+      verdictSub: correct ? (s.sure?'Revient dans 6 jours':'Revient dans 2 jours') : 'Revient demain',
+      expAccent: q.kind==='situation'?'#b45309':'#1d3a8a',
+      expTitle: q.expTitle, expFr: q.expFr, expAr: q.expAr,
+      next: ()=>{ if(s.qi>=2) this.go('sessDone'); else this.setState(p=>({qi:p.qi+1, sel:null, revealed:false, sure:null})); },
+      nextLabel: s.qi>=2 ? 'Terminer la séance' : 'Question suivante',
+      sessScore: s.score+'/3',
+
+      examFacts: [
+        {v:'40', k:'questions — 28 connaissances, 12 mises en situation'},
+        {v:'45', k:'minutes, sans pause'},
+        {v:'32', k:'bonnes réponses pour réussir'},
+        {v:'0', k:'correction avant la fin'}
+      ],
+      examBegin: ()=>this.setState({screen:'examRun', examSel:null}),
+      examNo: 14,
+      clock: Math.floor(s.secs/60)+':'+String(s.secs%60).padStart(2,'0'),
+      examTicks: Array.from({length:40},(_,i)=>({style:'flex:1;height:4px;border-radius:2px;'+(i<12?'background:#1d3a8a;':(i===13?'background:#16181d;':'background:#e4e1da;'))})),
+      examOptions: QS[0].options.map((text,i)=>({
+        text, letter:'ABCD'[i], pick:()=>this.setState({examSel:i}),
+        style: OPT_BASE + (s.examSel===i?'border:1.5px solid #1d3a8a;background:#eef2ff;':'border:1.5px solid #e4e1da;background:#fff;'),
+        letterStyle: LET_BASE + (s.examSel===i?'background:#1d3a8a;color:#fff;':'background:#f5f3ef;color:#6b6f7a;')
+      })),
+      examPrev: ()=>{}, examNext: ()=>this.go('examDone'),
+      examNextLabel: s.examSel===null ? 'Passer sans répondre' : 'Question suivante',
+
+      tabs: [['home','Accueil'],['session',"S'entraîner"],['examIntro','Examen'],['progress','Progression']].map(([id,label])=>({
+        label, go: ()=>this.go(id),
+        style:'flex:1;border:none;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px "Public Sans";color:'+(sc===id?'#1d3a8a':'#9a9ba2')+';',
+        dotStyle:'width:6px;height:6px;border-radius:50%;background:'+(sc===id?'#1d3a8a':'transparent')+';'
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

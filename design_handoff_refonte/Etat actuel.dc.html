@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><style>body{margin:0;background:#e8e6e1;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}a{color:#1d3a8a}a:hover{color:#14285f}</style></helmet>
+<section style="padding:40px 44px 48px">
+<div style="display:flex;align-items:baseline;gap:10px;margin:0 0 6px"><span style="font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#1a1a1a;color:#fff;border-radius:4px">ÉTAT ACTUEL</span><span style="font:600 13px system-ui,sans-serif;color:#1a1a1a">Recréation fidèle de l'app existante — src/index.css, App.tsx, Dashboard.tsx, Practice.tsx, Exam.tsx, QuestionPlay.tsx</span></div>
+<p style="font:400 12px/1.6 system-ui,sans-serif;color:rgba(0,0,0,.55);max-width:760px;margin:0 0 26px">Rendu tel quel : styles par défaut, densité élevée, emoji comme icônes, chaque écran est une pile de cartes. Ce que je lis dans le code : le moteur est excellent (FSRS, calibration de confiance, score de préparation pondéré par quotas) mais l'interface expose les mécaniques plutôt que la décision suivante. C'est la base de la refonte.</p>
+<div style="display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start">
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)">Accueil (Dashboard.tsx)</div>
+<div style="width:390px;height:760px;overflow:hidden;background:#f6f7fb;border:1px solid rgba(0,0,0,.12);border-radius:10px;position:relative;color:#1a1d29">
+<div style="height:100%;overflow:hidden;padding:0 16px 96px">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px"><h1 style="font-size:1.05rem;margin:0;color:#1d3a8a;line-height:1.25">Examen civique</h1><span style="font-size:.72rem;color:#5c6270">entraînement · naturalisation</span></div>
+<div style="background:#fff;border:1px solid #e2e5ee;border-radius:14px;padding:16px;margin:12px 0;text-align:center">
+<div style="font-size:2.6rem;font-weight:800;line-height:1;color:#b45309">73%</div>
+<div style="font-size:.85rem;color:#5c6270;margin-top:4px">score de préparation — <strong>Presque prêt(e)</strong></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;text-align:left">
+<div style="background:#f6f7fb;border-radius:10px;padding:10px 12px"><div style="font-size:1.25rem;font-weight:700">81%</div><div style="font-size:.72rem;color:#5c6270">maîtrise pondérée quotas</div></div>
+<div style="background:#f6f7fb;border-radius:10px;padding:10px 12px"><div style="font-size:1.25rem;font-weight:700">64%</div><div style="font-size:.72rem;color:#5c6270">du programme couvert (≥3 essais)</div></div>
+<div style="background:#f6f7fb;border-radius:10px;padding:10px 12px"><div style="font-size:1.25rem;font-weight:700">−4.2 pt</div><div style="font-size:.72rem;color:#5c6270">pénalité couverture inégale</div></div>
+<div style="background:#f6f7fb;border-radius:10px;padding:10px 12px"><div style="font-size:1.25rem;font-weight:700">−3.8 pt</div><div style="font-size:.72rem;color:#5c6270">pénalité lenteur sous chrono</div></div>
+</div></div>
+<div style="background:#fff;border:1px solid #e2e5ee;border-radius:14px;padding:16px;margin:12px 0">
+<h3 style="margin:0 0 2px;font-size:1rem;line-height:1.25">La réussite est probable mais fragile. Consolidez ces points faibles :</h3>
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="flex:1;font-size:.88rem">Histoire, géographie et culture · Repères historiques</span><span style="flex:2;height:8px;background:#e2e5ee;border-radius:4px;overflow:hidden;display:block"><div style="width:42%;height:100%;border-radius:4px;background:#c8102e"></div></span><span style="width:44px;text-align:right;font-size:.82rem;color:#5c6270">42%</span></div>
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="flex:1;font-size:.88rem">Système institutionnel et politique · Parlement et lois</span><span style="flex:2;height:8px;background:#e2e5ee;border-radius:4px;overflow:hidden;display:block"><div style="width:55%;height:100%;border-radius:4px;background:#c8102e"></div></span><span style="width:44px;text-align:right;font-size:.82rem;color:#5c6270">55%</span></div>
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="flex:1;font-size:.88rem">Principe · Laïcité</span><span style="flex:2;height:8px;background:#e2e5ee;border-radius:4px;overflow:hidden;display:block"><div style="width:67%;height:100%;border-radius:4px;background:#b45309"></div></span><span style="width:44px;text-align:right;font-size:.82rem;color:#5c6270">67%</span></div>
+<p style="font-size:.78rem;color:#5c6270;line-height:1.45">Vert = ≥90% de préparation <em>et</em> 3 examens blancs complets à ≥36/40. Examens blancs réussis récemment : 1/3.</p>
+</div>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;background:#1d3a8a;border:1px solid #1d3a8a;color:#fff;font-size:1rem;text-align:center;font-weight:600">📆 À réviser aujourd'hui <span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;color:#1a1d29;font-size:1rem;text-align:left;margin-top:10px">🎯 Séance d'entraînement</button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;color:#1a1d29;font-size:1rem;text-align:left;margin-top:10px">⏱ Examen blanc (conditions réelles)</button>
+<div style="background:#fff;border:1px solid #e2e5ee;border-radius:14px;padding:16px;margin:12px 0">
+<h3 style="margin:0 0 6px;font-size:1rem">📕 Journal d'erreurs <span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:99px;background:linear-gradient(120deg,#fbe8c0,#f6d47e);color:#7a5300">Premium</span></h3>
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="flex:1;font-size:.88rem;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">Déclarer ses revenus aux services fiscaux est :</span><span style="font-size:.82rem;color:#c8102e">3✗/4</span></div>
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="flex:1;font-size:.88rem">Qui est le chef des armées ?</span><span style="font-size:.82rem;color:#c8102e">2✗/3</span></div>
+</div>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e5ee;display:flex;justify-content:center;gap:4px;padding:6px 8px 10px">
+<button style="flex:1;max-width:160px;border:none;background:#eef2ff;color:#1d3a8a;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🏠</span><span>Accueil</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">📆</span><span>Réviser<span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🎯</span><span>Entraîner</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">⏱</span><span>Examen</span></button>
+</nav>
+</div></div>
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)">Entraîner — menu (Practice.tsx)</div>
+<div style="width:390px;height:760px;overflow:hidden;background:#f6f7fb;border:1px solid rgba(0,0,0,.12);border-radius:10px;position:relative;color:#1a1d29">
+<div style="padding:0 16px">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px"><h1 style="font-size:1.05rem;margin:0;color:#1d3a8a">Examen civique</h1><span style="font-size:.72rem;color:#5c6270">entraînement · naturalisation</span></div>
+<h2 style="line-height:1.25;font-size:1.5rem">Entraînement</h2>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;background:#1d3a8a;border:1px solid #1d3a8a;color:#fff;font-size:1rem;text-align:center;font-weight:600">🎯 Séance ciblée (points faibles × poids examen)</button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">📆 À réviser aujourd'hui <span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">📕 Mes erreurs <span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">11</span> <span style="display:inline-block;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:99px;background:linear-gradient(120deg,#fbe8c0,#f6d47e);color:#7a5300">Premium</span></button>
+<h3 style="line-height:1.25;font-size:1.17rem">Par thème</h3>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left">Principes et valeurs de la République <span style="font-size:.78rem;color:#5c6270">(35 questions)</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">Système institutionnel et politique <span style="font-size:.78rem;color:#5c6270">(53 questions)</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">Droits et devoirs <span style="font-size:.78rem;color:#5c6270">(36 questions)</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">Histoire, géographie et culture <span style="font-size:.78rem;color:#5c6270">(76 questions)</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">Vivre dans la société française <span style="font-size:.78rem;color:#5c6270">(43 questions)</span></button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px">Mises en situation <span style="font-size:.78rem;color:#5c6270">(36 questions)</span></button>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e5ee;display:flex;justify-content:center;gap:4px;padding:6px 8px 10px">
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🏠</span><span>Accueil</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">📆</span><span>Réviser<span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></span></button>
+<button style="flex:1;max-width:160px;border:none;background:#eef2ff;color:#1d3a8a;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🎯</span><span>Entraîner</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">⏱</span><span>Examen</span></button>
+</nav>
+</div></div>
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)">Question corrigée (QuestionPlay.tsx + Explanation.tsx)</div>
+<div style="width:390px;height:760px;overflow:hidden;background:#f6f7fb;border:1px solid rgba(0,0,0,.12);border-radius:10px;position:relative;color:#1a1d29">
+<div style="padding:0 16px">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px"><h1 style="font-size:1.05rem;margin:0;color:#1d3a8a">Examen civique</h1><span style="font-size:.72rem;color:#5c6270">entraînement · naturalisation</span></div>
+<div style="height:6px;background:#e2e5ee;border-radius:3px;overflow:hidden;margin:8px 0 16px"><div style="height:100%;width:30%;background:#1d3a8a"></div></div>
+<div style="background:#fff;border:1px solid #e2e5ee;border-radius:14px;padding:16px;margin:12px 0">
+<div><span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:99px;margin-right:6px;margin-bottom:8px;background:#e8ecfa;color:#1d3a8a">Fiscalité et solidarité</span></div>
+<p style="font-size:1.08rem;font-weight:600;margin:4px 0 14px">Déclarer ses revenus aux services fiscaux est :</p>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #e2e5ee;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#5c6270">A</span><span>Facultatif si on gagne peu</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #c8102e;background:#fdeeee;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #c8102e;background:#c8102e;color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700">B</span><span>Réservé aux personnes de nationalité française</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #1a7f37;background:#e9f7ee;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #1a7f37;background:#1a7f37;color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700">C</span><span>Une obligation légale pour toute personne résidant en France</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #e2e5ee;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#5c6270">D</span><span>Nécessaire uniquement pour les propriétaires</span></button>
+<div style="border-left:3px solid #1d3a8a;background:#f2f5fd;padding:12px 14px;border-radius:0 10px 10px 0;margin-top:14px;font-size:.95rem;line-height:1.5"><strong>Incorrect.</strong><div style="margin-top:6px">Toute personne résidant en France doit déclarer chaque année ses revenus à l'administration fiscale, même si elle n'est pas imposable. C'est une obligation légale qui participe au financement des services publics.</div></div>
+</div>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;background:#1d3a8a;border:1px solid #1d3a8a;color:#fff;font-size:1rem;text-align:center;font-weight:600">Question suivante</button>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e5ee;display:flex;justify-content:center;gap:4px;padding:6px 8px 10px">
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🏠</span><span>Accueil</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">📆</span><span>Réviser<span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></span></button>
+<button style="flex:1;max-width:160px;border:none;background:#eef2ff;color:#1d3a8a;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🎯</span><span>Entraîner</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">⏱</span><span>Examen</span></button>
+</nav>
+</div></div>
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="font:400 11px system-ui,sans-serif;color:rgba(0,0,0,.55)">Examen blanc en cours (Exam.tsx)</div>
+<div style="width:390px;height:760px;overflow:hidden;background:#f6f7fb;border:1px solid rgba(0,0,0,.12);border-radius:10px;position:relative;color:#1a1d29">
+<div style="padding:0 16px">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px"><h1 style="font-size:1.05rem;margin:0;color:#1d3a8a">Examen civique</h1><span style="font-size:.72rem;color:#5c6270">entraînement · naturalisation</span></div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px"><span style="font-size:1rem">Question 14/40 · 12 répondues</span><span style="font-variant-numeric:tabular-nums;font-weight:700;font-size:1rem">31:07</span></div>
+<div style="height:6px;background:#e2e5ee;border-radius:3px;overflow:hidden;margin:8px 0 16px"><div style="height:100%;width:30%;background:#1d3a8a"></div></div>
+<div style="background:#fff;border:1px solid #e2e5ee;border-radius:14px;padding:16px;margin:12px 0">
+<div><span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:99px;margin-right:6px;margin-bottom:8px;background:#fdf1e3;color:#b45309">Mise en situation</span></div>
+<p style="font-size:1.08rem;font-weight:600;margin:4px 0 14px">Vous venez d'être recruté(e) comme agent d'accueil dans une mairie. Pouvez-vous porter un signe religieux visible pendant votre service ?</p>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #e2e5ee;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#5c6270">A</span><span>Oui, c'est une liberté personnelle garantie par la Constitution</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #1d3a8a;background:#eef2ff;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #1d3a8a;color:#1d3a8a;display:grid;place-items:center;font-size:.82rem;font-weight:700">B</span><span>Non, les agents du service public sont soumis à une stricte neutralité</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #e2e5ee;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#5c6270">C</span><span>Oui, si les usagers ne s'en plaignent pas</span></button>
+<button style="display:flex;gap:10px;align-items:flex-start;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:left;margin-top:10px"><span style="flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #e2e5ee;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#5c6270">D</span><span>Non, sauf autorisation écrite du maire</span></button>
+</div>
+<div style="display:flex;gap:10px;margin-top:14px">
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:center;font-weight:600">← Précédente</button>
+<button style="display:block;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2e5ee;background:#fff;font-size:1rem;text-align:center;font-weight:600">Suivante →</button>
+</div>
+</div>
+<nav style="position:absolute;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e2e5ee;display:flex;justify-content:center;gap:4px;padding:6px 8px 10px">
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🏠</span><span>Accueil</span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">📆</span><span>Réviser<span style="background:#c8102e;color:#fff;border-radius:99px;font-size:.65rem;padding:1px 6px;margin-left:4px">23</span></span></button>
+<button style="flex:1;max-width:160px;border:none;background:none;color:#5c6270;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">🎯</span><span>Entraîner</span></button>
+<button style="flex:1;max-width:160px;border:none;background:#eef2ff;color:#1d3a8a;font-size:.72rem;font-weight:600;padding:6px 4px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font-size:1.25rem;line-height:1">⏱</span><span>Examen</span></button>
+</nav>
+</div></div>
+
+</div>
+</section>
+</x-dc>
+</body>
+</html>

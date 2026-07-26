@@ -1,0 +1,102 @@
+import { useState } from 'react';
+import type { ExplanationLang } from '../lib/types';
+import { setExplanationLang, useAppState } from '../lib/store';
+import { setUiPrefs, type ExamHorizon } from '../uiPrefs';
+
+const MAIN_LANGS: { id: ExplanationLang; native: string; latin: string }[] = [
+  { id: 'fr', native: 'Français', latin: 'French' },
+  { id: 'ar', native: 'العربية', latin: 'Arabic' },
+  { id: 'en', native: 'English', latin: 'English' },
+  { id: 'tr', native: 'Türkçe', latin: 'Turkish' },
+  { id: 'pt', native: 'Português', latin: 'Portuguese' },
+  { id: 'ru', native: 'Русский', latin: 'Russian' },
+];
+const MORE_LANGS: { id: ExplanationLang; native: string; latin: string }[] = [
+  { id: 'es', native: 'Español', latin: 'Spanish' },
+  { id: 'ta', native: 'தமிழ்', latin: 'Tamil' },
+  { id: 'zh', native: '中文', latin: 'Chinese' },
+  { id: 'fa', native: 'فارسی', latin: 'Persian' },
+];
+
+const HORIZONS: { id: Exclude<ExamHorizon, null>; label: string; sub: string }[] = [
+  { id: 'lt1m', label: "Dans moins d'un mois", sub: 'objectif : 20 questions/jour' },
+  { id: '1to3m', label: 'Dans 1 à 3 mois', sub: 'objectif : 12 questions/jour' },
+  { id: 'gt3m', label: 'Dans plus de 3 mois', sub: 'objectif : 6 questions/jour' },
+];
+
+/** Premier lancement : langue des explications puis échéance d'examen (handoff §1-2). */
+export default function Onboarding({ onDone }: { onDone: () => void }) {
+  const [step, setStep] = useState<1 | 2>(1);
+  const [showMore, setShowMore] = useState(false);
+  const [horizon, setHorizon] = useState<Exclude<ExamHorizon, null>>('1to3m');
+  const { settings } = useAppState();
+
+  function finish(h: ExamHorizon) {
+    setUiPrefs({ onboarded: true, examHorizon: h });
+    onDone();
+  }
+
+  if (step === 1) {
+    const langs = showMore ? [...MAIN_LANGS, ...MORE_LANGS] : MAIN_LANGS;
+    return (
+      <div className="ob-panel">
+        <div className="tricolor"><i /><i /><i /></div>
+        <h1 className="ob-title">Choisissez votre langue</h1>
+        <p className="ob-body">
+          Les questions restent en français, comme à l'examen. Les explications s'affichent dans
+          votre langue.
+        </p>
+        <div className="ob-langgrid">
+          {langs.map((l) => (
+            <button
+              key={l.id}
+              className={`ob-cell ${settings.explanationLang === l.id ? 'selected' : ''}`}
+              onClick={() => setExplanationLang(l.id)}
+            >
+              <span className="native">{l.native}</span>
+              <span className="latin">{l.latin}</span>
+            </button>
+          ))}
+        </div>
+        {!showMore && (
+          <button className="ob-more" onClick={() => setShowMore(true)}>
+            Autre langue…
+          </button>
+        )}
+        <div className="ob-spacer" />
+        <button className="ob-cta" onClick={() => setStep(2)}>
+          Continuer
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="ob-panel">
+      <div className="tricolor"><i /><i /><i /></div>
+      <h1 className="ob-title">Quand passez-vous l'examen ?</h1>
+      <p className="ob-body">
+        Ça nous sert à calculer votre objectif quotidien. Vous pourrez le changer.
+      </p>
+      <div className="ob-choices">
+        {HORIZONS.map((h) => (
+          <button
+            key={h.id}
+            className={`ob-choice ${horizon === h.id ? 'selected' : ''}`}
+            onClick={() => setHorizon(h.id)}
+          >
+            <span className="label">{h.label}</span>
+            <span className="sub">{h.sub}</span>
+          </button>
+        ))}
+      </div>
+      <div className="ob-spacer" />
+      <button className="ob-cta" onClick={() => finish(horizon)}>
+        C'est parti
+      </button>
+      <button className="ob-ghost" onClick={() => finish(null)}>
+        Je ne sais pas encore
+      </button>
+    </div>
+  );
+}

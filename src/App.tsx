@@ -1,65 +1,98 @@
 import { useState } from 'react';
-import Dashboard from './views/Dashboard';
-import Practice, { type Selection } from './views/Practice';
-import Exam from './views/Exam';
+import type { Question } from './lib/types';
 import { useAppState } from './lib/store';
-import { isDue } from './lib/scheduler';
+import { mistakeJournal } from './lib/stats';
+import { useUiPrefs, dailyGoal } from './uiPrefs';
+import { buildDailyQueue } from './sessionQueues';
+import Onboarding from './views/Onboarding';
+import Home from './views/Home';
+import Practice from './views/Practice';
+import Progression from './views/Progression';
+import Exam from './views/Exam';
+import SessionPlayer from './components/SessionPlayer';
 
-type Tab = 'accueil' | 'reviser' | 'entrainer' | 'examen';
+type Tab = 'home' | 'entrainer' | 'examen' | 'progress';
 
-const TABS: { id: Tab; ico: string; label: string }[] = [
-  { id: 'accueil', ico: '🏠', label: 'Accueil' },
-  { id: 'reviser', ico: '📆', label: 'Réviser' },
-  { id: 'entrainer', ico: '🎯', label: 'Entraîner' },
-  { id: 'examen', ico: '⏱', label: 'Examen' },
+const TABS: { id: Tab; label: string }[] = [
+  { id: 'home', label: 'Accueil' },
+  { id: 'entrainer', label: "S'entraîner" },
+  { id: 'examen', label: 'Examen' },
+  { id: 'progress', label: 'Progression' },
 ];
 
 export default function App() {
-  const [tab, setTab] = useState<Tab>('accueil');
-  // séance à lancer directement en arrivant sur l'onglet Entraîner (ex: drill erreurs)
-  const [practiceStart, setPracticeStart] = useState<Selection | undefined>();
+  const [tab, setTab] = useState<Tab>('home');
+  const [session, setSession] = useState<Question[] | null>(null);
+  const prefs = useUiPrefs();
   const state = useAppState();
-  const dueCount = Object.values(state.cards).filter((c) => isDue(c)).length;
 
-  function go(dest: string) {
-    if (dest === 'erreurs') {
-      setPracticeStart('erreurs');
-      setTab('entrainer');
-    } else {
-      setPracticeStart(undefined);
-      setTab(dest as Tab);
-    }
+  if (!prefs.onboarded) {
+    return <Onboarding onDone={() => setTab('home')} />;
+  }
+
+  function startSession(queue: Question[]) {
+    if (queue.length === 0) return;
+    setSession(queue);
+  }
+
+  function startErrors() {
+    const mistakes = mistakeJournal(state.attempts).slice(0, 12).map((m) => m.question);
+    if (mistakes.length > 0) setSession(mistakes);
+    else setTab('entrainer');
+  }
+
+  // séance en cours → plein écran, nav cachée, la croix est la sortie
+  if (session) {
+    return (
+      <SessionPlayer
+        queue={session}
+        onExit={() => {
+          setSession(null);
+          setTab('home');
+        }}
+        onRestart={() => {
+          // relance une séance reciblée sur l'état à jour
+          setSession(buildDailyQueue(dailyGoal(prefs.examHorizon)));
+        }}
+      />
+    );
+  }
+
+  // examen → plein écran aussi (intro, épreuve, résultat gèrent leur propre sortie)
+  if (tab === 'examen') {
+    return (
+      <Exam
+        onClose={() => setTab('home')}
+        onReplay={(qs) => {
+          setTab('home');
+          setSession(qs);
+        }}
+      />
+    );
   }
 
   return (
     <>
-      <header className="topbar">
-        <h1>Examen civique</h1>
-        <span className="sub">entraînement · naturalisation</span>
-      </header>
-
-      {tab === 'accueil' && <Dashboard go={go} />}
-      {tab === 'reviser' && <Practice key="reviser" initial="revision" />}
-      {tab === 'entrainer' && (
-        <Practice key={'entrainer-' + (practiceStart ?? 'menu')} initial={practiceStart} />
+      {tab === 'home' && (
+        <Home
+          onStartSession={startSession}
+          onOpenExam={() => setTab('examen')}
+          onOpenErrors={startErrors}
+          onOpenProgress={() => setTab('progress')}
+        />
       )}
-      {tab === 'examen' && <Exam />}
+      {tab === 'entrainer' && <Practice onStartSession={startSession} />}
+      {tab === 'progress' && <Progression />}
 
-      <nav className="tabbar">
+      <nav className="nav">
         {TABS.map((t) => (
           <button
             key={t.id}
-            className={tab === t.id ? 'active' : ''}
-            onClick={() => {
-              setPracticeStart(undefined);
-              setTab(t.id);
-            }}
+            className={`nav-item ${tab === t.id ? 'active' : ''}`}
+            onClick={() => setTab(t.id)}
           >
-            <span className="ico">{t.ico}</span>
-            <span>
-              {t.label}
-              {t.id === 'reviser' && dueCount > 0 && <span className="pill-count">{dueCount}</span>}
-            </span>
+            <span className="nav-dot" />
+            <span>{t.label}</span>
           </button>
         ))}
       </nav>

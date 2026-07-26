@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ExamAnswer, Question } from '../lib/types';
-import { EXAM } from '../lib/examModel';
-import { drawExam } from '../lib/draw';
-import { logAttempt, logMock } from '../lib/store';
-import QuestionPlay from '../components/QuestionPlay';
+import { EXAM, SUBTHEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
+import { drawExam, shuffledOptionOrder } from '../lib/draw';
+import { getState, logAttempt, logMock } from '../lib/store';
+import OptionList from '../components/OptionList';
 import Explanation from '../components/Explanation';
-import { PRINCIPLE_LABELS } from '../lib/examModel';
 
 type Phase = 'intro' | 'running' | 'done';
 
@@ -14,13 +13,21 @@ interface Draft {
   ms: number;
 }
 
-export default function Exam() {
+interface Props {
+  onClose: () => void;
+  onReplay: (questions: Question[]) => void;
+}
+
+/** Examen blanc (handoff §7-9) : intro fiche, mode examen blanc sur blanc, résultat héro. */
+export default function Exam({ onClose, onReplay }: Props) {
   const [phase, setPhase] = useState<Phase>('intro');
   const [questions, setQuestions] = useState<Question[]>([]);
+  const [orders, setOrders] = useState<number[][]>([]);
   const [index, setIndex] = useState(0);
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [remaining, setRemaining] = useState(EXAM.durationMs);
   const [result, setResult] = useState<{ answers: ExamAnswer[]; timedOut: boolean } | null>(null);
+  const [openMiss, setOpenMiss] = useState<Set<string>>(new Set());
   const startedAt = useRef(0);
   const enteredQuestionAt = useRef(0);
   const draftsRef = useRef<Draft[]>([]);
@@ -31,6 +38,7 @@ export default function Exam() {
   function start() {
     const qs = drawExam();
     setQuestions(qs);
+    setOrders(qs.map((q) => shuffledOptionOrder(q)));
     setDrafts(qs.map(() => ({ chosenIndex: null, ms: 0 })));
     setIndex(0);
     setRemaining(EXAM.durationMs);
@@ -46,6 +54,11 @@ export default function Exam() {
       return next;
     });
     enteredQuestionAt.current = Date.now();
+  }
+
+  function goTo(i: number) {
+    bankTime(index);
+    setIndex(i);
   }
 
   function finish(timedOut: boolean) {
@@ -91,148 +104,213 @@ export default function Exam() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase]);
 
+  /* ---------- intro ---------- */
   if (phase === 'intro') {
     return (
-      <div>
-        <h2>Examen blanc</h2>
-        <div className="card">
-          <p className="mt0">
-            <strong>Conditions réelles :</strong> 40 questions ({EXAM.connaissanceCount} connaissances
-            + {EXAM.situationCount} mises en situation), {EXAM.durationMs / 60000} minutes, réussite
-            à {EXAM.passMark}/40. Pas de correction avant la fin.
-          </p>
-          <p className="notice">
-            Les questions de connaissance sont tirées de la liste officielle selon les quotas par
-            thème. Les mises en situation sont du contenu d'entraînement, non officiel.
-          </p>
-          <button className="btn primary" onClick={start}>Commencer l'examen blanc</button>
+      <div className="exam-intro">
+        <button className="close-btn" onClick={onClose} aria-label="Fermer">
+          ×
+        </button>
+        <h1 className="exam-title">Examen blanc</h1>
+        <p className="exam-body">
+          Comme le vrai : aucune correction avant la fin, le chrono ne s'arrête pas.
+        </p>
+        <div className="facts-card">
+          <div className="fact-row">
+            <span className="fact-val">{EXAM.totalQuestions}</span>
+            <span className="fact-label">
+              questions — {EXAM.connaissanceCount} connaissances, {EXAM.situationCount} mises en
+              situation
+            </span>
+          </div>
+          <div className="fact-row">
+            <span className="fact-val">{EXAM.durationMs / 60000}</span>
+            <span className="fact-label">minutes, sans pause</span>
+          </div>
+          <div className="fact-row">
+            <span className="fact-val">{EXAM.passMark}</span>
+            <span className="fact-label">bonnes réponses pour réussir</span>
+          </div>
+          <div className="fact-row">
+            <span className="fact-val">0</span>
+            <span className="fact-label">correction avant la fin</span>
+          </div>
         </div>
+        <div style={{ flex: 1, minHeight: 22 }} />
+        <button className="cta-primary" style={{ padding: 17, borderRadius: 16 }} onClick={start}>
+          Lancer le chrono
+        </button>
       </div>
     );
   }
 
+  /* ---------- résultat ---------- */
   if (phase === 'done' && result) {
     const score = result.answers.filter((a) => a.correct).length;
-    // banque incomplète → seuil proportionnel (80 %), sinon le vrai 32/40
     const passMark =
       questions.length === EXAM.totalQuestions
         ? EXAM.passMark
         : Math.ceil((EXAM.passMark / EXAM.totalQuestions) * questions.length);
     const passed = score >= passMark;
+    const greenScore = EXAM.greenThreshold * EXAM.totalQuestions;
+    const recentGreen = getState()
+      .mocks.slice(-EXAM.mocksRequiredForGreen)
+      .filter((m) => m.score >= greenScore).length;
     const missed = questions
       .map((q, i) => ({ q, a: result.answers[i] }))
       .filter(({ a }) => !a.correct);
+
     return (
-      <div>
-        <h2>Résultat</h2>
-        <div className="card center">
-          <div className={`result-score ${passed ? 'pass' : 'fail'}`}>{score}/{questions.length}</div>
-          <p className="mt0">
+      <div className="res-scroll">
+        <div className="res-hero">
+          <div className="res-eyebrow">RÉSULTAT · EXAMEN BLANC</div>
+          <div className="res-score">
+            {score}
+            <span className="of">/{questions.length}</span>
+          </div>
+          <span className={`res-pill ${passed ? '' : 'fail'}`}>
             {passed ? 'Réussi' : 'Échoué'} — seuil {passMark}/{questions.length}
             {result.timedOut && ' · temps écoulé'}
+          </span>
+          <p className="res-gate">
+            {score >= greenScore
+              ? `${recentGreen}${recentGreen === 1 ? 'er' : 'e'} examen blanc réussi sur les ${EXAM.mocksRequiredForGreen} nécessaires pour passer au vert.`
+              : `Le vert exige ${EXAM.mocksRequiredForGreen} examens blancs à ${greenScore}/${EXAM.totalQuestions} ou plus.`}
           </p>
         </div>
-        {missed.length > 0 && <h3>À revoir ({missed.length})</h3>}
-        {missed.map(({ q, a }) => (
-          <div className="card" key={q.id}>
-            {q.kind === 'situation' && q.principle && (
-              <span className="badge principle">{PRINCIPLE_LABELS[q.principle] ?? q.principle}</span>
-            )}
-            <p className="prompt">{q.prompt}</p>
-            {a.chosenIndex !== null ? (
-              <p>
-                Votre réponse : <span style={{ color: 'var(--rouge)' }}>{q.options[a.chosenIndex]}</span>
-              </p>
-            ) : (
-              <p style={{ color: 'var(--rouge)' }}>Sans réponse</p>
-            )}
-            <p>
-              Bonne réponse : <strong style={{ color: 'var(--vert)' }}>{q.options[q.correctIndex]}</strong>
-            </p>
-            <Explanation question={q} />
-          </div>
-        ))}
-        <button className="btn primary" onClick={() => setPhase('intro')}>Refaire un examen blanc</button>
+        <div className="res-body">
+          {missed.length > 0 && (
+            <h3 className="res-head">
+              {missed.length === 1 ? 'La question à revoir' : `Les ${missed.length} à revoir`}
+            </h3>
+          )}
+          {missed.map(({ q, a }) => (
+            <div className="miss-card" key={q.id}>
+              <div className="miss-eyebrow">
+                {q.kind === 'situation'
+                  ? `Mise en situation · ${PRINCIPLE_LABELS[q.principle ?? ''] ?? q.principle}`
+                  : SUBTHEME_LABELS[q.subTheme] ?? q.theme}
+              </div>
+              <div className="miss-prompt">{q.prompt}</div>
+              <div className="miss-ans bad">
+                <span className="x">✗</span>
+                <span>{a.chosenIndex !== null ? q.options[a.chosenIndex] : 'Sans réponse'}</span>
+              </div>
+              <div className="miss-ans good">
+                <span className="v">✓</span>
+                <span>{q.options[q.correctIndex]}</span>
+              </div>
+              {openMiss.has(q.id) ? (
+                <div style={{ marginTop: 10 }}>
+                  <Explanation question={q} />
+                </div>
+              ) : (
+                <button
+                  className="miss-toggle"
+                  onClick={() => setOpenMiss((s) => new Set(s).add(q.id))}
+                >
+                  Voir l'explication
+                </button>
+              )}
+            </div>
+          ))}
+          {missed.length > 0 && (
+            <button className="cta-primary" onClick={() => onReplay(missed.map((m) => m.q))}>
+              Rejouer ces {missed.length} question{missed.length > 1 ? 's' : ''}
+            </button>
+          )}
+          <button className="res-secondary" onClick={onClose}>
+            Retour à l'accueil
+          </button>
+        </div>
       </div>
     );
   }
 
+  /* ---------- épreuve ---------- */
   const q = questions[index];
   const minutes = Math.floor(remaining / 60000);
   const seconds = Math.floor((remaining % 60000) / 1000);
-  const answeredCount = drafts.filter((d) => d.chosenIndex !== null).length;
+  const selected = drafts[index]?.chosenIndex ?? null;
+  const isLast = index + 1 >= questions.length;
 
   return (
-    <div>
-      <div className="topbar">
-        <span>
-          Question {index + 1}/{questions.length} · {answeredCount} répondues
-        </span>
-        <span className={`timer ${remaining < 5 * 60000 ? 'low' : ''}`}>
-          {minutes}:{String(seconds).padStart(2, '0')}
-        </span>
+    <div className="exam-shell">
+      <div className="exam-head">
+        <div className="exam-head-row">
+          <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button
+              className="close-btn"
+              style={{ width: 28, height: 28, fontSize: 15 }}
+              aria-label="Abandonner l'examen"
+              onClick={() => {
+                if (window.confirm("Abandonner l'examen blanc ? Cette tentative ne sera pas comptée."))
+                  onClose();
+              }}
+            >
+              ×
+            </button>
+            <span className="exam-qnum">
+              Question {index + 1} <span className="of">/ {questions.length}</span>
+            </span>
+          </span>
+          <span className={`exam-clock ${remaining < 5 * 60000 ? 'low' : ''}`}>
+            <span className="clock-dot" />
+            {minutes}:{String(seconds).padStart(2, '0')}
+          </span>
+        </div>
+        <div className="tickbar">
+          {questions.map((_, i) => (
+            <button
+              key={i}
+              className={`tick ${i === index ? 'current' : drafts[i]?.chosenIndex !== null ? 'answered' : ''}`}
+              onClick={() => goTo(i)}
+              aria-label={`Question ${i + 1}`}
+            />
+          ))}
+        </div>
       </div>
-      <div className="progress-track">
-        <div className="progress-fill" style={{ width: `${(answeredCount / questions.length) * 100}%` }} />
+
+      <div className="exam-body-scroll">
+        <span className={`qtag ${q.kind === 'situation' ? 'situation' : ''}`}>
+          {q.kind === 'situation'
+            ? `Mise en situation · ${PRINCIPLE_LABELS[q.principle ?? ''] ?? q.principle}`
+            : SUBTHEME_LABELS[q.subTheme] ?? q.theme}
+        </span>
+        <h2 className="qprompt">{q.prompt}</h2>
+        <OptionList
+          question={q}
+          order={orders[index]}
+          selected={selected}
+          revealed={false}
+          onSelect={(chosen) =>
+            setDrafts((d) => {
+              const next = [...d];
+              next[index] = { ...next[index], chosenIndex: chosen };
+              return next;
+            })
+          }
+        />
       </div>
-      <QuestionPlay
-        key={q.id}
-        question={q}
-        mode="exam"
-        initialChoice={drafts[index].chosenIndex}
-        onSelect={(chosen) =>
-          setDrafts((d) => {
-            const next = [...d];
-            next[index] = { ...next[index], chosenIndex: chosen };
-            return next;
-          })
-        }
-        onDone={() => {}}
-      />
-      <div className="confidence-row">
-        <button
-          className="btn"
-          disabled={index === 0}
-          onClick={() => {
-            bankTime(index);
-            setIndex((i) => i - 1);
-          }}
-        >
-          ← Précédente
-        </button>
-        {index + 1 < questions.length ? (
-          <button
-            className="btn"
-            onClick={() => {
-              bankTime(index);
-              setIndex((i) => i + 1);
-            }}
-          >
-            Suivante →
-          </button>
-        ) : (
-          <button
-            className="btn primary"
-            onClick={() => {
-              bankTime(index);
-              finish(false);
-            }}
-          >
-            Terminer
+
+      <div className="exam-foot">
+        {index > 0 && (
+          <button className="back-btn" onClick={() => goTo(index - 1)} aria-label="Précédente">
+            ←
           </button>
         )}
-      </div>
-      {answeredCount === questions.length && index + 1 < questions.length && (
         <button
-          className="btn ghost"
+          className="cta-primary"
           onClick={() => {
-            bankTime(index);
-            finish(false);
+            if (isLast) {
+              bankTime(index);
+              finish(false);
+            } else goTo(index + 1);
           }}
         >
-          Tout est répondu — terminer maintenant
+          {isLast ? 'Terminer' : selected === null ? 'Passer sans répondre' : 'Question suivante'}
         </button>
-      )}
+      </div>
     </div>
   );
 }
