@@ -24,6 +24,10 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        // 679 questions × 10 langues embarquées : le bundle principal dépasse
+        // les 2 Mio par défaut (≈0,9 Mo gzip sur le réseau). À découper en
+        // chunks par langue si la banque grossit encore.
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
     }),
   ],
