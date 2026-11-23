@@ -15,9 +15,73 @@ function loadDir(dir) {
     .flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')));
 }
 
+// clé de rapprochement tolérante (identique à build-crcsp-seeds.mjs)
+function key(s) {
+  return s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/\[\s*…\s*\]|\.{3}|…/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+const natQuestions = loadDir(join(root, 'content', 'connaissance'));
+const situationQuestions = loadDir(join(root, 'content', 'situations'));
+
+// ---- Matérialisation CR / CSP : seed officiel + (pool authoré | réutilisation nat) ----
+const natByKey = new Map(natQuestions.map((q) => [key(q.prompt), q]));
+const pool = new Map(
+  loadDir(join(root, 'content', 'authoring-pool')).map((p) => [p.key, p]),
+);
+
+function materializeMention(mention) {
+  const seedPath = join(root, 'content', `questions-officielles-${mention}.seed.json`);
+  if (!existsSync(seedPath)) return [];
+  const seed = JSON.parse(readFileSync(seedPath, 'utf8'));
+  const out = [];
+  const missing = [];
+  for (const s of seed.questions) {
+    const k = key(s.prompt);
+    const src = pool.get(k) ?? natByKey.get(k);
+    if (!src) {
+      missing.push(s.id);
+      continue;
+    }
+    out.push({
+      // id nat d'origine quand le contenu est réutilisé → héritage des traductions
+      _natId: natByKey.get(k)?.id,
+      id: s.id,
+      theme: s.theme,
+      themeKey: s.themeKey,
+      subTheme: src.subTheme,
+      mention,
+      kind: 'connaissance',
+      prompt: s.prompt, // l'intitulé officiel de CETTE liste, jamais celui de la source
+      options: src.options,
+      correctIndex: src.correctIndex,
+      explanation: src.explanation,
+      source: {
+        type: 'officiel',
+        label: `Ministère de l'Intérieur — liste officielle ${mention.toUpperCase()}, formation-civique.interieur.gouv.fr`,
+        url: seed.meta.url,
+        license: 'Etalab-2.0',
+      },
+      review: src.review ?? false,
+    });
+  }
+  if (missing.length > 0)
+    throw new Error(
+      `${mention}: ${missing.length} question(s) du seed sans contenu authoré (pool ou nat). Ex: ${missing.slice(0, 3).join(', ')}`,
+    );
+  return out;
+}
+
 const questions = [
-  ...loadDir(join(root, 'content', 'connaissance')),
-  ...loadDir(join(root, 'content', 'situations')),
+  ...natQuestions,
+  ...materializeMention('cr'),
+  ...materializeMention('csp'),
+  ...situationQuestions,
 ].sort((a, b) => a.id.localeCompare(b.id));
 
 // Fusion des traductions d'explications : content/translations/*.i18n.json
@@ -34,18 +98,21 @@ if (existsSync(translationsDir)) {
 }
 let translated = 0;
 for (const q of questions) {
-  const t = translations.get(q.id);
+  const t = translations.get(q.id) ?? (q._natId ? translations.get(q._natId) : undefined);
   if (t) {
     q.explanation = { ...q.explanation, ...t };
     translated++;
   }
+  delete q._natId;
 }
 
 const outDir = join(root, 'src', 'generated');
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'questions.json'), JSON.stringify(questions, null, 1), 'utf8');
 
-const byKind = {};
-for (const q of questions) byKind[q.kind] = (byKind[q.kind] ?? 0) + 1;
-console.log(`✓ src/generated/questions.json — ${questions.length} questions`, byKind);
+const byMention = {};
+for (const q of questions)
+  byMention[q.kind === 'situation' ? 'situations' : q.mention] =
+    (byMention[q.kind === 'situation' ? 'situations' : q.mention] ?? 0) + 1;
+console.log(`✓ src/generated/questions.json — ${questions.length} questions`, byMention);
 console.log(`  traductions fusionnées : ${translated}/${questions.length} questions`);

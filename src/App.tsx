@@ -36,7 +36,9 @@ export default function App() {
   }
 
   function startErrors() {
-    const mistakes = mistakeJournal(state.attempts).slice(0, 12).map((m) => m.question);
+    const mistakes = mistakeJournal(state.attempts, state.settings.mention)
+      .slice(0, 12)
+      .map((m) => m.question);
     if (mistakes.length > 0) setSession(mistakes);
     else setTab('entrainer');
   }
@@ -52,7 +54,7 @@ export default function App() {
         }}
         onRestart={() => {
           // relance une séance reciblée sur l'état à jour
-          setSession(buildDailyQueue(dailyGoal(prefs.examHorizon)));
+          setSession(buildDailyQueue(state.settings.mention, dailyGoal(prefs.examHorizon)));
         }}
       />
     );

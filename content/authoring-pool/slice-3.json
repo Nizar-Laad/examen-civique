@@ -1,0 +1,665 @@
+[
+ {
+  "key": "quelle liberte permet a une personne de croire en la religion de son choix",
+  "prompt": "Quelle liberté permet à une personne de croire en la religion de son choix ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La liberté de réunion",
+   "La liberté de conscience",
+   "La liberté de circulation",
+   "La liberté syndicale"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La liberté de conscience garantit à chacun le droit de croire ou de ne pas croire, et de choisir librement sa religion. Elle est protégée par la Déclaration des droits de l'homme de 1789 et par la loi de 1905 sur la laïcité, qui assure la liberté de culte dans le respect de l'ordre public."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que le droit de greve",
+  "prompt": "Qu'est-ce que le droit de grève ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le droit d'arrêter collectivement le travail pour défendre des revendications professionnelles",
+   "Le droit de quitter définitivement son emploi sans préavis",
+   "Le droit de refuser seul un ordre de son employeur",
+   "Le droit de manifester dans la rue le week-end"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le droit de grève permet aux salariés de cesser le travail de façon collective pour défendre des revendications professionnelles, par exemple sur les salaires ou les conditions de travail. C'est un droit garanti par le préambule de la Constitution de 1946, qui s'exerce dans le cadre des lois qui le réglementent."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que la constitution",
+  "prompt": "Qu'est-ce que la Constitution ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Un recueil de toutes les lois votées par le Parlement",
+   "Un traité signé avec l'Union européenne",
+   "Le texte fondamental qui organise les pouvoirs publics et garantit les droits et libertés",
+   "Le règlement intérieur de l'Assemblée nationale"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La Constitution est la loi suprême de la France : elle organise les pouvoirs publics (président, gouvernement, Parlement, justice) et garantit les droits et libertés fondamentaux. La Constitution actuelle, celle de la Ve République, date du 4 octobre 1958, et toutes les lois doivent la respecter."
+  },
+  "review": false
+ },
+ {
+  "key": "qui peut demander a avorter",
+  "prompt": "Qui peut demander à avorter ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Seulement les femmes majeures",
+   "Seulement les femmes mariées, avec l'accord de leur mari",
+   "Seulement les femmes dont la santé est en danger",
+   "Toute femme enceinte qui en fait la demande, qu'elle soit majeure ou mineure"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Depuis la loi Veil de 1975, toute femme enceinte qui ne souhaite pas poursuivre sa grossesse peut demander une interruption volontaire de grossesse (IVG), sans avoir à se justifier. Les mineures peuvent y recourir sans autorisation parentale, accompagnées d'un adulte de leur choix. Depuis 2024, cette liberté est inscrite dans la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "une femme majeure de nationalite francaise a t elle le droit de voter aux elections",
+  "prompt": "Une femme majeure de nationalité française a-t-elle le droit de voter aux élections ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "vote_citoyennete",
+  "options": [
+   "Oui, les femmes ont le droit de vote depuis 1944",
+   "Non, le vote est réservé aux hommes",
+   "Oui, mais uniquement aux élections municipales",
+   "Oui, mais seulement avec l'autorisation de son mari"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Les femmes françaises ont obtenu le droit de vote par l'ordonnance du 21 avril 1944 et ont voté pour la première fois en 1945. Aujourd'hui, toute personne majeure de nationalité française, femme ou homme, vote aux mêmes élections et dans les mêmes conditions : c'est le principe d'égalité."
+  },
+  "review": false
+ },
+ {
+  "key": "concernant l utilisation des reseaux sociaux quelle proposition est correcte",
+  "prompt": "Concernant l'utilisation des réseaux sociaux, quelle proposition est correcte ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "On peut tout y écrire, car il s'agit d'un espace privé",
+   "La loi s'applique aussi sur les réseaux sociaux : les injures et les menaces y sont punies",
+   "L'anonymat empêche toute poursuite judiciaire",
+   "Seul l'hébergeur du site est responsable des messages publiés"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La liberté d'expression existe aussi sur Internet, mais elle a les mêmes limites que partout ailleurs : les injures, les menaces, la diffamation ou l'incitation à la haine sont punies par la loi. Chaque auteur est responsable de ce qu'il publie, même sous pseudonyme, car la justice peut l'identifier."
+  },
+  "review": false
+ },
+ {
+  "key": "jeter un megot par terre est",
+  "prompt": "Jeter un mégot par terre est :",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Un geste autorisé si le mégot est bien éteint",
+   "Un geste toléré sur la voie publique",
+   "Une infraction punie d'une amende",
+   "Interdit uniquement dans les parcs et jardins"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Jeter un mégot ou tout autre déchet sur la voie publique est une infraction : elle peut être punie d'une amende forfaitaire de 135 euros. Un mégot est très polluant, il peut contaminer plusieurs centaines de litres d'eau et provoquer des incendies."
+  },
+  "review": false
+ },
+ {
+  "key": "l etat peut il limiter les droits et libertes",
+  "prompt": "L'État peut-il limiter les droits et libertés ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Oui, dans le cadre de la loi, pour protéger l'ordre public et les droits des autres",
+   "Non, les libertés sont absolues et sans aucune limite",
+   "Oui, librement et sans aucun contrôle",
+   "Non, sauf pendant les périodes électorales"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Les libertés ne sont pas absolues : la Déclaration de 1789 rappelle que la liberté s'arrête là où commence celle des autres. L'État peut donc fixer des limites par la loi, par exemple pour protéger la sécurité ou la santé publique, mais ces limites sont contrôlées par les juges."
+  },
+  "review": false
+ },
+ {
+  "key": "parmi ces actions laquelle permet d adopter une attitude respectueuse de l environnement",
+  "prompt": "Parmi ces actions, laquelle permet d'adopter une attitude respectueuse de l’environnement ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Laisser couler l'eau pendant qu'on se lave les dents",
+   "Jeter les piles usagées avec les ordures ménagères",
+   "Prendre sa voiture pour tous les petits trajets",
+   "Trier ses déchets pour qu'ils soient recyclés"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Trier ses déchets permet de les recycler et de limiter la pollution : c'est un geste simple et respectueux de l'environnement. La Charte de l'environnement de 2004, qui a valeur constitutionnelle, rappelle que chacun a le devoir de prendre part à la préservation de l'environnement."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle proposition constitue une obligation",
+  "prompt": "Quelle proposition constitue une obligation ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Voter aux élections",
+   "Payer ses impôts",
+   "Adhérer à une association",
+   "Donner de l'argent à des œuvres caritatives"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Payer ses impôts est une obligation légale : la Déclaration de 1789 prévoit une contribution commune de tous les citoyens, selon leurs moyens, pour financer les services publics. En France, voter est un droit et un devoir civique, mais ce n'est pas une obligation punie par la loi."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi doit on trier ses dechets",
+  "prompt": "Pourquoi doit-on trier ses déchets ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Pour permettre le recyclage des matériaux et protéger l'environnement",
+   "Pour réduire ses impôts locaux",
+   "Pour que tous les déchets soient brûlés ensemble",
+   "Pour faciliter uniquement le travail des commerçants"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le tri des déchets permet de recycler les matériaux comme le verre, le papier ou le plastique, et donc d'économiser les ressources naturelles et de limiter la pollution. C'est un geste citoyen qui participe à la protection de l'environnement, un devoir rappelé par la Charte de l'environnement."
+  },
+  "review": false
+ },
+ {
+  "key": "que doit faire une victime de violences",
+  "prompt": "Que doit faire une victime de violences ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Se faire justice elle-même",
+   "Garder le silence pour éviter les problèmes",
+   "Alerter la police ou la gendarmerie et déposer plainte",
+   "Attendre que l'auteur des violences s'excuse"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Une victime de violences doit alerter la police ou la gendarmerie (en appelant le 17) et peut déposer plainte gratuitement pour que l'auteur soit poursuivi par la justice. Se faire justice soi-même est interdit : seule la justice peut punir. Des numéros d'aide existent, comme le 3919 pour les femmes victimes de violences."
+  },
+  "review": false
+ },
+ {
+  "key": "que doit on faire face aux ordres des policiers ou gendarmes",
+  "prompt": "Que doit-on faire face aux ordres des policiers ou gendarmes ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Les ignorer si l'on est pressé",
+   "Les respecter, car les policiers et gendarmes agissent dans le cadre de la loi",
+   "N'obéir qu'aux gendarmes, pas aux policiers",
+   "Négocier chaque ordre avant d'obéir"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les policiers et les gendarmes sont chargés de faire respecter la loi et de protéger la population : on doit se conformer à leurs ordres, par exemple lors d'un contrôle d'identité ou d'un contrôle routier. Refuser d'obéir peut constituer une infraction. En cas de désaccord, il existe des recours légaux après coup."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role de la police",
+  "prompt": "Quel est le rôle de la police ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Protéger les personnes et les biens et faire respecter la loi",
+   "Voter les lois",
+   "Juger les auteurs d'infractions",
+   "Défendre le territoire contre les armées étrangères"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La police protège les personnes et les biens, assure la sécurité et l'ordre public, et fait respecter la loi. Elle ne juge pas : ce rôle appartient à la justice. Voter les lois est le rôle du Parlement, et la défense du territoire celui de l'armée."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est un exemple d assistance a personne en danger",
+  "prompt": "Quel est un exemple d’assistance à personne en danger ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Filmer la scène pour la publier sur les réseaux sociaux",
+   "Continuer son chemin pour ne pas se mêler des affaires des autres",
+   "Attendre que quelqu'un d'autre intervienne",
+   "Appeler les secours quand une personne fait un malaise dans la rue"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Porter assistance à une personne en danger, c'est par exemple appeler les secours (le 15, le 18 ou le 112) quand quelqu'un fait un malaise. La loi punit la non-assistance à personne en danger : chacun doit agir, au moins en alertant les secours, dès lors qu'il peut le faire sans risque pour lui-même."
+  },
+  "review": false
+ },
+ {
+  "key": "quel exemple illustre une limitation de liberte pour proteger l interet general",
+  "prompt": "Quel exemple illustre une limitation de liberté pour protéger l'intérêt général ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le droit de voter à partir de 18 ans",
+   "La limitation de vitesse sur les routes",
+   "La gratuité de l'école publique",
+   "La liberté de la presse"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La limitation de vitesse restreint la liberté de circuler comme on veut, mais elle protège la vie de tous les usagers de la route : c'est une limite justifiée par l'intérêt général. En France, une liberté peut être encadrée par la loi quand son exercice met en danger la sécurité ou les droits des autres."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est l attitude a avoir lorsque qu on est temoin de violences",
+  "prompt": "Quelle est l’attitude à avoir lorsque qu'on est témoin de violences ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Alerter la police ou les secours en appelant le 17 ou le 112",
+   "Rester passif pour ne pas prendre de risques",
+   "Intervenir physiquement dans tous les cas, même au péril de sa vie",
+   "Filmer les faits et les partager sur Internet"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Un témoin de violences doit alerter la police (le 17) ou les secours (le 112), même s'il ne peut pas intervenir lui-même. Ne rien faire peut constituer une non-assistance à personne en danger, punie par la loi. L'alerte peut aussi se faire par SMS au 114 pour les situations où parler est dangereux."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle obligation concerne toutes les personnes residant en france quelle que soit leur nationalite",
+  "prompt": "Quelle obligation concerne toutes les personnes résidant en France quelle que soit leur nationalité ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Voter aux élections nationales",
+   "Effectuer la journée défense et citoyenneté",
+   "Respecter les lois de la République",
+   "Adhérer à un syndicat"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Toute personne qui vit en France, française ou étrangère, doit respecter les lois de la République : c'est le principe de l'État de droit, la loi s'applique à tous sur le territoire. Le vote et la journée défense et citoyenneté, eux, concernent uniquement les citoyens français."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle proposition represente un exemple de crime",
+  "prompt": "Quelle proposition représente un exemple de crime ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Un vol simple",
+   "Un meurtre",
+   "Un excès de vitesse",
+   "Du tapage nocturne"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le droit français classe les infractions en trois catégories selon leur gravité : contraventions, délits et crimes. Le meurtre est un crime, c'est-à-dire l'infraction la plus grave, jugée par la cour d'assises. Le vol simple est un délit, et l'excès de vitesse ou le tapage nocturne sont des contraventions."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle proposition represente un exemple de delit",
+  "prompt": "Quelle proposition représente un exemple de délit ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Un meurtre",
+   "Un stationnement interdit",
+   "Du tapage nocturne",
+   "Un vol"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le vol est un délit : une infraction de gravité moyenne, jugée par le tribunal correctionnel et punie notamment de peines d'emprisonnement ou d'amende. Le meurtre est plus grave, c'est un crime, tandis que le stationnement interdit et le tapage nocturne sont des contraventions."
+  },
+  "review": false
+ },
+ {
+  "key": "qui veille au maintien de l ordre public",
+  "prompt": "Qui veille au maintien de l’ordre public ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "La police et la gendarmerie",
+   "Les pompiers",
+   "L'armée de terre",
+   "Les juges du tribunal"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le maintien de l'ordre public est assuré par les forces de sécurité intérieure : la police nationale, surtout dans les villes, et la gendarmerie, surtout dans les zones rurales. Les pompiers portent secours, l'armée défend le pays et les juges rendent la justice."
+  },
+  "review": false
+ },
+ {
+  "key": "s agissant des dechets quelle proposition est correcte",
+  "prompt": "S'agissant des déchets, quelle proposition est correcte ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "On peut les brûler dans son jardin",
+   "On peut les abandonner sur la voie publique si les poubelles sont pleines",
+   "Ils doivent être triés et déposés dans les bacs ou conteneurs prévus",
+   "Le dépôt sauvage de déchets n'est pas puni par la loi"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les déchets doivent être triés et déposés dans les bacs, conteneurs ou déchèteries prévus par la commune. Le brûlage des déchets à l'air libre est interdit car il pollue l'air, et le dépôt sauvage sur la voie publique est une infraction punie d'une amende."
+  },
+  "review": false
+ },
+ {
+  "key": "quel etait le surnom de louis xiv",
+  "prompt": "Quel était le surnom de Louis XIV ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Le Bien-Aimé",
+   "Le Roi-Soleil",
+   "Le Vert-Galant",
+   "Saint Louis"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Louis XIV était surnommé le Roi-Soleil : il avait choisi le soleil comme emblème pour symboliser sa puissance. Roi de la monarchie absolue, il a fait construire le château de Versailles. Le Bien-Aimé désignait Louis XV, le Vert-Galant Henri IV, et Saint Louis le roi Louis IX."
+  },
+  "review": false
+ },
+ {
+  "key": "quel roi de france a ete execute pendant la revolution francaise",
+  "prompt": "Quel roi de France a été exécuté pendant la Révolution française ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Louis XIV",
+   "Louis XVI",
+   "Henri IV",
+   "Louis XV"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Louis XVI a été exécuté (guillotiné) le 21 janvier 1793, pendant la Révolution française, après avoir été condamné pour trahison. Sa mort marque un tournant : la monarchie est abolie et la France devient une République."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi la shoah est elle etudiee a l ecole",
+  "prompt": "Pourquoi la Shoah est-elle étudiée à l'école ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Pour transmettre la mémoire du génocide des Juifs et lutter contre l'antisémitisme et le racisme",
+   "Pour célébrer la victoire militaire des Alliés",
+   "Pour étudier uniquement l'économie des années 1940",
+   "Parce que la France n'a joué aucun rôle dans cette période"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Shoah est le génocide des Juifs d'Europe par l'Allemagne nazie pendant la Seconde Guerre mondiale, avec la complicité du régime de Vichy en France. On l'étudie à l'école pour transmettre la mémoire des victimes, comprendre comment un tel crime a été possible et lutter contre l'antisémitisme et le racisme : c'est le devoir de mémoire."
+  },
+  "review": false
+ },
+ {
+  "key": "quel pays a ete colonise par la france",
+  "prompt": "Quel pays a été colonisé par la France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Le Nigeria",
+   "La Libye",
+   "L'Algérie",
+   "L'Éthiopie"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'Algérie a été colonisée par la France à partir de 1830 et est devenue indépendante en 1962, après la guerre d'Algérie. Le Nigeria était une colonie britannique, la Libye une colonie italienne, et l'Éthiopie n'a jamais été durablement colonisée."
+  },
+  "review": false
+ },
+ {
+  "key": "durant le mandat de quel president la peine de mort a t elle ete abolie",
+  "prompt": "Durant le mandat de quel président la peine de mort a-t-elle été abolie ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Charles de Gaulle",
+   "Georges Pompidou",
+   "Valéry Giscard d'Estaing",
+   "François Mitterrand"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La peine de mort a été abolie par la loi du 9 octobre 1981, au début du mandat du président François Mitterrand. Le ministre de la Justice Robert Badinter a défendu cette loi devant le Parlement. L'abolition est aujourd'hui inscrite dans la Constitution (article 66-1)."
+  },
+  "review": false
+ },
+ {
+  "key": "quel regime politique a ete mis en place pendant la revolution francaise en 1792",
+  "prompt": "Quel régime politique a été mis en place pendant la Révolution française en 1792 ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "La République",
+   "L'Empire",
+   "La monarchie absolue",
+   "Le Consulat"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le 21 septembre 1792, la monarchie est abolie et la Première République est proclamée : c'est la première fois que la France n'est plus gouvernée par un roi. L'Empire de Napoléon et le Consulat viendront plus tard, au début du XIXe siècle."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle organisation internationale a ete creee en 1945 apres la seconde guerre mondiale",
+  "prompt": "Quelle organisation internationale a été créée en 1945 après la Seconde Guerre mondiale ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "La Société des Nations",
+   "L'OTAN",
+   "L'Organisation des Nations unies (ONU)",
+   "Le Conseil de l'Europe"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'ONU a été créée en 1945 pour maintenir la paix et la sécurité internationales après la Seconde Guerre mondiale. La France est l'un des cinq membres permanents de son Conseil de sécurité. La Société des Nations existait avant la guerre, et l'OTAN et le Conseil de l'Europe ont été créés en 1949."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle peine a ete supprimee en 1981",
+  "prompt": "Quelle peine a été supprimée en 1981 ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Les travaux forcés",
+   "La peine de mort",
+   "La prison à perpétuité",
+   "Le bannissement"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La peine de mort a été abolie en France par la loi du 9 octobre 1981, défendue par Robert Badinter sous la présidence de François Mitterrand. Depuis 2007, son abolition est inscrite dans la Constitution : nul ne peut être condamné à mort en France."
+  },
+  "review": false
+ },
+ {
+  "key": "en quelle annee l euro est elle devenue la monnaie utilisee en france",
+  "prompt": "En quelle année l'euro est-elle devenue la monnaie utilisée en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "1999",
+   "2000",
+   "2002",
+   "2005"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les pièces et les billets en euros sont entrés en circulation le 1er janvier 2002, remplaçant le franc dans la vie quotidienne des Français. L'euro est la monnaie commune de nombreux pays de l'Union européenne, qui forment la zone euro."
+  },
+  "review": false
+ },
+ {
+  "key": "en quelle annee a commence la premiere guerre mondiale",
+  "prompt": "En quelle année a commencé la Première Guerre mondiale ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "1914",
+   "1918",
+   "1939",
+   "1870"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Première Guerre mondiale a commencé en 1914 et s'est terminée par l'armistice du 11 novembre 1918, date devenue un jour férié de commémoration. 1939 est le début de la Seconde Guerre mondiale, et 1870 celui de la guerre franco-prussienne."
+  },
+  "review": false
+ },
+ {
+  "key": "ou a eu lieu le debarquement en 1944",
+  "prompt": "Où a eu lieu le débarquement en 1944 ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "En Bretagne",
+   "Dans le Pas-de-Calais",
+   "En Vendée",
+   "En Normandie"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le 6 juin 1944, les troupes alliées ont débarqué sur les plages de Normandie : c'est le Débarquement (ou « D-Day »). Cette opération a ouvert la voie à la libération de la France, alors occupée par l'Allemagne nazie."
+  },
+  "review": false
+ },
+ {
+  "key": "quel continent a ete le plus concerne par la decolonisation francaise apres la seconde guerre mondiale",
+  "prompt": "Quel continent a été le plus concerné par la décolonisation française après la Seconde Guerre mondiale ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "L'Afrique",
+   "L'Amérique du Sud",
+   "L'Océanie",
+   "L'Europe"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Après 1945, la plupart des colonies françaises qui sont devenues indépendantes se trouvaient en Afrique : une grande partie en 1960, surnommée « l'année des indépendances africaines », puis l'Algérie en 1962. C'est donc le continent africain qui a été le plus concerné par la décolonisation française."
+  },
+  "review": false
+ },
+ {
+  "key": "que fete t on le 8 mai",
+  "prompt": "Que fête-t-on le 8 mai ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "L'armistice de la Première Guerre mondiale",
+   "La victoire de 1945, qui marque la fin de la Seconde Guerre mondiale en Europe",
+   "La fête nationale",
+   "La fête du Travail"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le 8 mai commémore la victoire des Alliés et la capitulation de l'Allemagne nazie le 8 mai 1945, qui met fin à la Seconde Guerre mondiale en Europe. C'est un jour férié. L'armistice de la Première Guerre mondiale se fête le 11 novembre, la fête nationale le 14 juillet et la fête du Travail le 1er mai."
+  },
+  "review": false
+ },
+ {
+  "key": "quel pays a une frontiere terrestre avec la france metropolitaine",
+  "prompt": "Quel pays a une frontière terrestre avec la France métropolitaine ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Le Portugal",
+   "Les Pays-Bas",
+   "L'Espagne",
+   "L'Autriche"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'Espagne partage une frontière terrestre avec la France, marquée par la chaîne des Pyrénées. La France métropolitaine a huit pays frontaliers : l'Espagne, Andorre, Monaco, l'Italie, la Suisse, l'Allemagne, le Luxembourg et la Belgique. Le Portugal, les Pays-Bas et l'Autriche n'en font pas partie."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle ville francaise est un port maritime",
+  "prompt": "Quelle ville française est un port maritime ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Lyon",
+   "Marseille",
+   "Toulouse",
+   "Dijon"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Marseille est située au bord de la mer Méditerranée : c'est le premier port maritime de France. Lyon, Toulouse et Dijon sont des villes de l'intérieur du pays, sans accès direct à la mer."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle mer se situe entre la france et l angleterre",
+  "prompt": "Quelle mer se situe entre la France et l'Angleterre ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "La Manche",
+   "La mer du Nord",
+   "La mer Méditerranée",
+   "La mer Baltique"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Manche est la mer qui sépare le nord de la France de l'Angleterre. On peut la traverser en bateau ou par le tunnel sous la Manche, ouvert en 1994, qui relie la France au Royaume-Uni."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle chaine de montagnes est situee entre la france et l espagne",
+  "prompt": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Les Alpes",
+   "Le Jura",
+   "Le Massif central",
+   "Les Pyrénées"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Les Pyrénées forment la frontière naturelle entre la France et l'Espagne, du golfe de Gascogne à la mer Méditerranée. Les Alpes séparent la France de l'Italie, le Jura marque la frontière avec la Suisse, et le Massif central se trouve au centre du pays."
+  },
+  "review": false
+ }
+]

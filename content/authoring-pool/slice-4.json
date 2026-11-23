@@ -1,0 +1,392 @@
+[
+ {
+  "key": "quelle ile francaise se trouve dans l ocean indien",
+  "prompt": "Quelle île française se trouve dans l'océan Indien ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["La Martinique", "La Corse", "La Réunion", "Saint-Pierre-et-Miquelon"],
+  "correctIndex": 2,
+  "explanation": { "fr": "La Réunion est un département français d'outre-mer situé dans l'océan Indien, près de Maurice et de Madagascar. Mayotte, autre département français, se trouve aussi dans l'océan Indien. La Martinique est dans les Antilles et Saint-Pierre-et-Miquelon près du Canada." },
+  "review": false
+ },
+ {
+  "key": "lequel de ces pays partage des frontieres terrestres avec la france",
+  "prompt": "Lequel de ces pays partage des frontières terrestres avec la France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["L'Espagne", "Le Portugal", "Les Pays-Bas", "L'Autriche"],
+  "correctIndex": 0,
+  "explanation": { "fr": "L'Espagne partage une frontière terrestre avec la France, le long des Pyrénées. La France métropolitaine a huit pays voisins : Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Espagne et Andorre. Le Portugal, les Pays-Bas et l'Autriche ne touchent pas la France." },
+  "review": false
+ },
+ {
+  "key": "quel pays a une frontiere avec la france metropolitaine au nord est",
+  "prompt": "Quel pays a une frontière avec la France métropolitaine au nord-est ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["L'Espagne", "L'Allemagne", "L'Italie", "Le Portugal"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Au nord-est, la France métropolitaine est frontalière de l'Allemagne, notamment le long du Rhin, en Alsace. L'Espagne se trouve au sud-ouest et l'Italie au sud-est. Le Portugal n'a aucune frontière avec la France." },
+  "review": false
+ },
+ {
+  "key": "ou se trouvent les principales activites economiques en france",
+  "prompt": "Où se trouvent les principales activités économiques en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["Dans les zones de haute montagne", "Dans les zones rurales isolées", "Uniquement sur les côtes", "Dans les grandes villes et leurs agglomérations"],
+  "correctIndex": 3,
+  "explanation": { "fr": "Les principales activités économiques (entreprises, services, commerces, industries) sont concentrées dans les grandes villes et leurs agglomérations, comme Paris, Lyon ou Marseille. C'est aussi là que se trouvent la majorité des emplois. Les zones rurales et de montagne sont moins denses en activités économiques." },
+  "review": false
+ },
+ {
+  "key": "parmi ces pays lequel attire le plus de visiteurs chaque annee",
+  "prompt": "Parmi ces pays, lequel attire le plus de visiteurs chaque année ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["La France", "L'Espagne", "Les États-Unis", "L'Italie"],
+  "correctIndex": 0,
+  "explanation": { "fr": "La France est la première destination touristique mondiale : elle accueille environ 100 millions de visiteurs étrangers par an. Son patrimoine, ses musées, ses paysages et sa gastronomie attirent des touristes du monde entier. L'Espagne et les États-Unis arrivent derrière elle." },
+  "review": false
+ },
+ {
+  "key": "ou habite la majorite des francais",
+  "prompt": "Où habite la majorité des Français ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["À la campagne", "Dans les villes et leurs agglomérations", "En montagne", "Sur le littoral uniquement"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Environ 80 % des Français vivent dans les villes et leurs agglomérations : la France est un pays très urbanisé. Les grandes aires urbaines, comme celle de Paris, concentrent la population et les emplois. La population rurale est devenue minoritaire au cours du XXe siècle." },
+  "review": false
+ },
+ {
+  "key": "quelle region est la plus peuplee",
+  "prompt": "Quelle région est la plus peuplée ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["Les Hauts-de-France", "Provence-Alpes-Côte d'Azur", "L'Île-de-France", "Auvergne-Rhône-Alpes"],
+  "correctIndex": 2,
+  "explanation": { "fr": "L'Île-de-France, la région de Paris, est la région la plus peuplée de France avec plus de 12 millions d'habitants, soit près d'un Français sur cinq. Elle concentre aussi une grande partie de l'activité économique du pays. Auvergne-Rhône-Alpes arrive en deuxième position." },
+  "review": false
+ },
+ {
+  "key": "lequel de ces departements de france est le plus touristique",
+  "prompt": "Lequel de ces départements de France est le plus touristique ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": ["Paris", "La Creuse", "La Lozère", "La Meuse"],
+  "correctIndex": 0,
+  "explanation": { "fr": "Paris, qui est à la fois une ville et un département, est le département le plus touristique de France. Ses monuments (tour Eiffel, Louvre, Notre-Dame) attirent des dizaines de millions de visiteurs chaque année. La Creuse, la Lozère et la Meuse sont des départements ruraux peu peuplés." },
+  "review": false
+ },
+ {
+  "key": "quand peut on visiter gratuitement des lieux culturels en france",
+  "prompt": "Quand peut-on visiter gratuitement des lieux culturels en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": ["Tous les jours fériés", "Le premier jour de l'été", "La semaine du 14 juillet", "Pendant les Journées européennes du patrimoine"],
+  "correctIndex": 3,
+  "explanation": { "fr": "Chaque année, en septembre, les Journées européennes du patrimoine permettent de visiter gratuitement des monuments, des musées et des lieux habituellement fermés au public, comme le palais de l'Élysée ou l'Assemblée nationale. De nombreux musées nationaux sont aussi gratuits le premier dimanche du mois." },
+  "review": false
+ },
+ {
+  "key": "combien de personnes parlent francais dans le monde",
+  "prompt": "Combien de personnes parlent français dans le monde ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": ["Environ 70 millions", "Environ 300 millions", "Environ 1 milliard", "Environ 30 millions"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Environ 300 millions de personnes parlent français dans le monde, sur les cinq continents, selon l'Organisation internationale de la Francophonie. Le français est langue officielle dans de nombreux pays, notamment en Afrique, qui compte le plus grand nombre de francophones." },
+  "review": false
+ },
+ {
+  "key": "quel est le classement de la langue francaise parmi les langues les plus parlees dans le monde",
+  "prompt": "Quel est le classement de la langue française parmi les langues les plus parlées dans le monde ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": ["La 1re langue la plus parlée", "La 10e langue la plus parlée", "La 5e langue la plus parlée", "La 20e langue la plus parlée"],
+  "correctIndex": 2,
+  "explanation": { "fr": "Le français est la 5e langue la plus parlée dans le monde, avec environ 300 millions de locuteurs, derrière l'anglais, le mandarin, l'hindi et l'espagnol. C'est aussi l'une des langues officielles de l'ONU et de l'Union européenne." },
+  "review": false
+ },
+ {
+  "key": "quelle cathedrale celebre a ete en partie detruite par un incendie en 2019",
+  "prompt": "Quelle cathédrale célèbre a été en partie détruite par un incendie en 2019 ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": ["Notre-Dame de Paris", "La cathédrale de Reims", "La cathédrale de Strasbourg", "La cathédrale de Chartres"],
+  "correctIndex": 0,
+  "explanation": { "fr": "Le 15 avril 2019, un incendie a détruit la toiture et la flèche de Notre-Dame de Paris, chef-d'œuvre de l'art gothique construit au Moyen Âge. Après cinq ans de travaux de restauration, la cathédrale a rouvert au public en décembre 2024." },
+  "review": false
+ },
+ {
+  "key": "qui etait une ecrivaine francaise celebre",
+  "prompt": "Qui était une écrivaine française célèbre ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": ["Virginia Woolf", "Agatha Christie", "Jane Austen", "George Sand"],
+  "correctIndex": 3,
+  "explanation": { "fr": "George Sand (1804-1876) est une célèbre écrivaine française du XIXe siècle, autrice notamment de « La Mare au diable ». Elle a choisi un pseudonyme masculin pour pouvoir publier plus librement. Virginia Woolf, Agatha Christie et Jane Austen étaient des écrivaines britanniques." },
+  "review": false
+ },
+ {
+  "key": "qui etait un celebre musicien francais",
+  "prompt": "Qui était un célèbre musicien français ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": ["Wolfgang Amadeus Mozart", "Claude Debussy", "Ludwig van Beethoven", "Giuseppe Verdi"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Claude Debussy (1862-1918) est un célèbre compositeur français, auteur de « Clair de lune » et de « La Mer ». Beethoven était allemand, Mozart autrichien et Verdi italien. La France a aussi donné d'autres grands musiciens, comme Maurice Ravel ou Georges Bizet." },
+  "review": false
+ },
+ {
+  "key": "quelle fete est francaise",
+  "prompt": "Quelle fête est française ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": ["Thanksgiving", "L'Oktoberfest", "La fête nationale du 14 Juillet", "La Saint-Patrick"],
+  "correctIndex": 2,
+  "explanation": { "fr": "La fête nationale du 14 Juillet est la grande fête française : elle commémore la prise de la Bastille en 1789 et donne lieu à un défilé militaire, des bals et des feux d'artifice. Thanksgiving est américaine, l'Oktoberfest allemande et la Saint-Patrick irlandaise." },
+  "review": false
+ },
+ {
+  "key": "quel mariage est reconnu par l etat",
+  "prompt": "Quel mariage est reconnu par l'État ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": ["Le mariage civil célébré en mairie", "Le mariage religieux uniquement", "Le mariage coutumier célébré en famille", "Tout mariage célébré devant témoins"],
+  "correctIndex": 0,
+  "explanation": { "fr": "Seul le mariage civil, célébré en mairie par un officier d'état civil, est reconnu par l'État et a une valeur légale en France. Une cérémonie religieuse reste possible, mais seulement après le mariage civil, et elle n'a aucun effet juridique." },
+  "review": false
+ },
+ {
+  "key": "aupres de quelle institution les parents peuvent ils inscrire leur enfant a l ecole publique",
+  "prompt": "Auprès de quelle institution les parents peuvent-ils inscrire leur enfant à l'école publique ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["La préfecture", "Le rectorat", "La mairie", "La caisse d'allocations familiales"],
+  "correctIndex": 2,
+  "explanation": { "fr": "L'inscription à l'école maternelle ou élémentaire publique se fait à la mairie de la commune où habite la famille. La mairie affecte ensuite l'enfant à une école, et le directeur ou la directrice finalise l'admission. La préfecture et le rectorat ne gèrent pas ces inscriptions." },
+  "review": false
+ },
+ {
+  "key": "quelle est l une des conditions pour passer l examen du permis de conduire",
+  "prompt": "Quelle est l'une des conditions pour passer l'examen du permis de conduire ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": ["Avoir la nationalité française", "Avoir réussi l'examen du code de la route", "Être propriétaire d'une voiture", "Avoir le baccalauréat"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Pour passer l'épreuve pratique du permis de conduire, il faut d'abord avoir réussi l'examen théorique, appelé « code de la route ». La nationalité française n'est pas exigée : un étranger résidant en France peut passer le permis. Il n'est pas nécessaire non plus de posséder une voiture ni un diplôme." },
+  "review": false
+ },
+ {
+  "key": "un bail locatif est valide s il est",
+  "prompt": "Un bail locatif est valide s'il est :",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": ["Conclu oralement entre voisins", "Validé par la préfecture", "Enregistré au tribunal", "Écrit et signé par le locataire et le propriétaire"],
+  "correctIndex": 3,
+  "explanation": { "fr": "La loi impose que le bail d'habitation soit établi par écrit et signé par le locataire et le propriétaire. Ce contrat précise le loyer, la durée de la location et les obligations de chacun. Aucune validation par la préfecture ou le tribunal n'est nécessaire." },
+  "review": false
+ },
+ {
+  "key": "ou peut on deposer un lave vaisselle casse",
+  "prompt": "Où peut-on déposer un lave-vaisselle cassé ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": ["À la déchetterie", "Dans la poubelle des ordures ménagères", "Dans le bac de tri jaune", "Dans le conteneur à verre"],
+  "correctIndex": 0,
+  "explanation": { "fr": "Un gros appareil électroménager cassé, comme un lave-vaisselle, se dépose à la déchetterie, où il sera recyclé. Lors de l'achat d'un appareil neuf, le vendeur a aussi l'obligation de reprendre l'ancien. Il est interdit de le jeter dans les poubelles classiques ou de l'abandonner sur la voie publique." },
+  "review": false
+ },
+ {
+  "key": "concernant l acces aux soins quelle proposition est correcte",
+  "prompt": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": ["Seuls les salariés ont droit à l'assurance maladie", "Toute personne qui travaille ou réside en France de façon stable et régulière a droit à la prise en charge de ses frais de santé", "Les soins sont réservés aux personnes de nationalité française", "Il faut obligatoirement une assurance privée pour être soigné à l'hôpital"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Grâce à la protection universelle maladie (PUMa), toute personne qui travaille ou réside en France de manière stable et régulière a droit à la prise en charge de ses frais de santé par l'Assurance maladie. Ce droit ne dépend ni de la nationalité ni du fait d'être salarié." },
+  "review": false
+ },
+ {
+  "key": "a qui est accessible la contraception",
+  "prompt": "À qui est accessible la contraception ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": ["Aux personnes mariées uniquement", "Aux femmes majeures uniquement", "À toute personne, y compris les mineurs", "Aux personnes de plus de 26 ans uniquement"],
+  "correctIndex": 2,
+  "explanation": { "fr": "La contraception est accessible à toute personne, y compris les mineurs, sans autorisation des parents et de manière confidentielle. Elle est même gratuite pour les jeunes de moins de 26 ans. Ni le mariage, ni l'âge adulte ne sont des conditions pour y avoir accès." },
+  "review": false
+ },
+ {
+  "key": "qu est ce que le principe de confidentialite dans le domaine de la sante",
+  "prompt": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": ["Les informations médicales d'un patient ne peuvent pas être divulguées sans son accord", "Le médecin doit informer l'employeur de l'état de santé de son patient", "La famille a automatiquement accès au dossier médical du patient", "Les informations médicales sont accessibles à toutes les administrations"],
+  "correctIndex": 0,
+  "explanation": { "fr": "La confidentialité en santé, aussi appelée secret médical, signifie que les professionnels de santé ne peuvent pas divulguer les informations concernant un patient sans son accord. Ce secret protège la vie privée des malades et permet une relation de confiance avec le médecin. Ni l'employeur ni la famille n'y ont automatiquement accès." },
+  "review": false
+ },
+ {
+  "key": "lorsqu un employeur veut qu un salarie travaille plus longtemps que la duree prevue dans le contrat de travail",
+  "prompt": "Lorsqu'un employeur veut qu'un salarié travaille plus longtemps que la durée prévue dans le contrat de travail :",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": ["Le salarié n'est pas payé pour ces heures en plus", "Le salarié doit poser des congés pour compenser", "L'employeur n'a aucune obligation particulière", "Ces heures supplémentaires donnent droit à une majoration de salaire ou à un repos compensateur"],
+  "correctIndex": 3,
+  "explanation": { "fr": "Les heures travaillées au-delà de la durée prévue sont des heures supplémentaires. Le Code du travail prévoit qu'elles donnent droit à une rémunération majorée (au moins 10 %, souvent 25 %) ou à un repos compensateur équivalent. Un employeur ne peut pas faire travailler un salarié plus longtemps sans contrepartie." },
+  "review": false
+ },
+ {
+  "key": "quelle est la mission de france travail",
+  "prompt": "Quelle est la mission de France Travail ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": ["Contrôler les impôts des salariés", "Accompagner les demandeurs d'emploi et les aider à retrouver un travail", "Délivrer les titres de séjour", "Verser les allocations familiales"],
+  "correctIndex": 1,
+  "explanation": { "fr": "France Travail, qui a remplacé Pôle emploi en 2024, est le service public de l'emploi. Il inscrit et accompagne les demandeurs d'emploi, les aide dans leur recherche de travail et verse les allocations chômage. Les impôts relèvent des finances publiques, les titres de séjour de la préfecture et les allocations familiales de la CAF." },
+  "review": false
+ },
+ {
+  "key": "dans une entreprise le droit syndical permet",
+  "prompt": "Dans une entreprise, le droit syndical permet :",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": ["À chaque salarié d'adhérer librement au syndicat de son choix pour défendre ses droits", "D'obliger tous les salariés à se syndiquer", "De créer un syndicat uniquement avec l'accord de l'employeur", "De se syndiquer seulement après cinq ans d'ancienneté"],
+  "correctIndex": 0,
+  "explanation": { "fr": "Le droit syndical permet à chaque salarié d'adhérer librement au syndicat de son choix, ou de ne pas se syndiquer. Les syndicats défendent les intérêts et les droits des salariés face à l'employeur. Ce droit est garanti par la Constitution et ne dépend ni de l'accord de l'employeur, ni de l'ancienneté." },
+  "review": false
+ },
+ {
+  "key": "dans une entreprise le droit de greve autorise",
+  "prompt": "Dans une entreprise, le droit de grève autorise :",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": ["Les salariés à s'absenter individuellement pour des raisons personnelles", "Les salariés à dégrader le matériel de l'entreprise", "Les salariés à cesser collectivement le travail pour défendre des revendications professionnelles", "Les salariés à être payés normalement pendant l'arrêt de travail"],
+  "correctIndex": 2,
+  "explanation": { "fr": "Le droit de grève, garanti par la Constitution, autorise les salariés à cesser collectivement le travail pour défendre des revendications professionnelles (salaires, conditions de travail…). Un salarié gréviste ne peut pas être sanctionné pour avoir fait grève, mais il n'est pas payé pendant l'arrêt de travail, et les violences ou dégradations restent interdites." },
+  "review": false
+ },
+ {
+  "key": "quelles sont les conditions pour toucher les allocations chomage",
+  "prompt": "Quelles sont les conditions pour toucher les allocations chômage ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": ["Être de nationalité française", "Avoir plus de 25 ans", "Être inscrit à France Travail, sans avoir jamais travaillé", "Avoir travaillé une durée minimale, avoir perdu involontairement son emploi et être inscrit à France Travail"],
+  "correctIndex": 3,
+  "explanation": { "fr": "Pour toucher les allocations chômage, il faut avoir travaillé une durée minimale récente, avoir perdu involontairement son emploi (licenciement, fin de CDD…), être inscrit à France Travail et rechercher activement un emploi. La nationalité française n'est pas exigée et il n'y a pas de condition d'âge minimum de 25 ans." },
+  "review": false
+ },
+ {
+  "key": "qu est ce que l ecole maternelle",
+  "prompt": "Qu'est-ce que l'école maternelle ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["L'école qui accueille les enfants de 3 à 6 ans, avant l'école élémentaire", "Un mode de garde payant pour les bébés de moins de 3 ans", "L'école qui accueille les enfants de 6 à 11 ans", "Un établissement réservé aux enfants dont les parents travaillent"],
+  "correctIndex": 0,
+  "explanation": { "fr": "L'école maternelle accueille les enfants de 3 à 6 ans, avant l'entrée à l'école élémentaire. C'est la première étape de la scolarité : depuis 2019, l'instruction est obligatoire dès 3 ans. L'école maternelle publique est gratuite et ouverte à tous les enfants, quelle que soit la situation des parents." },
+  "review": false
+ },
+ {
+  "key": "comment s appelle le diplome passe par les eleves a la fin du college",
+  "prompt": "Comment s'appelle le diplôme passé par les élèves à la fin du collège ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["Le baccalauréat", "Le brevet", "Le CAP", "La licence"],
+  "correctIndex": 1,
+  "explanation": { "fr": "À la fin du collège, en classe de troisième, les élèves passent le diplôme national du brevet (DNB), souvent appelé « le brevet ». Le baccalauréat se passe à la fin du lycée, le CAP est un diplôme professionnel et la licence un diplôme universitaire." },
+  "review": false
+ },
+ {
+  "key": "les parents d eleve ont le droit de",
+  "prompt": "Les parents d'élève ont le droit de :",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["Choisir les enseignants de leur enfant", "Modifier les programmes scolaires", "Voter aux élections des représentants de parents d'élèves", "Assister à tous les cours de leur enfant"],
+  "correctIndex": 2,
+  "explanation": { "fr": "Les parents d'élève participent à la vie de l'école : chaque année, ils votent aux élections des représentants de parents d'élèves, et peuvent eux-mêmes être candidats. Ces représentants siègent au conseil d'école ou au conseil d'administration. En revanche, les parents ne choisissent pas les enseignants et ne définissent pas les programmes, fixés au niveau national." },
+  "review": false
+ },
+ {
+  "key": "qui peut manger a la cantine scolaire",
+  "prompt": "Qui peut manger à la cantine scolaire ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["Tous les élèves qui le souhaitent, sans discrimination", "Seulement les enfants dont les deux parents travaillent", "Seulement les élèves boursiers", "Seulement les enfants qui habitent loin de l'école"],
+  "correctIndex": 0,
+  "explanation": { "fr": "L'inscription à la cantine scolaire est un droit pour tous les élèves qui le souhaitent : la loi interdit toute discrimination, par exemple selon la situation professionnelle des parents. Les tarifs peuvent varier selon les revenus des familles, mais l'accès ne peut pas être refusé pour ce motif." },
+  "review": false
+ },
+ {
+  "key": "quel est l age de la majorite",
+  "prompt": "Quel est l'âge de la majorité ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": ["16 ans", "17 ans", "21 ans", "18 ans"],
+  "correctIndex": 3,
+  "explanation": { "fr": "En France, la majorité est fixée à 18 ans depuis 1974. À cet âge, on devient pleinement responsable de ses actes : on peut voter, signer des contrats, se marier librement. Avant 1974, la majorité était fixée à 21 ans." },
+  "review": false
+ },
+ {
+  "key": "a l ecole il est interdit aux parents de",
+  "prompt": "À l'école, il est interdit aux parents de :",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["Rencontrer les enseignants de leur enfant", "Insulter ou menacer les enseignants et le personnel de l'école", "Participer aux réunions organisées par l'école", "Voter aux élections des représentants de parents d'élèves"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Les parents doivent respecter les enseignants et le personnel de l'école : les insultes, menaces ou violences envers eux sont interdites et punies par la loi, avec des sanctions aggravées. En revanche, rencontrer les enseignants, participer aux réunions et voter aux élections de parents d'élèves sont des droits des parents." },
+  "review": true
+ },
+ {
+  "key": "quand ont lieu les vacances scolaires de noel",
+  "prompt": "Quand ont lieu les vacances scolaires de Noël ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["En novembre", "Fin janvier", "Fin décembre et début janvier", "Pendant tout le mois de décembre"],
+  "correctIndex": 2,
+  "explanation": { "fr": "Les vacances scolaires de Noël durent environ deux semaines, de la fin du mois de décembre au début du mois de janvier. Elles incluent les fêtes de Noël (25 décembre) et du jour de l'An (1er janvier), et sont les mêmes dans toute la France, contrairement aux vacances d'hiver et de printemps qui varient selon les zones." },
+  "review": false
+ },
+ {
+  "key": "a l ecole un enfant en situation de handicap",
+  "prompt": "À l'école, un enfant en situation de handicap :",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": ["A le droit d'être scolarisé, avec un accompagnement adapté si nécessaire", "Ne peut pas être inscrit à l'école publique", "Doit obligatoirement aller dans un établissement spécialisé", "Peut être refusé par le directeur de l'école"],
+  "correctIndex": 0,
+  "explanation": { "fr": "La loi garantit à tout enfant en situation de handicap le droit d'être scolarisé, en priorité dans l'école de son quartier : c'est le principe de l'école inclusive. Il peut bénéficier d'un accompagnement adapté, par exemple avec un accompagnant d'élèves en situation de handicap (AESH). Le directeur ne peut pas refuser son inscription en raison du handicap." },
+  "review": false
+ },
+ {
+  "key": "a quoi correspond la date du 14 juillet",
+  "prompt": "À quoi correspond la date du 14 juillet ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": ["À la fin de la Première Guerre mondiale", "À la prise de la Bastille en 1789", "Au couronnement de Napoléon", "À la libération de Paris en 1944"],
+  "correctIndex": 1,
+  "explanation": { "fr": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille, le 14 juillet 1789, événement fondateur de la Révolution française, ainsi que la fête de la Fédération du 14 juillet 1790. Elle est célébrée par un défilé militaire, des bals et des feux d'artifice." },
+  "review": false
+ },
+ {
+  "key": "quel est l un des symboles de la republique francaise",
+  "prompt": "Quel est l’un des symboles de la République française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": ["La fleur de lys", "L'aigle impérial", "La croix de Lorraine", "Le drapeau bleu, blanc, rouge"],
+  "correctIndex": 3,
+  "explanation": { "fr": "Le drapeau tricolore bleu, blanc, rouge est l'un des symboles de la République, inscrit à l'article 2 de la Constitution, avec « La Marseillaise », la devise « Liberté, Égalité, Fraternité » et Marianne. La fleur de lys est le symbole de la royauté et l'aigle celui de l'Empire de Napoléon." },
+  "review": false
+ },
+ {
+  "key": "le principe d egalite signifie que",
+  "prompt": "Le principe d’égalité signifie que :",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": ["Tous les citoyens gagnent le même salaire", "Tout le monde paie le même montant d'impôts", "La loi est la même pour tous, sans distinction d'origine, de religion ou de sexe", "Tous les habitants doivent avoir les mêmes opinions"],
+  "correctIndex": 2,
+  "explanation": { "fr": "Le principe d'égalité, inscrit dans la devise de la République, signifie que la loi est la même pour tous les citoyens, sans distinction d'origine, de religion ou de sexe. Il garantit l'égalité des droits et interdit les discriminations. Il ne signifie pas que tout le monde a le même salaire ou paie le même montant d'impôts." },
+  "review": false
+ }
+]

@@ -1,0 +1,1474 @@
+{
+ "meta": {
+  "mention": "cr",
+  "source": "Ministère de l'Intérieur — formation-civique.interieur.gouv.fr, consulté le 2026-11-23",
+  "url": "https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-cr/",
+  "license": "Licence Ouverte / Etalab 2.0",
+  "total": 209
+ },
+ "questions": [
+  {
+   "id": "cr-principes-001-parmi-les-propositions-suivantes-laquelle-constitue-une",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Parmi les propositions suivantes, laquelle constitue une participation citoyenne ?"
+  },
+  {
+   "id": "cr-principes-002-que-garantit-la-liberte-d-expression",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que garantit la liberté d’expression ?"
+  },
+  {
+   "id": "cr-principes-003-a-quoi-sert-un-titre-de-sejour",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "À quoi sert un titre de séjour ?"
+  },
+  {
+   "id": "cr-principes-004-la-liberte-de-circulation-permet-a-toute",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "La liberté de circulation permet à toute personne de :"
+  },
+  {
+   "id": "cr-principes-005-sur-quel-site-internet-peut-on-retrouver",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Sur quel site internet peut-on retrouver le symbole de la République française ?"
+  },
+  {
+   "id": "cr-principes-006-completez-ces-paroles-de-la-marseillaise-aux",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Complétez ces paroles de la Marseillaise : \"Aux armes […] ! Formez vos bataillons\""
+  },
+  {
+   "id": "cr-principes-007-completez-les-paroles-de-la-marseillaise-allons",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Complétez les paroles de la Marseillaise : \"Allons enfants de la patrie […]\""
+  },
+  {
+   "id": "cr-principes-008-en-application-de-la-liberte-individuelle-quelle",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "En application de la liberté individuelle, quelle proposition est correcte ? Une personne peut :"
+  },
+  {
+   "id": "cr-principes-009-concernant-la-pratique-de-la-religion-quelle",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Concernant la pratique de la religion, quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-principes-010-en-tant-que-parent-peut-on-refuser",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "En tant que parent, peut-on refuser que son enfant participe aux cours de sport à l'école car ils sont mixtes ?"
+  },
+  {
+   "id": "cr-principes-011-quelle-est-la-devise-de-la-france",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Quelle est la devise de la France ?"
+  },
+  {
+   "id": "cr-principes-012-la-repudiation-de-sa-femme-est",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "La répudiation de sa femme est :"
+  },
+  {
+   "id": "cr-principes-013-les-impots-permettent-de-financer-les-depenses",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-principes-014-peut-on-bruler-publiquement-un-drapeau-francais",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Peut-on brûler publiquement un drapeau français ?"
+  },
+  {
+   "id": "cr-principes-015-que-fait-l-etat-pour-lutter-contre",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que fait l’État pour lutter contre les discriminations ?"
+  },
+  {
+   "id": "cr-principes-016-que-represente-marianne",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que représente Marianne ?"
+  },
+  {
+   "id": "cr-principes-017-qu-est-ce-que-la-liberte-d",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que la liberté d'association ?"
+  },
+  {
+   "id": "cr-principes-018-qu-est-ce-que-la-liberte",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que la liberté ?"
+  },
+  {
+   "id": "cr-principes-019-qu-est-ce-que-la-marseillaise",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que la Marseillaise ?"
+  },
+  {
+   "id": "cr-principes-020-sur-quel-document-peut-on-voir-marianne",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Sur quel document peut-on voir Marianne ?"
+  },
+  {
+   "id": "cr-principes-021-un-employeur-refuse-d-embaucher-des-femmes",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Un employeur refuse d’embaucher des femmes dans son entreprise. Que dit la loi ?"
+  },
+  {
+   "id": "cr-principes-022-une-des-valeurs-de-la-devise-republicaine",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Une des valeurs de la devise républicaine est l'égalité. Qu'est-ce que cela signifie ?"
+  },
+  {
+   "id": "cr-principes-023-quelle-est-la-place-de-la-langue",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Quelle est la place de la langue française dans la République ?"
+  },
+  {
+   "id": "cr-principes-024-quels-sont-des-symboles-officiels-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Quels sont des symboles officiels de la République française ?"
+  },
+  {
+   "id": "cr-principes-025-a-t-on-le-droit-d-insulter",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?"
+  },
+  {
+   "id": "cr-principes-026-le-regime-de-la-france-est",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Le régime de la France est :"
+  },
+  {
+   "id": "cr-principes-027-pourquoi-le-principe-de-laicite-doit-il",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?"
+  },
+  {
+   "id": "cr-principes-028-en-quelle-annee-la-loi-de-separation",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "En quelle année la loi de séparation des Églises et de l'Etat a-t-elle été votée ?"
+  },
+  {
+   "id": "cr-principes-029-une-personne-a-t-elle-le-droit",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Une personne a-t-elle le droit de ne pas croire en une religion ?"
+  },
+  {
+   "id": "cr-principes-030-quel-droit-est-garanti-par-la-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Quel droit est garanti par la laïcité ?"
+  },
+  {
+   "id": "cr-principes-031-a-l-ecole-publique-qui-peut-porter",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "À l'école publique, qui peut porter des signes religieux très visibles ?"
+  },
+  {
+   "id": "cr-principes-032-selon-le-principe-de-laicite-que-signifie",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Selon le principe de laïcité, que signifie la neutralité de l’État ?"
+  },
+  {
+   "id": "cr-principes-033-que-peut-faire-un-usager-du-service",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que peut faire un usager du service public dans une mairie ?"
+  },
+  {
+   "id": "cr-principes-034-qui-doit-respecter-le-principe-de-neutralite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Qui doit respecter le principe de neutralité religieuse dans une préfecture ?"
+  },
+  {
+   "id": "cr-principes-035-la-laicite-impose-t-elle-aux-agents",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "La laïcité impose-t-elle aux agents publics d'être neutres vis-à-vis des usagers ?"
+  },
+  {
+   "id": "cr-principes-036-que-garantit-le-principe-de-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que garantit le principe de laïcité ?"
+  },
+  {
+   "id": "cr-principes-037-a-t-on-le-droit-de-changer",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "A-t-on le droit de changer de religion ?"
+  },
+  {
+   "id": "cr-principes-038-que-represente-la-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que représente la laïcité ?"
+  },
+  {
+   "id": "cr-principes-039-qu-est-ce-qui-est-interdit-par",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Qu'est ce qui est interdit par la Charte de la laïcité à l'école ?"
+  },
+  {
+   "id": "cr-principes-040-que-dit-l-article-1er-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "cr",
+   "prompt": "Que dit l'article 1er de la Constitution française ?"
+  },
+  {
+   "id": "cr-institutions-001-qu-est-ce-que-l-etat-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que l'État de droit ?"
+  },
+  {
+   "id": "cr-institutions-002-le-president-de-la-republique-a-commis",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Le président de la République a commis un crime. Quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-institutions-003-la-loi-est-l-expression-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "La loi est l'expression de :"
+  },
+  {
+   "id": "cr-institutions-004-quelle-est-la-duree-du-mandat-du",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quelle est la durée du mandat du conseil municipal et du maire ?"
+  },
+  {
+   "id": "cr-institutions-005-que-garantit-l-etat-de-droit",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Que garantit l’État de droit ?"
+  },
+  {
+   "id": "cr-institutions-006-une-personne-peut-elle-voter-a-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Une personne peut-elle voter à la place d'une autre ?"
+  },
+  {
+   "id": "cr-institutions-007-est-ce-que-le-vote-est-obligatoire",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Est-ce que le vote est obligatoire ?"
+  },
+  {
+   "id": "cr-institutions-008-a-la-fin-de-son-mandat-le",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "À la fin de son mandat, le président de la République peut-il décider de rester au pouvoir ?"
+  },
+  {
+   "id": "cr-institutions-009-qui-dirige-l-action-du-gouvernement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui dirige l'action du Gouvernement ?"
+  },
+  {
+   "id": "cr-institutions-010-qui-nomme-le-premier-ministre",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui nomme le Premier ministre ?"
+  },
+  {
+   "id": "cr-institutions-011-quelle-est-l-organisation-administrative-de-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quelle est l'organisation administrative de la France ?"
+  },
+  {
+   "id": "cr-institutions-012-qu-est-ce-que-le-pouvoir-legislatif",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que le pouvoir législatif ? Le pouvoir :"
+  },
+  {
+   "id": "cr-institutions-013-pourquoi-separer-les-trois-pouvoirs-dans-une",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Pourquoi séparer les trois pouvoirs dans une démocratie ?"
+  },
+  {
+   "id": "cr-institutions-014-qui-sanctionne-l-auteur-d-un-vol",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui sanctionne l'auteur d'un vol ?"
+  },
+  {
+   "id": "cr-institutions-015-quel-est-le-role-du-gouvernement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle du gouvernement ?"
+  },
+  {
+   "id": "cr-institutions-016-que-se-passe-t-il-si-un",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Que se passe-t-il si un ministre ne respecte pas la loi ?"
+  },
+  {
+   "id": "cr-institutions-017-combien-de-deputes-composent-l-assemblee-nationale",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Combien de députés composent l’Assemblée nationale ?"
+  },
+  {
+   "id": "cr-institutions-018-qui-peut-voter-aux-elections-en-france",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui peut voter aux élections en France ?"
+  },
+  {
+   "id": "cr-institutions-019-pour-combien-de-temps-sont-elus-les",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Pour combien de temps sont élus les sénateurs ?"
+  },
+  {
+   "id": "cr-institutions-020-la-separation-des-pouvoirs-est-un-principe",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?"
+  },
+  {
+   "id": "cr-institutions-021-est-ce-que-le-president-de-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Est-ce que le président de la République a tous les pouvoirs ?"
+  },
+  {
+   "id": "cr-institutions-022-qui-est-le-prefet",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui est le préfet ?"
+  },
+  {
+   "id": "cr-institutions-023-quelle-condition-est-necessaire-pour-voter-aux",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quelle condition est nécessaire pour voter aux élections ?"
+  },
+  {
+   "id": "cr-institutions-024-qui-dirige-la-commune",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui dirige la commune ?"
+  },
+  {
+   "id": "cr-institutions-025-quel-est-le-regime-politique-de-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le régime politique de la France aujourd'hui ?"
+  },
+  {
+   "id": "cr-institutions-026-qu-est-ce-que-l-hotel-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que l'Hôtel de Matignon ?"
+  },
+  {
+   "id": "cr-institutions-027-le-parlement-est-compose",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Le Parlement est composé :"
+  },
+  {
+   "id": "cr-institutions-028-quel-est-le-role-du-president-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle du président de la République ?"
+  },
+  {
+   "id": "cr-institutions-029-quel-est-le-role-du-premier-ministre",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle du Premier ministre ?"
+  },
+  {
+   "id": "cr-institutions-030-qui-est-le-chef-du-gouvernement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Qui est le chef du Gouvernement ?"
+  },
+  {
+   "id": "cr-institutions-031-combien-y-a-t-il-de-regions",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Combien y a-t-il de régions en France ?"
+  },
+  {
+   "id": "cr-institutions-032-quel-est-le-role-du-defenseur-des",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle du Défenseur des droits ?"
+  },
+  {
+   "id": "cr-institutions-033-depuis-quand-l-euro-est-elle-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Depuis quand l'euro est-elle la monnaie unique ?"
+  },
+  {
+   "id": "cr-institutions-034-quel-est-le-role-principal-du-departement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle principal du département ?"
+  },
+  {
+   "id": "cr-institutions-035-quel-est-le-role-principal-des-communes",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est le rôle principal des communes ?"
+  },
+  {
+   "id": "cr-institutions-036-combien-de-communes-environ-existe-t-il",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Combien de communes environ existe-t-il en France ?"
+  },
+  {
+   "id": "cr-institutions-037-quel-traite-concerne-la-construction-de-l",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel traité concerne la construction de l'Union européenne ?"
+  },
+  {
+   "id": "cr-institutions-038-quel-etat-a-quitte-l-union-europeenne",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel État a quitté l'Union européenne en 2020 ?"
+  },
+  {
+   "id": "cr-institutions-039-quelle-est-la-devise-de-l-union",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quelle est la devise de l’Union européenne ?"
+  },
+  {
+   "id": "cr-institutions-040-quel-est-l-hymne-de-l-union",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel est l'hymne de l'Union européenne ?"
+  },
+  {
+   "id": "cr-institutions-041-de-quoi-est-compose-le-drapeau-europeen",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "De quoi est composé le drapeau européen ?"
+  },
+  {
+   "id": "cr-institutions-042-de-quelle-couleur-est-le-drapeau-europeen",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "De quelle couleur est le drapeau européen ?"
+  },
+  {
+   "id": "cr-institutions-043-en-quelle-annee-le-traite-de-maastricht",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?"
+  },
+  {
+   "id": "cr-institutions-044-ou-est-le-siege-du-parlement-europeen",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Où est le siège du Parlement européen ?"
+  },
+  {
+   "id": "cr-institutions-045-ou-est-le-siege-de-la-commission",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Où est le siège de la Commission européenne ?"
+  },
+  {
+   "id": "cr-institutions-046-quel-etat-n-est-pas-membre-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel État n'est pas membre de l'Union européenne ?"
+  },
+  {
+   "id": "cr-institutions-047-quand-celebre-t-on-la-journee-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quand célèbre-t-on la journée de l'Europe ?"
+  },
+  {
+   "id": "cr-institutions-048-a-quelle-frequence-les-elections-europeennes-sont",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "À quelle fréquence les élections européennes sont-elles organisées ?"
+  },
+  {
+   "id": "cr-institutions-049-quelle-condition-est-necessaire-pour-voter-aux",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quelle condition est nécessaire pour voter aux élections européennes ?"
+  },
+  {
+   "id": "cr-institutions-050-quel-pays-est-un-pays-fondateur-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "cr",
+   "prompt": "Quel pays est un pays fondateur de l'Union européenne ?"
+  },
+  {
+   "id": "cr-droits_devoirs-001-a-quelle-liberte-la-pma-fait-elle",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "À quelle liberté la PMA fait-elle référence ?"
+  },
+  {
+   "id": "cr-droits_devoirs-002-au-nom-de-quoi-l-etat-justifie",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Au nom de quoi l'État justifie-t-il la restriction des droits ?"
+  },
+  {
+   "id": "cr-droits_devoirs-003-concernant-le-droit-de-se-marier-quelle",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Concernant le droit de se marier, quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-droits_devoirs-004-est-il-toujours-possible-de-divorcer",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Est-il toujours possible de divorcer ?"
+  },
+  {
+   "id": "cr-droits_devoirs-005-la-peine-de-mort-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "La peine de mort est :"
+  },
+  {
+   "id": "cr-droits_devoirs-006-laquelle-de-ces-citations-est-inscrite-dans",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'homme et du Citoyen de 1789 ?"
+  },
+  {
+   "id": "cr-droits_devoirs-007-le-recours-a-l-avortement-est-il",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Le recours à l'avortement est-il autorisé ?"
+  },
+  {
+   "id": "cr-droits_devoirs-008-que-contient-la-constitution",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que contient la Constitution ?"
+  },
+  {
+   "id": "cr-droits_devoirs-009-que-garantit-la-liberte-de-la-presse",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que garantit la liberté de la presse ?"
+  },
+  {
+   "id": "cr-droits_devoirs-010-que-prevoit-la-charte-de-l-environnement",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que prévoit la Charte de l'environnement ?"
+  },
+  {
+   "id": "cr-droits_devoirs-011-que-signifie-la-dignite-humaine",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que signifie la dignité humaine ?"
+  },
+  {
+   "id": "cr-droits_devoirs-012-que-signifie-le-droit-de-manifester",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que signifie le droit de manifester ?"
+  },
+  {
+   "id": "cr-droits_devoirs-013-que-signifie-pma",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que signifie PMA ?"
+  },
+  {
+   "id": "cr-droits_devoirs-014-quel-texte-est-le-plus-difficile-a",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quel texte est le plus difficile à modifier ?"
+  },
+  {
+   "id": "cr-droits_devoirs-015-quelle-liberte-permet-a-une-personne-de",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle liberté permet à une personne de croire en la religion de son choix ?"
+  },
+  {
+   "id": "cr-droits_devoirs-016-qu-est-ce-que-le-droit-de",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que le droit de grève ?"
+  },
+  {
+   "id": "cr-droits_devoirs-017-qu-est-ce-que-la-constitution",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que la Constitution ?"
+  },
+  {
+   "id": "cr-droits_devoirs-018-qui-peut-demander-a-avorter",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Qui peut demander à avorter ?"
+  },
+  {
+   "id": "cr-droits_devoirs-019-une-femme-majeure-de-nationalite-francaise-a",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Une femme majeure de nationalité française a-t-elle le droit de voter aux élections ?"
+  },
+  {
+   "id": "cr-droits_devoirs-020-concernant-l-utilisation-des-reseaux-sociaux-quelle",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Concernant l'utilisation des réseaux sociaux, quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-droits_devoirs-021-jeter-un-megot-par-terre-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Jeter un mégot par terre est :"
+  },
+  {
+   "id": "cr-droits_devoirs-022-l-etat-peut-il-limiter-les-droits",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "L'État peut-il limiter les droits et libertés ?"
+  },
+  {
+   "id": "cr-droits_devoirs-023-parmi-ces-actions-laquelle-permet-d-adopter",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Parmi ces actions, laquelle permet d'adopter une attitude respectueuse de l’environnement ?"
+  },
+  {
+   "id": "cr-droits_devoirs-024-quelle-proposition-constitue-une-obligation",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle proposition constitue une obligation ?"
+  },
+  {
+   "id": "cr-droits_devoirs-025-pour-quel-motif-peut-on-limiter-la",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Pour quel motif peut-on limiter la liberté d'expression ?"
+  },
+  {
+   "id": "cr-droits_devoirs-026-pourquoi-doit-on-trier-ses-dechets",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Pourquoi doit-on trier ses déchets ?"
+  },
+  {
+   "id": "cr-droits_devoirs-027-que-doit-faire-une-victime-de-violences",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que doit faire une victime de violences ?"
+  },
+  {
+   "id": "cr-droits_devoirs-028-que-doit-on-faire-face-aux-ordres",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Que doit-on faire face aux ordres des policiers ou gendarmes ?"
+  },
+  {
+   "id": "cr-droits_devoirs-029-quel-est-le-role-de-la-police",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quel est le rôle de la police ?"
+  },
+  {
+   "id": "cr-droits_devoirs-030-quel-est-un-exemple-d-assistance-a",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quel est un exemple d’assistance à personne en danger ?"
+  },
+  {
+   "id": "cr-droits_devoirs-031-quel-exemple-illustre-une-limitation-de-liberte",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quel exemple illustre une limitation de liberté pour protéger l'intérêt général ?"
+  },
+  {
+   "id": "cr-droits_devoirs-032-quelle-est-l-attitude-a-avoir-lorsque",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle est l’attitude à avoir lorsque qu'on est témoin de violences ?"
+  },
+  {
+   "id": "cr-droits_devoirs-033-quelle-est-l-infraction-la-plus-grave",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle est l'infraction la plus grave ?"
+  },
+  {
+   "id": "cr-droits_devoirs-034-quelle-obligation-concerne-toutes-les-personnes-residant",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle obligation concerne toutes les personnes résidant en France quelle que soit leur nationalité ?"
+  },
+  {
+   "id": "cr-droits_devoirs-035-quelle-proposition-represente-un-exemple-de-crime",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle proposition représente un exemple de crime ?"
+  },
+  {
+   "id": "cr-droits_devoirs-036-quelle-proposition-represente-un-exemple-de-delit",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Quelle proposition représente un exemple de délit ?"
+  },
+  {
+   "id": "cr-droits_devoirs-037-qui-veille-au-maintien-de-l-ordre",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "Qui veille au maintien de l’ordre public ?"
+  },
+  {
+   "id": "cr-droits_devoirs-038-s-agissant-des-dechets-quelle-proposition-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "cr",
+   "prompt": "S'agissant des déchets, quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-histoire_culture-001-quel-etait-le-surnom-de-louis-xiv",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel était le surnom de Louis XIV ?"
+  },
+  {
+   "id": "cr-histoire_culture-002-quel-roi-de-france-a-ete-execute",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel roi de France a été exécuté pendant la Révolution française ?"
+  },
+  {
+   "id": "cr-histoire_culture-003-en-quelle-annee-napoleon-ier-est-il",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "En quelle année Napoléon Ier est-il devenu empereur ?"
+  },
+  {
+   "id": "cr-histoire_culture-004-lequel-de-ces-personnages-a-un-lien",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Lequel de ces personnages a un lien avec la République française ?"
+  },
+  {
+   "id": "cr-histoire_culture-005-de-quand-date-l-appel-a-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "De quand date l'appel à la résistance du général de Gaulle ?"
+  },
+  {
+   "id": "cr-histoire_culture-006-pourquoi-la-shoah-est-elle-etudiee-a",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Pourquoi la Shoah est-elle étudiée à l'école ?"
+  },
+  {
+   "id": "cr-histoire_culture-007-quel-pays-a-ete-colonise-par-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel pays a été colonisé par la France ?"
+  },
+  {
+   "id": "cr-histoire_culture-008-depuis-quand-les-francais-elisent-ils-le",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?"
+  },
+  {
+   "id": "cr-histoire_culture-009-quelle-est-la-premiere-etape-de-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle est la première étape de la construction européenne en 1951 ?"
+  },
+  {
+   "id": "cr-histoire_culture-010-durant-le-mandat-de-quel-president-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Durant le mandat de quel président la peine de mort a-t-elle été abolie ?"
+  },
+  {
+   "id": "cr-histoire_culture-011-quel-regime-politique-a-ete-mis-en",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel régime politique a été mis en place pendant la Révolution française en 1792 ?"
+  },
+  {
+   "id": "cr-histoire_culture-012-qui-etait-une-figure-de-la-resistance",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?"
+  },
+  {
+   "id": "cr-histoire_culture-013-en-1944-qu-est-ce-qui-a",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "En 1944, qu'est-ce qui a changé pour les femmes ?"
+  },
+  {
+   "id": "cr-histoire_culture-014-quelle-organisation-internationale-a-ete-creee-en",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle organisation internationale a été créée en 1945 après la Seconde Guerre mondiale ?"
+  },
+  {
+   "id": "cr-histoire_culture-015-quelle-peine-a-ete-supprimee-en-1981",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle peine a été supprimée en 1981 ?"
+  },
+  {
+   "id": "cr-histoire_culture-016-en-quelle-annee-l-euro-est-elle",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "En quelle année l'euro est-elle devenue la monnaie utilisée en France ?"
+  },
+  {
+   "id": "cr-histoire_culture-017-en-quelle-annee-a-commence-la-premiere",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "En quelle année a commencé la Première Guerre mondiale ?"
+  },
+  {
+   "id": "cr-histoire_culture-018-ou-a-eu-lieu-le-debarquement-en",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Où a eu lieu le débarquement en 1944 ?"
+  },
+  {
+   "id": "cr-histoire_culture-019-quel-continent-a-ete-le-plus-concerne",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel continent a été le plus concerné par la décolonisation française après la Seconde Guerre mondiale ?"
+  },
+  {
+   "id": "cr-histoire_culture-020-que-fete-t-on-le-8-mai",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Que fête-t-on le 8 mai ?"
+  },
+  {
+   "id": "cr-histoire_culture-021-quelle-mer-ou-ocean-borde-la-france",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle mer ou océan borde la France métropolitaine ?"
+  },
+  {
+   "id": "cr-histoire_culture-022-quel-pays-a-une-frontiere-terrestre-avec",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel pays a une frontière terrestre avec la France métropolitaine ?"
+  },
+  {
+   "id": "cr-histoire_culture-023-quelle-ville-francaise-est-un-port-maritime",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle ville française est un port maritime ?"
+  },
+  {
+   "id": "cr-histoire_culture-024-quelle-mer-se-situe-entre-la-france",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle mer se situe entre la France et l'Angleterre ?"
+  },
+  {
+   "id": "cr-histoire_culture-025-qu-est-ce-que-la-france-d",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qu'est ce que la France d'outre-mer ?"
+  },
+  {
+   "id": "cr-histoire_culture-026-quelle-chaine-de-montagnes-est-situee-entre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?"
+  },
+  {
+   "id": "cr-histoire_culture-027-quelle-ile-francaise-se-trouve-dans-l",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle île française se trouve dans l'océan Indien ?"
+  },
+  {
+   "id": "cr-histoire_culture-028-quelle-est-la-population-approximative-de-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle est la population approximative de la France en 2025 ?"
+  },
+  {
+   "id": "cr-histoire_culture-029-quel-fleuve-traverse-paris",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel fleuve traverse Paris ?"
+  },
+  {
+   "id": "cr-histoire_culture-030-lequel-de-ces-pays-partage-des-frontieres",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Lequel de ces pays partage des frontières terrestres avec la France ?"
+  },
+  {
+   "id": "cr-histoire_culture-031-quel-pays-a-une-frontiere-avec-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel pays a une frontière avec la France métropolitaine au nord-est ?"
+  },
+  {
+   "id": "cr-histoire_culture-032-ou-se-trouvent-les-principales-activites-economiques",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Où se trouvent les principales activités économiques en France ?"
+  },
+  {
+   "id": "cr-histoire_culture-033-parmi-ces-pays-lequel-attire-le-plus",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Parmi ces pays, lequel attire le plus de visiteurs chaque année ?"
+  },
+  {
+   "id": "cr-histoire_culture-034-ou-habite-la-majorite-des-francais",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Où habite la majorité des Français ?"
+  },
+  {
+   "id": "cr-histoire_culture-035-quelle-region-est-la-plus-peuplee",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle région est la plus peuplée ?"
+  },
+  {
+   "id": "cr-histoire_culture-036-quelle-ville-francaise-fait-partie-des-10",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?"
+  },
+  {
+   "id": "cr-histoire_culture-037-lequel-de-ces-departements-de-france-est",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Lequel de ces départements de France est le plus touristique ?"
+  },
+  {
+   "id": "cr-histoire_culture-038-quand-peut-on-visiter-gratuitement-des-lieux",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quand peut-on visiter gratuitement des lieux culturels en France ?"
+  },
+  {
+   "id": "cr-histoire_culture-039-combien-de-personnes-parlent-francais-dans-le",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Combien de personnes parlent français dans le monde ?"
+  },
+  {
+   "id": "cr-histoire_culture-040-qui-etait-marguerite-yourcenar",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était Marguerite Yourcenar ?"
+  },
+  {
+   "id": "cr-histoire_culture-041-quel-peintre-est-francais",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel peintre est français ?"
+  },
+  {
+   "id": "cr-histoire_culture-042-quel-musee-est-situe-a-paris",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel musée est situé à Paris ?"
+  },
+  {
+   "id": "cr-histoire_culture-043-qui-etait-auguste-rodin",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était Auguste Rodin ?"
+  },
+  {
+   "id": "cr-histoire_culture-044-quel-est-le-classement-de-la-langue",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quel est le classement de la langue française parmi les langues les plus parlées dans le monde ?"
+  },
+  {
+   "id": "cr-histoire_culture-045-quelle-cathedrale-celebre-a-ete-en-partie",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle cathédrale célèbre a été en partie détruite par un incendie en 2019 ?"
+  },
+  {
+   "id": "cr-histoire_culture-046-qui-etait-une-ecrivaine-francaise-celebre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était une écrivaine française célèbre ?"
+  },
+  {
+   "id": "cr-histoire_culture-047-qui-etait-un-celebre-musicien-francais",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était un célèbre musicien français ?"
+  },
+  {
+   "id": "cr-histoire_culture-048-qui-etait-auguste-renoir",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Qui était Auguste Renoir ?"
+  },
+  {
+   "id": "cr-histoire_culture-049-quelle-fete-est-francaise",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "cr",
+   "prompt": "Quelle fête est française ?"
+  },
+  {
+   "id": "cr-vivre_societe-001-quel-mariage-est-reconnu-par-l-etat",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quel mariage est reconnu par l'État ?"
+  },
+  {
+   "id": "cr-vivre_societe-002-aupres-de-quelle-institution-les-parents-peuvent",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Auprès de quelle institution les parents peuvent-ils inscrire leur enfant à l'école publique ?"
+  },
+  {
+   "id": "cr-vivre_societe-003-en-cas-de-divorce-qui-exerce-l",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "En cas de divorce, qui exerce l'autorité parentale ?"
+  },
+  {
+   "id": "cr-vivre_societe-004-quelle-aide-permet-aux-personnes-qui-ont",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?"
+  },
+  {
+   "id": "cr-vivre_societe-005-ou-faut-il-declarer-la-naissance-d",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Où faut-il déclarer la naissance d'un enfant ?"
+  },
+  {
+   "id": "cr-vivre_societe-006-quelle-est-l-une-des-conditions-pour",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quelle est l'une des conditions pour passer l'examen du permis de conduire ?"
+  },
+  {
+   "id": "cr-vivre_societe-007-un-bail-locatif-est-valide-s-il",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Un bail locatif est valide s'il est :"
+  },
+  {
+   "id": "cr-vivre_societe-008-ou-peut-on-deposer-un-lave-vaisselle",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Où peut-on déposer un lave-vaisselle cassé ?"
+  },
+  {
+   "id": "cr-vivre_societe-009-quel-numero-d-urgence-permet-d-appeler",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quel numéro d'urgence permet d'appeler la police ?"
+  },
+  {
+   "id": "cr-vivre_societe-010-concernant-l-acces-aux-soins-quelle-proposition",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Concernant l'accès aux soins, quelle proposition est correcte ?"
+  },
+  {
+   "id": "cr-vivre_societe-011-a-qui-est-accessible-la-contraception",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "À qui est accessible la contraception ?"
+  },
+  {
+   "id": "cr-vivre_societe-012-qu-est-ce-que-le-principe-de",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?"
+  },
+  {
+   "id": "cr-vivre_societe-013-l-inscription-a-l-assurance-maladie-est",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "L'inscription à l'Assurance maladie est :"
+  },
+  {
+   "id": "cr-vivre_societe-014-qui-peut-demander-un-conge-parental-d",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Qui peut demander un congé parental d'éducation ?"
+  },
+  {
+   "id": "cr-vivre_societe-015-quelles-sont-les-affaires-traitees-par-le",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quelles sont les affaires traitées par le conseil de prud'hommes ?"
+  },
+  {
+   "id": "cr-vivre_societe-016-travailler-sans-etre-declare-est",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Travailler sans être déclaré est :"
+  },
+  {
+   "id": "cr-vivre_societe-017-lorsqu-un-employeur-veut-qu-un-salarie",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Lorsqu'un employeur veut qu'un salarié travaille plus longtemps que la durée prévue dans le contrat de travail :"
+  },
+  {
+   "id": "cr-vivre_societe-018-quelle-est-la-mission-de-france-travail",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quelle est la mission de France Travail ?"
+  },
+  {
+   "id": "cr-vivre_societe-019-dans-une-entreprise-le-droit-syndical-permet",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Dans une entreprise, le droit syndical permet :"
+  },
+  {
+   "id": "cr-vivre_societe-020-dans-une-entreprise-le-droit-de-greve",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Dans une entreprise, le droit de grève autorise :"
+  },
+  {
+   "id": "cr-vivre_societe-021-quelles-sont-les-conditions-pour-toucher-les",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quelles sont les conditions pour toucher les allocations chômage ?"
+  },
+  {
+   "id": "cr-vivre_societe-022-qu-est-ce-que-l-ecole-maternelle",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Qu'est-ce que l'école maternelle ?"
+  },
+  {
+   "id": "cr-vivre_societe-023-comment-s-appelle-le-diplome-passe-par",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Comment s'appelle le diplôme passé par les élèves à la fin du collège ?"
+  },
+  {
+   "id": "cr-vivre_societe-024-les-parents-d-eleve-ont-le-droit",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Les parents d'élève ont le droit de :"
+  },
+  {
+   "id": "cr-vivre_societe-025-qui-peut-manger-a-la-cantine-scolaire",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Qui peut manger à la cantine scolaire ?"
+  },
+  {
+   "id": "cr-vivre_societe-026-a-quel-age-commence-l-instruction-obligatoire",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "À quel âge commence l'instruction obligatoire des enfants ?"
+  },
+  {
+   "id": "cr-vivre_societe-027-quel-est-l-age-de-la-majorite",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quel est l'âge de la majorité ?"
+  },
+  {
+   "id": "cr-vivre_societe-028-a-l-ecole-il-est-interdit-aux",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "À l'école, il est interdit aux parents de :"
+  },
+  {
+   "id": "cr-vivre_societe-029-quel-motif-d-absence-est-accepte-par",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quel motif d'absence est accepté par l'école ?"
+  },
+  {
+   "id": "cr-vivre_societe-030-des-parents-ne-respectent-pas-l-obligation",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?"
+  },
+  {
+   "id": "cr-vivre_societe-031-quand-ont-lieu-les-vacances-scolaires-de",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "Quand ont lieu les vacances scolaires de Noël ?"
+  },
+  {
+   "id": "cr-vivre_societe-032-a-l-ecole-un-enfant-en-situation",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "cr",
+   "prompt": "À l'école, un enfant en situation de handicap :"
+  }
+ ]
+}

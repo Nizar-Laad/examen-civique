@@ -1,0 +1,665 @@
+[
+ {
+  "key": "qui reside au palais de l elysee",
+  "prompt": "Qui réside au palais de l'Élysée ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Le Premier ministre",
+   "Le président de l'Assemblée nationale",
+   "Le Président de la République",
+   "Le président du Sénat"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Le palais de l'Élysée, à Paris, est la résidence officielle du Président de la République. Le Premier ministre, lui, réside à l'hôtel de Matignon. À retenir : Élysée = Président, Matignon = Premier ministre."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role du parlement",
+  "prompt": "Quel est le rôle du Parlement ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Rendre la justice",
+   "Voter les lois et contrôler le gouvernement",
+   "Diriger l'armée",
+   "Nommer le Premier ministre"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le Parlement, composé de l'Assemblée nationale et du Sénat, vote les lois et contrôle l'action du gouvernement. La justice est rendue par les tribunaux, et c'est le Président de la République qui nomme le Premier ministre."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la monnaie utilisee en france",
+  "prompt": "Quelle est la monnaie utilisée en France ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "L'euro",
+   "Le franc",
+   "La livre sterling",
+   "Le franc suisse"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La monnaie utilisée en France est l'euro, monnaie commune à de nombreux pays de l'Union européenne. Les pièces et billets en euros circulent en France depuis 2002, en remplacement du franc."
+  },
+  "review": false
+ },
+ {
+  "key": "comment s appelle la constitution actuelle de la france",
+  "prompt": "Comment s’appelle la Constitution actuelle de la France ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La Constitution de la IIIe République",
+   "La Charte de 1814",
+   "La Constitution de 1946",
+   "La Constitution de la Ve République (4 octobre 1958)"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Constitution actuelle est celle de la Ve République, adoptée le 4 octobre 1958. C'est le texte suprême qui organise les pouvoirs publics et garantit les droits fondamentaux. À retenir : Ve République = 1958."
+  },
+  "review": false
+ },
+ {
+  "key": "comment s appelle le texte qui enonce les droits et devoirs des personnes residant en france",
+  "prompt": "Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La Déclaration des droits de l'homme et du citoyen",
+   "Le Code de la route",
+   "Le traité de Rome",
+   "La Charte des Nations unies"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Déclaration des droits de l'homme et du citoyen de 1789 énonce les droits et libertés de toute personne, ainsi que les devoirs qui les accompagnent. Elle a toujours valeur constitutionnelle et s'applique à toutes les personnes vivant en France."
+  },
+  "review": true
+ },
+ {
+  "key": "concernant les droits individuels quelle proposition est correcte",
+  "prompt": "Concernant les droits individuels, quelle proposition est correcte ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Ils sont réservés aux citoyens français",
+   "Ils peuvent être vendus ou échangés",
+   "Ils s'appliquent à toute personne vivant en France",
+   "Ils ne concernent que les personnes majeures"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les droits individuels (liberté de conscience, sûreté, respect de la vie privée...) protègent toute personne vivant en France, quelle que soit sa nationalité ou son âge. Seuls certains droits politiques, comme le vote, sont réservés aux citoyens français majeurs."
+  },
+  "review": false
+ },
+ {
+  "key": "de quelle annee date la declaration des droits de l homme et du citoyen",
+  "prompt": "De quelle année date la Déclaration des droits de l’homme et du citoyen ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "1715",
+   "1789",
+   "1848",
+   "1905"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La Déclaration des droits de l'homme et du citoyen a été adoptée le 26 août 1789, pendant la Révolution française. C'est la même année que la prise de la Bastille (14 juillet 1789), un repère facile à mémoriser."
+  },
+  "review": false
+ },
+ {
+  "key": "lequel de ces droits est un droit fondamental",
+  "prompt": "Lequel de ces droits est un droit fondamental ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La liberté d'expression",
+   "Le droit de ne pas payer d'impôts",
+   "Le droit de stationner gratuitement",
+   "Le droit de voyager gratuitement"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La liberté d'expression est un droit fondamental garanti par la Déclaration des droits de l'homme et du citoyen de 1789. Payer l'impôt est au contraire un devoir, et le stationnement ou les transports gratuits ne sont pas des droits fondamentaux."
+  },
+  "review": false
+ },
+ {
+  "key": "parmi ces textes lequel garantit les droits et libertes en france",
+  "prompt": "Parmi ces textes, lequel garantit les droits et libertés en France ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le Code de la route",
+   "Le règlement intérieur d'une entreprise",
+   "Le traité de Versailles",
+   "La Constitution de la Ve République"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Constitution de 1958 garantit les droits et libertés en France : son préambule renvoie à la Déclaration de 1789 et au préambule de 1946. C'est la norme la plus élevée du droit français, que toutes les lois doivent respecter."
+  },
+  "review": false
+ },
+ {
+  "key": "quel droit permet a une personne de se defendre devant la justice",
+  "prompt": "Quel droit permet à une personne de se défendre devant la justice ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le droit de vote",
+   "Le droit à la défense, avec l'assistance d'un avocat",
+   "Le droit de grève",
+   "Le droit de propriété"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les droits de la défense permettent à toute personne de se défendre devant la justice, notamment en étant assistée d'un avocat. Si elle n'a pas les moyens de le payer, elle peut demander l'aide juridictionnelle. Toute personne est aussi présumée innocente tant qu'elle n'est pas jugée coupable."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le texte fondateur etablissant en france les droits et les devoirs de chaque citoyen",
+  "prompt": "Quel est le texte fondateur établissant en France les droits et les devoirs de chaque citoyen ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le Code de la route",
+   "Le traité de Rome",
+   "La Déclaration des droits de l'homme et du citoyen de 1789",
+   "Le Code du travail"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La Déclaration des droits de l'homme et du citoyen, adoptée le 26 août 1789, est le texte fondateur qui établit les droits et les devoirs de chaque citoyen. Elle a toujours valeur constitutionnelle aujourd'hui."
+  },
+  "review": false
+ },
+ {
+  "key": "quel texte a ete adopte pendant la revolution francaise",
+  "prompt": "Quel texte a été adopté pendant la Révolution française ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le Code civil",
+   "Le traité de Rome",
+   "La loi de séparation des Églises et de l'État",
+   "La Déclaration des droits de l'homme et du citoyen"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Déclaration des droits de l'homme et du citoyen a été adoptée le 26 août 1789, pendant la Révolution française. Le Code civil date de 1804 (Napoléon), la loi de séparation des Églises et de l'État de 1905, et le traité de Rome de 1957."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle liberte permet a une personne de ne pas avoir de religion",
+  "prompt": "Quelle liberté permet à une personne de ne pas avoir de religion ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La liberté de conscience",
+   "La liberté de réunion",
+   "La liberté de circulation",
+   "La liberté syndicale"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La liberté de conscience permet à chacun de croire ou de ne pas croire : avoir une religion, en changer, ou n'en avoir aucune. Elle est garantie par le principe de laïcité, inscrit dans la loi de 1905 et dans la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "une femme peut avorter",
+  "prompt": "Une femme peut avorter :",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Uniquement avec l'autorisation de son mari ou de son père",
+   "Librement, c'est une liberté garantie par la loi",
+   "Uniquement si sa vie est en danger",
+   "Jamais, l'avortement est interdit en France"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'interruption volontaire de grossesse (IVG) est légale en France depuis la loi Veil de 1975. La femme décide seule, sans avoir besoin de l'autorisation de personne. Depuis 2024, cette liberté est même inscrite dans la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "concernant les limites aux libertes individuelles quelle proposition est correcte",
+  "prompt": "Concernant les limites aux libertés individuelles, quelle proposition est correcte ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Les libertés ne peuvent jamais être limitées",
+   "Chacun peut limiter librement la liberté des autres",
+   "La loi peut limiter les libertés pour protéger l'ordre public et les droits des autres",
+   "Seules les libertés des étrangers peuvent être limitées"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Selon la Déclaration de 1789, la liberté consiste à faire tout ce qui ne nuit pas à autrui. Seule la loi peut fixer des limites aux libertés, pour protéger l'ordre public et les droits des autres. Ces limites s'appliquent à tous, Français comme étrangers."
+  },
+  "review": false
+ },
+ {
+  "key": "en france est ce legal d etre marie a plusieurs personnes en meme temps",
+  "prompt": "En France, est-ce légal d'être marié à plusieurs personnes en même temps ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Oui, si toutes les personnes sont d'accord",
+   "Oui, si le mariage a été célébré à l'étranger",
+   "Oui, pour des motifs religieux",
+   "Non, la polygamie est interdite en France"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La polygamie est interdite en France : on ne peut être marié qu'à une seule personne à la fois. La bigamie est un délit pénal, et la polygamie fait obstacle à la délivrance d'un titre de séjour comme à l'acquisition de la nationalité française."
+  },
+  "review": false
+ },
+ {
+  "key": "faut il reduire ses dechets",
+  "prompt": "Faut-il réduire ses déchets ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Oui, pour protéger l'environnement",
+   "Non, cela ne sert à rien",
+   "Oui, mais seulement les entreprises doivent le faire",
+   "Non, le traitement des déchets est uniquement le rôle de l'État"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Oui, chacun doit réduire ses déchets pour protéger l'environnement et limiter la pollution. La protection de l'environnement est une responsabilité partagée par tous, inscrite dans la Charte de l'environnement, qui a valeur constitutionnelle."
+  },
+  "review": false
+ },
+ {
+  "key": "jeter une bouteille dans la rue est",
+  "prompt": "Jeter une bouteille dans la rue est :",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Autorisé si la bouteille est vide",
+   "Toléré la nuit",
+   "Interdit et puni d'une amende",
+   "Autorisé s'il n'y a pas de poubelle à proximité"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Jeter un déchet sur la voie publique est interdit et puni d'une amende. Les déchets doivent être jetés dans une poubelle, et les bouteilles doivent de préférence être déposées dans un bac ou un conteneur de tri pour être recyclées."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi les libertes individuelles peuvent elles etre limitees",
+  "prompt": "Pourquoi les libertés individuelles peuvent-elles être limitées ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Uniquement pour des raisons économiques",
+   "Pour protéger l'ordre public et les droits des autres",
+   "Parce que les libertés sont réservées aux citoyens français",
+   "Uniquement en période d'élections"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La liberté de chacun s'arrête là où commence celle des autres : c'est le sens de l'article 4 de la Déclaration de 1789. La loi peut donc limiter certaines libertés pour protéger l'ordre public, la sécurité et les droits d'autrui."
+  },
+  "review": false
+ },
+ {
+  "key": "que doit faire une personne en cas d accident",
+  "prompt": "Que doit faire une personne en cas d’accident ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Partir rapidement pour ne pas gêner",
+   "Prendre des photos pour les réseaux sociaux",
+   "Attendre que quelqu'un d'autre réagisse",
+   "Alerter les secours (15, 18 ou 112) et porter assistance"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "En cas d'accident, il faut alerter les secours : le 15 (SAMU), le 18 (pompiers) ou le 112 (numéro d'urgence européen), puis porter assistance si on le peut sans se mettre en danger. Ne pas aider une personne en danger est un délit : la non-assistance à personne en danger est punie par la loi."
+  },
+  "review": false
+ },
+ {
+  "key": "que permet la citoyennete francaise",
+  "prompt": "Que permet la citoyenneté française ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "vote_citoyennete",
+  "options": [
+   "De voter et de se présenter aux élections",
+   "De ne plus payer d'impôts",
+   "De choisir les lois qui s'appliquent à soi",
+   "D'obtenir un logement gratuit"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La citoyenneté française donne des droits politiques : voter à toutes les élections et se présenter comme candidat (être éligible). Elle implique aussi des devoirs, comme respecter la loi, payer l'impôt et participer à la défense du pays."
+  },
+  "review": false
+ },
+ {
+  "key": "que risque une personne qui ne respecte pas la loi",
+  "prompt": "Que risque une personne qui ne respecte pas la loi ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Rien, si c'est la première fois",
+   "Un simple avertissement, sans autre conséquence",
+   "Une sanction : amende ou peine de prison",
+   "La perte automatique de la nationalité"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Une personne qui ne respecte pas la loi risque une sanction prononcée par la justice : une amende, voire une peine de prison pour les faits les plus graves. Nul n'est censé ignorer la loi : elle s'applique à tous, dès la première infraction."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role de la gendarmerie",
+  "prompt": "Quel est le rôle de la gendarmerie ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Voter les lois",
+   "Assurer la sécurité des personnes et des biens, surtout en zones rurales et périurbaines",
+   "Rendre la justice dans les tribunaux",
+   "Collecter les impôts"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La gendarmerie nationale assure la sécurité des personnes et des biens, principalement dans les zones rurales et périurbaines, tandis que la police nationale intervient surtout dans les villes. C'est une force militaire placée sous l'autorité du ministère de l'Intérieur."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce qu une infraction",
+  "prompt": "Qu'est-ce qu'une infraction ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Un désaccord entre voisins",
+   "Une erreur administrative",
+   "Un manque de politesse",
+   "Un comportement interdit par la loi et puni d'une sanction"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Une infraction est un comportement interdit par la loi et puni d'une sanction pénale. Il en existe trois catégories, de la moins grave à la plus grave : la contravention, le délit et le crime."
+  },
+  "review": false
+ },
+ {
+  "key": "comment peut on reduire ses dechets",
+  "prompt": "Comment peut-on réduire ses déchets ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "En réutilisant, en réparant et en limitant les emballages",
+   "En brûlant ses déchets dans son jardin",
+   "En jetant tous ses déchets dans la même poubelle",
+   "En déposant ses déchets dans la nature"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "On réduit ses déchets en limitant les emballages, en réutilisant et en réparant les objets, et en triant pour le recyclage. Brûler ses déchets chez soi ou les abandonner dans la nature est interdit et puni d'une amende."
+  },
+  "review": false
+ },
+ {
+  "key": "deposer une machine a laver cassee sur le trottoir est",
+  "prompt": "Déposer une machine à laver cassée sur le trottoir est :",
+  "themeKey": "droits_devoirs",
+  "subTheme": "devoirs",
+  "options": [
+   "Autorisé si elle est déposée près d'une poubelle",
+   "Toléré le week-end",
+   "Interdit : c'est un dépôt sauvage, puni d'une amende",
+   "Obligatoire pour que la mairie la récupère"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Abandonner un appareil sur le trottoir sans autorisation est un dépôt sauvage, interdit et puni d'une amende. Il faut déposer la machine en déchèterie, la faire reprendre par le vendeur lors d'un nouvel achat, ou utiliser la collecte des encombrants organisée par la commune."
+  },
+  "review": false
+ },
+ {
+  "key": "en quoi consiste la traite des etres humains",
+  "prompt": "En quoi consiste la traite des êtres humains ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Aider une personne à trouver un emploi à l'étranger",
+   "Recruter ou transporter une personne pour l'exploiter (travail forcé, prostitution...)",
+   "Signer un contrat de travail saisonnier",
+   "Héberger gratuitement un membre de sa famille"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La traite des êtres humains consiste à recruter, transporter ou héberger une personne, par la contrainte ou la tromperie, afin de l'exploiter : travail forcé, prostitution, mendicité forcée... C'est un crime puni très sévèrement par le Code pénal, car il porte atteinte à la dignité humaine."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait napoleon ier",
+  "prompt": "Qui était Napoléon Ier ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Le dernier roi de France",
+   "Le premier président de la République",
+   "Un général de la Première Guerre mondiale",
+   "Un empereur des Français, créateur du Code civil"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Napoléon Bonaparte est devenu empereur des Français en 1804 sous le nom de Napoléon Ier. On lui doit notamment le Code civil (1804), qui organise encore aujourd'hui le droit de la famille et de la propriété, ainsi que les lycées et la Légion d'honneur."
+  },
+  "review": false
+ },
+ {
+  "key": "lequel de ces personnages historiques est francais",
+  "prompt": "Lequel de ces personnages historiques est français ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Victor Hugo",
+   "Winston Churchill",
+   "Albert Einstein",
+   "Christophe Colomb"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Victor Hugo (1802-1885) est un grand écrivain français, auteur des Misérables et de Notre-Dame de Paris. Churchill était britannique, Einstein allemand puis américain, et Christophe Colomb était un navigateur génois (italien)."
+  },
+  "review": false
+ },
+ {
+  "key": "dans quelle republique est on aujourd hui",
+  "prompt": "Dans quelle République est-on aujourd'hui ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "La IIIe République",
+   "La IVe République",
+   "La Ve République",
+   "La VIe République"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La France vit aujourd'hui sous la Ve République, fondée en 1958 par Charles de Gaulle avec la Constitution du 4 octobre 1958. C'est la cinquième et actuelle République depuis la première, proclamée en 1792."
+  },
+  "review": false
+ },
+ {
+  "key": "quel pays ou region du monde a ete colonise par la france",
+  "prompt": "Quel pays ou région du monde a été colonisé par la France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Le Brésil",
+   "L'Algérie",
+   "L'Inde",
+   "L'Australie"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'Algérie a été colonisée par la France de 1830 à 1962, date de son indépendance après la guerre d'Algérie. Le Brésil a été colonisé par le Portugal, et l'Inde comme l'Australie par le Royaume-Uni."
+  },
+  "review": false
+ },
+ {
+  "key": "qui a rendu l ecole gratuite laique et obligatoire",
+  "prompt": "Qui a rendu l’école gratuite, laïque et obligatoire ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Napoléon Ier",
+   "Charles de Gaulle",
+   "Victor Hugo",
+   "Jules Ferry"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Jules Ferry, ministre de l'Instruction publique sous la IIIe République, a fait voter les lois de 1881-1882 qui rendent l'école primaire gratuite, laïque et obligatoire. Retenez l'association : Jules Ferry = école de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "en quelle annee a ete creee la communaute economique europeenne cee",
+  "prompt": "En quelle année a été créée la Communauté Économique Européenne (CEE) ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "1957",
+   "1945",
+   "1968",
+   "1992"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Communauté économique européenne (CEE) a été créée par le traité de Rome, signé en 1957 par six pays, dont la France. Elle est l'ancêtre de l'Union européenne, instituée par le traité de Maastricht en 1992."
+  },
+  "review": false
+ },
+ {
+  "key": "qui a ete le premier president elu sous la ve republique",
+  "prompt": "Qui a été le premier Président élu sous la Ve République ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "René Coty",
+   "Georges Pompidou",
+   "Charles de Gaulle",
+   "François Mitterrand"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Charles de Gaulle, fondateur de la Ve République en 1958, a été son premier Président, élu en décembre 1958 et en fonction de 1959 à 1969. René Coty était le dernier président de la IVe République, et Pompidou puis Mitterrand sont venus après de Gaulle."
+  },
+  "review": false
+ },
+ {
+  "key": "en quelle annee l esclavage a t il ete aboli definitivement en france",
+  "prompt": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "1789",
+   "1848",
+   "1905",
+   "1945"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'esclavage a été aboli définitivement en France en 1848, grâce au décret préparé par Victor Schœlcher sous la IIe République. Une première abolition en 1794 avait été annulée par Napoléon en 1802, d'où le mot « définitivement »."
+  },
+  "review": false
+ },
+ {
+  "key": "combien y a t il eu de republiques en france",
+  "prompt": "Combien y a-t-il eu de républiques en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "Trois",
+   "Quatre",
+   "Six",
+   "Cinq"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La France a connu cinq républiques depuis 1792 : la Ire (1792), la IIe (1848), la IIIe (1870), la IVe (1946) et la Ve (1958), qui est le régime actuel. C'est pourquoi on parle aujourd'hui de la Ve République."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait le roi de france au moment de la revolution francaise",
+  "prompt": "Qui était le roi de France au moment de la Révolution française ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Louis XVI",
+   "Louis XIV",
+   "Henri IV",
+   "Napoléon III"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Louis XVI était roi de France quand la Révolution a éclaté en 1789. Il a été guillotiné en 1793, après la proclamation de la Ire République. Louis XIV, le « Roi-Soleil », et Henri IV appartiennent à des siècles antérieurs."
+  },
+  "review": false
+ },
+ {
+  "key": "qui a fonde la ve republique",
+  "prompt": "Qui a fondé la Ve République ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Georges Clemenceau",
+   "François Mitterrand",
+   "Charles de Gaulle",
+   "Napoléon III"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Charles de Gaulle a fondé la Ve République en 1958, avec la Constitution du 4 octobre 1958, et en est devenu le premier Président. À retenir : de Gaulle = 1958 = Ve République."
+  },
+  "review": false
+ },
+ {
+  "key": "que celebre t on le 14 juillet",
+  "prompt": "Que célèbre-t-on le 14 juillet ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "L'armistice de la Première Guerre mondiale",
+   "La fête nationale, en souvenir de la prise de la Bastille en 1789",
+   "La fin de la Seconde Guerre mondiale",
+   "La proclamation de la Ire République"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le 14 juillet est la fête nationale française. Elle rappelle la prise de la Bastille le 14 juillet 1789, début de la Révolution, et la fête de la Fédération de 1790. L'armistice de 1918 est commémoré le 11 novembre, et la victoire de 1945 le 8 mai."
+  },
+  "review": false
+ }
+]

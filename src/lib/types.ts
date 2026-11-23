@@ -7,6 +7,13 @@ export type ThemeKey =
 
 export type Kind = 'connaissance' | 'situation';
 
+/**
+ * Mention de l'examen (le « mode de jeu ») : chaque mention a sa liste
+ * officielle de questions de connaissance. Les mises en situation sont
+ * partagées entre les mentions.
+ */
+export type Mention = 'naturalisation' | 'cr' | 'csp';
+
 export type Principle =
   | 'laicite'
   | 'egalite_hommes_femmes'
@@ -23,7 +30,7 @@ export interface Question {
   theme: string;
   themeKey: ThemeKey;
   subTheme: string;
-  mention: 'naturalisation';
+  mention: Mention;
   kind: Kind;
   prompt: string;
   options: string[];
@@ -73,4 +80,6 @@ export interface MockResult {
   durationMs: number;
   timedOut: boolean;
   answers: ExamAnswer[];
+  /** absent sur les anciens enregistrements → 'naturalisation' */
+  mention?: Mention;
 }

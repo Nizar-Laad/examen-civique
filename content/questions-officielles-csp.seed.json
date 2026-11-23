@@ -1,0 +1,1348 @@
+{
+ "meta": {
+  "mention": "csp",
+  "source": "Ministère de l'Intérieur — formation-civique.interieur.gouv.fr, consulté le 2026-11-23",
+  "url": "https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/",
+  "license": "Licence Ouverte / Etalab 2.0",
+  "total": 191
+ },
+ "questions": [
+  {
+   "id": "csp-principes-001-a-quoi-correspond-la-date-du-14",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "À quoi correspond la date du 14 juillet ?"
+  },
+  {
+   "id": "csp-principes-002-quel-est-l-un-des-symboles-de",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel est l’un des symboles de la République française ?"
+  },
+  {
+   "id": "csp-principes-003-le-principe-d-egalite-signifie-que",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Le principe d’égalité signifie que :"
+  },
+  {
+   "id": "csp-principes-004-liberte-egalite-fraternite-c-est",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "\"Liberté, égalité, fraternité\", c’est :"
+  },
+  {
+   "id": "csp-principes-005-a-t-on-le-droit-d-insulter",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?"
+  },
+  {
+   "id": "csp-principes-006-certains-metiers-peuvent-ils-etre-reserves-aux",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Certains métiers peuvent-ils être réservés aux hommes ?"
+  },
+  {
+   "id": "csp-principes-007-de-quand-date-la-constitution-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "De quand date la Constitution de la Ve République ?"
+  },
+  {
+   "id": "csp-principes-008-le-regime-de-la-france-est",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Le régime de la France est :"
+  },
+  {
+   "id": "csp-principes-009-lequel-de-ces-symboles-represente-officiellement-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Lequel de ces symboles représente officiellement la République française ?"
+  },
+  {
+   "id": "csp-principes-010-ou-peut-on-voir-la-devise-de",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Où peut-on voir la devise de la République ?"
+  },
+  {
+   "id": "csp-principes-011-quels-sont-des-symboles-officiels-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quels sont des symboles officiels de la République française ?"
+  },
+  {
+   "id": "csp-principes-012-qu-est-ce-que-l-egalite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Qu’est-ce que l’égalité ?"
+  },
+  {
+   "id": "csp-principes-013-que-signifie-la-liberte",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Que signifie la liberté ?"
+  },
+  {
+   "id": "csp-principes-014-que-signifie-le-mot-fraternite-dans-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Que signifie le mot \"fraternité\" dans la devise française ?"
+  },
+  {
+   "id": "csp-principes-015-quel-animal-est-un-symbole-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel animal est un symbole de la France ?"
+  },
+  {
+   "id": "csp-principes-016-quel-est-l-un-des-roles-des",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel est l’un des rôles des associations ?"
+  },
+  {
+   "id": "csp-principes-017-quel-est-le-nom-de-l-hymne",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel est le nom de l'hymne national ?"
+  },
+  {
+   "id": "csp-principes-018-quel-symbole-de-la-republique-francaise-est",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel symbole de la République française est tricolore ?"
+  },
+  {
+   "id": "csp-principes-019-quelle-est-la-date-de-la-fete",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle est la date de la fête nationale française ?"
+  },
+  {
+   "id": "csp-principes-020-quelle-est-la-devise-de-la-republique",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle est la devise de la République française ?"
+  },
+  {
+   "id": "csp-principes-021-quelle-est-la-langue-officielle-de-la",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle est la langue officielle de la République française ?"
+  },
+  {
+   "id": "csp-principes-022-quelle-est-la-place-de-la-langue",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle est la place de la langue française dans la République ?"
+  },
+  {
+   "id": "csp-principes-023-quelle-liberte-permet-a-chacun-d-exprimer",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle liberté permet à chacun d’exprimer ses idées ?"
+  },
+  {
+   "id": "csp-principes-024-quelle-proposition-est-correcte-la-liberte-d",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelle proposition est correcte ? La liberté d'expression :"
+  },
+  {
+   "id": "csp-principes-025-quelles-sont-les-couleurs-du-drapeau-francais",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quelles sont les couleurs du drapeau français ?"
+  },
+  {
+   "id": "csp-principes-026-qu-est-ce-que-la-marseillaise",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que la Marseillaise ?"
+  },
+  {
+   "id": "csp-principes-027-qu-est-ce-qui-est-traditionnellement-organise",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Qu'est ce qui est traditionnellement organisé sur les Champs Élysées le 14 juillet pour célébrer la fête nationale ?"
+  },
+  {
+   "id": "csp-principes-028-qui-est-marianne",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Qui est Marianne ?"
+  },
+  {
+   "id": "csp-principes-029-une-personne-peut-elle-changer-librement-de",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Une personne peut-elle changer librement de religion ?"
+  },
+  {
+   "id": "csp-principes-030-la-france-est-une-republique-indivisible-democratique",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "\"La France est une République indivisible, ..., démocratique et sociale\". Complétez cette phrase extraite de l'article 1er de la Constitution :"
+  },
+  {
+   "id": "csp-principes-031-en-quelle-annee-la-loi-de-separation",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?"
+  },
+  {
+   "id": "csp-principes-032-que-permet-le-principe-de-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Que permet le principe de laïcité ?"
+  },
+  {
+   "id": "csp-principes-033-quel-droit-est-garanti-par-la-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Quel droit est garanti par la laïcité ?"
+  },
+  {
+   "id": "csp-principes-034-pourquoi-le-principe-de-laicite-doit-il",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?"
+  },
+  {
+   "id": "csp-principes-035-qu-est-ce-que-la-laicite",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que la laïcité ?"
+  },
+  {
+   "id": "csp-principes-036-un-enfant-peut-il-refuser-d-aller",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Un enfant peut-il refuser d’aller à l’école pour une raison religieuse ?"
+  },
+  {
+   "id": "csp-principes-037-une-personne-a-t-elle-le-droit",
+   "theme": "Principes et valeurs de la République",
+   "themeKey": "principes",
+   "mention": "csp",
+   "prompt": "Une personne a-t-elle le droit de ne pas croire en une religion ?"
+  },
+  {
+   "id": "csp-institutions-001-qui-nomme-le-premier-ministre",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui nomme le Premier ministre ?"
+  },
+  {
+   "id": "csp-institutions-002-le-parlement-est-compose",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Le Parlement est composé :"
+  },
+  {
+   "id": "csp-institutions-003-qu-est-ce-que-le-pouvoir-executif",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que le pouvoir exécutif ? Le pouvoir :"
+  },
+  {
+   "id": "csp-institutions-004-les-dirigeants-sont-elus-par-les-citoyens",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Les dirigeants sont élus par les citoyens dans :"
+  },
+  {
+   "id": "csp-institutions-005-a-t-on-le-droit-de-ne",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "A-t-on le droit de ne pas respecter une loi ?"
+  },
+  {
+   "id": "csp-institutions-006-qui-doit-respecter-la-loi",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui doit respecter la loi ?"
+  },
+  {
+   "id": "csp-institutions-007-quel-est-le-role-de-l-autorite",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel est le rôle de l'autorité judiciaire ?"
+  },
+  {
+   "id": "csp-institutions-008-quel-pouvoir-detient-un-juge-le-pouvoir",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel pouvoir détient un juge ? Le pouvoir :"
+  },
+  {
+   "id": "csp-institutions-009-l-autorite-judiciaire-est-exercee-par",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "L'autorité judiciaire est exercée par :"
+  },
+  {
+   "id": "csp-institutions-010-que-se-passe-t-il-si-un",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Que se passe-t-il si un ministre ne respecte pas la loi ?"
+  },
+  {
+   "id": "csp-institutions-011-qui-est-elu-lors-des-elections-legislatives",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui est élu lors des élections législatives ?"
+  },
+  {
+   "id": "csp-institutions-012-combien-de-deputes-composent-l-assemblee-nationale",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Combien de députés composent l’Assemblée nationale ?"
+  },
+  {
+   "id": "csp-institutions-013-quand-sont-elus-les-senateurs",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quand sont élus les sénateurs ?"
+  },
+  {
+   "id": "csp-institutions-014-qui-est-elu-lors-des-elections-municipales",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui est élu lors des élections municipales ?"
+  },
+  {
+   "id": "csp-institutions-015-qui-est-elu-lors-des-elections-presidentielles",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui est élu lors des élections présidentielles ?"
+  },
+  {
+   "id": "csp-institutions-016-a-partir-de-quel-age-a-t",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "À partir de quel âge a-t-on le droit de voter ?"
+  },
+  {
+   "id": "csp-institutions-017-pour-combien-de-temps-est-elu-le",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Pour combien de temps est élu le président de la République française ?"
+  },
+  {
+   "id": "csp-institutions-018-pour-combien-de-temps-sont-elus-les",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Pour combien de temps sont élus les députés ?"
+  },
+  {
+   "id": "csp-institutions-019-pour-combien-de-temps-sont-elus-les",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Pour combien de temps sont élus les sénateurs ?"
+  },
+  {
+   "id": "csp-institutions-020-qui-possede-le-pouvoir-executif",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui possède le pouvoir exécutif ?"
+  },
+  {
+   "id": "csp-institutions-021-quelle-condition-est-necessaire-pour-voter-aux",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quelle condition est nécessaire pour voter aux élections ?"
+  },
+  {
+   "id": "csp-institutions-022-qui-peut-voter-aux-elections-en-france",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui peut voter aux élections en France ?"
+  },
+  {
+   "id": "csp-institutions-023-que-signifie-suffrage-universel",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Que signifie « suffrage universel » ?"
+  },
+  {
+   "id": "csp-institutions-024-concernant-les-partis-politiques-quelle-proposition-est",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Concernant les partis politiques, quelle proposition est correcte ?"
+  },
+  {
+   "id": "csp-institutions-025-quel-est-le-role-des-deputes",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel est le rôle des députés ?"
+  },
+  {
+   "id": "csp-institutions-026-la-separation-des-pouvoirs-est-un-principe",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?"
+  },
+  {
+   "id": "csp-institutions-027-qui-possede-le-pouvoir-legislatif",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui possède le pouvoir législatif ?"
+  },
+  {
+   "id": "csp-institutions-028-qui-sanctionne-l-auteur-d-un-vol",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui sanctionne l'auteur d'un vol ?"
+  },
+  {
+   "id": "csp-institutions-029-qui-elit-les-deputes",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui élit les députés ?"
+  },
+  {
+   "id": "csp-institutions-030-qui-vote-les-lois",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui vote les lois ?"
+  },
+  {
+   "id": "csp-institutions-031-qui-reside-au-palais-de-l-elysee",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui réside au palais de l'Élysée ?"
+  },
+  {
+   "id": "csp-institutions-032-combien-y-a-t-il-de-departements",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Combien y a-t-il de départements en France ?"
+  },
+  {
+   "id": "csp-institutions-033-qui-represente-l-etat-dans-un-departement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui représente l'État dans un département ?"
+  },
+  {
+   "id": "csp-institutions-034-qui-dirige-la-commune",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui dirige la commune ?"
+  },
+  {
+   "id": "csp-institutions-035-est-ce-que-le-president-de-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Est-ce que le président de la République a tous les pouvoirs ?"
+  },
+  {
+   "id": "csp-institutions-036-qui-est-le-prefet",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui est le préfet ?"
+  },
+  {
+   "id": "csp-institutions-037-quel-est-le-role-du-parlement",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel est le rôle du Parlement ?"
+  },
+  {
+   "id": "csp-institutions-038-quel-est-le-regime-politique-de-la",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel est le régime politique de la France aujourd'hui ?"
+  },
+  {
+   "id": "csp-institutions-039-combien-d-etats-font-partie-de-l",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?"
+  },
+  {
+   "id": "csp-institutions-040-quel-etat-n-est-pas-membre-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel État n'est pas membre de l'Union européenne ?"
+  },
+  {
+   "id": "csp-institutions-041-quelle-condition-est-necessaire-pour-voter-aux",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quelle condition est nécessaire pour voter aux élections européennes ?"
+  },
+  {
+   "id": "csp-institutions-042-a-quelle-frequence-les-elections-europeennes-sont",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "À quelle fréquence les élections européennes sont-elles organisées ?"
+  },
+  {
+   "id": "csp-institutions-043-quel-pays-est-un-pays-fondateur-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quel pays est un pays fondateur de l'Union européenne ?"
+  },
+  {
+   "id": "csp-institutions-044-quelle-est-la-monnaie-utilisee-en-france",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quelle est la monnaie utilisée en France ?"
+  },
+  {
+   "id": "csp-institutions-045-qui-elit-les-deputes-europeens",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Qui élit les députés européens ?"
+  },
+  {
+   "id": "csp-institutions-046-quand-celebre-t-on-la-journee-de",
+   "theme": "Système institutionnel et politique",
+   "themeKey": "institutions",
+   "mention": "csp",
+   "prompt": "Quand célèbre-t-on la journée de l'Europe ?"
+  },
+  {
+   "id": "csp-droits_devoirs-001-comment-s-appelle-la-constitution-actuelle-de",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Comment s’appelle la Constitution actuelle de la France ?"
+  },
+  {
+   "id": "csp-droits_devoirs-002-comment-s-appelle-le-texte-qui-enonce",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ?"
+  },
+  {
+   "id": "csp-droits_devoirs-003-concernant-les-droits-individuels-quelle-proposition-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Concernant les droits individuels, quelle proposition est correcte ?"
+  },
+  {
+   "id": "csp-droits_devoirs-004-de-quelle-annee-date-la-declaration-des",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "De quelle année date la Déclaration des droits de l’homme et du citoyen ?"
+  },
+  {
+   "id": "csp-droits_devoirs-005-lequel-de-ces-droits-est-un-droit",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Lequel de ces droits est un droit fondamental ?"
+  },
+  {
+   "id": "csp-droits_devoirs-006-parmi-ces-textes-lequel-garantit-les-droits",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Parmi ces textes, lequel garantit les droits et libertés en France ?"
+  },
+  {
+   "id": "csp-droits_devoirs-007-qu-est-ce-que-la-liberte-d",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Qu’est-ce que la liberté d’expression ?"
+  },
+  {
+   "id": "csp-droits_devoirs-008-quel-droit-permet-a-une-personne-de",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quel droit permet à une personne de se défendre devant la justice ?"
+  },
+  {
+   "id": "csp-droits_devoirs-009-quel-est-le-texte-fondateur-etablissant-en",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quel est le texte fondateur établissant en France les droits et les devoirs de chaque citoyen ?"
+  },
+  {
+   "id": "csp-droits_devoirs-010-quel-texte-a-ete-adopte-pendant-la",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quel texte a été adopté pendant la Révolution française ?"
+  },
+  {
+   "id": "csp-droits_devoirs-011-quelle-liberte-permet-a-une-personne-de",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quelle liberté permet à une personne de ne pas avoir de religion ?"
+  },
+  {
+   "id": "csp-droits_devoirs-012-une-femme-peut-avorter",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Une femme peut avorter :"
+  },
+  {
+   "id": "csp-droits_devoirs-013-est-il-toujours-possible-de-divorcer",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Est-il toujours possible de divorcer ?"
+  },
+  {
+   "id": "csp-droits_devoirs-014-la-peine-de-mort-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "La peine de mort est :"
+  },
+  {
+   "id": "csp-droits_devoirs-015-concernant-les-limites-aux-libertes-individuelles-quelle",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Concernant les limites aux libertés individuelles, quelle proposition est correcte ?"
+  },
+  {
+   "id": "csp-droits_devoirs-016-en-france-est-ce-legal-d-etre",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "En France, est-ce légal d'être marié à plusieurs personnes en même temps ?"
+  },
+  {
+   "id": "csp-droits_devoirs-017-faut-il-reduire-ses-dechets",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Faut-il réduire ses déchets ?"
+  },
+  {
+   "id": "csp-droits_devoirs-018-jeter-une-bouteille-dans-la-rue-est",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Jeter une bouteille dans la rue est :"
+  },
+  {
+   "id": "csp-droits_devoirs-019-pourquoi-les-libertes-individuelles-peuvent-elles-etre",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Pourquoi les libertés individuelles peuvent-elles être limitées ?"
+  },
+  {
+   "id": "csp-droits_devoirs-020-que-doit-faire-une-personne-en-cas",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Que doit faire une personne en cas d’accident ?"
+  },
+  {
+   "id": "csp-droits_devoirs-021-que-permet-la-citoyennete-francaise",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Que permet la citoyenneté française ?"
+  },
+  {
+   "id": "csp-droits_devoirs-022-que-risque-une-personne-qui-ne-respecte",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Que risque une personne qui ne respecte pas la loi ?"
+  },
+  {
+   "id": "csp-droits_devoirs-023-quel-est-le-role-de-la-gendarmerie",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quel est le rôle de la gendarmerie ?"
+  },
+  {
+   "id": "csp-droits_devoirs-024-quel-est-le-role-de-la-police",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quel est le rôle de la police ?"
+  },
+  {
+   "id": "csp-droits_devoirs-025-qu-est-ce-qu-une-infraction",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Qu'est-ce qu'une infraction ?"
+  },
+  {
+   "id": "csp-droits_devoirs-026-comment-peut-on-reduire-ses-dechets",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Comment peut-on réduire ses déchets ?"
+  },
+  {
+   "id": "csp-droits_devoirs-027-deposer-une-machine-a-laver-cassee-sur",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Déposer une machine à laver cassée sur le trottoir est :"
+  },
+  {
+   "id": "csp-droits_devoirs-028-en-quoi-consiste-la-traite-des-etres",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "En quoi consiste la traite des êtres humains ?"
+  },
+  {
+   "id": "csp-droits_devoirs-029-que-doit-faire-une-victime-de-violences",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Que doit faire une victime de violences ?"
+  },
+  {
+   "id": "csp-droits_devoirs-030-quelle-est-l-infraction-la-plus-grave",
+   "theme": "Droits et devoirs",
+   "themeKey": "droits_devoirs",
+   "mention": "csp",
+   "prompt": "Quelle est l'infraction la plus grave ?"
+  },
+  {
+   "id": "csp-histoire_culture-001-en-quelle-annee-a-debute-la-revolution",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "En quelle année a débuté la Révolution française ?"
+  },
+  {
+   "id": "csp-histoire_culture-002-qui-etait-napoleon-ier",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Napoléon Ier ?"
+  },
+  {
+   "id": "csp-histoire_culture-003-lequel-de-ces-personnages-historiques-est-francais",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Lequel de ces personnages historiques est français ?"
+  },
+  {
+   "id": "csp-histoire_culture-004-dans-quelle-republique-est-on-aujourd-hui",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Dans quelle République est-on aujourd'hui ?"
+  },
+  {
+   "id": "csp-histoire_culture-005-qu-est-ce-que-la-shoah",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que la Shoah ?"
+  },
+  {
+   "id": "csp-histoire_culture-006-quel-pays-ou-region-du-monde-a",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quel pays ou région du monde a été colonisé par la France ?"
+  },
+  {
+   "id": "csp-histoire_culture-007-qui-a-rendu-l-ecole-gratuite-laique",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui a rendu l’école gratuite, laïque et obligatoire ?"
+  },
+  {
+   "id": "csp-histoire_culture-008-quand-a-eu-lieu-la-seconde-guerre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quand a eu lieu la Seconde Guerre mondiale ?"
+  },
+  {
+   "id": "csp-histoire_culture-009-quand-a-eu-lieu-la-premiere-guerre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quand a eu lieu la Première Guerre mondiale ?"
+  },
+  {
+   "id": "csp-histoire_culture-010-en-quelle-annee-a-ete-creee-la",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "En quelle année a été créée la Communauté Économique Européenne (CEE) ?"
+  },
+  {
+   "id": "csp-histoire_culture-011-le-11-novembre-est-un-jour-ferie",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Le 11 novembre est un jour férié. À quoi correspond cette date ?"
+  },
+  {
+   "id": "csp-histoire_culture-012-qui-a-ete-le-premier-president-elu",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui a été le premier Président élu sous la Ve République ?"
+  },
+  {
+   "id": "csp-histoire_culture-013-en-quelle-annee-l-esclavage-a-t",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?"
+  },
+  {
+   "id": "csp-histoire_culture-014-depuis-quelle-annee-l-ecole-publique-est",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Depuis quelle année l'école publique est-elle gratuite ?"
+  },
+  {
+   "id": "csp-histoire_culture-015-combien-y-a-t-il-eu-de",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Combien y a-t-il eu de républiques en France ?"
+  },
+  {
+   "id": "csp-histoire_culture-016-qui-etait-le-roi-de-france-au",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était le roi de France au moment de la Révolution française ?"
+  },
+  {
+   "id": "csp-histoire_culture-017-qui-a-fonde-la-ve-republique",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui a fondé la Ve République ?"
+  },
+  {
+   "id": "csp-histoire_culture-018-que-celebre-t-on-le-14-juillet",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Que célèbre-t-on le 14 juillet ?"
+  },
+  {
+   "id": "csp-histoire_culture-019-quelle-guerre-a-eu-lieu-entre-1914",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle guerre a eu lieu entre 1914 et 1918 ?"
+  },
+  {
+   "id": "csp-histoire_culture-020-pourquoi-l-annee-1958-est-importante-pour",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Pourquoi l’année 1958 est importante pour la France ?"
+  },
+  {
+   "id": "csp-histoire_culture-021-quel-fleuve-coule-en-france",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quel fleuve coule en France ?"
+  },
+  {
+   "id": "csp-histoire_culture-022-quelle-ville-est-francaise",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle ville est française ?"
+  },
+  {
+   "id": "csp-histoire_culture-023-quel-ocean-borde-la-cote-ouest-francaise",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quel océan borde la côte ouest française ?"
+  },
+  {
+   "id": "csp-histoire_culture-024-qu-est-ce-que-paris",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que Paris ?"
+  },
+  {
+   "id": "csp-histoire_culture-025-quelle-est-la-capitale-de-la-france",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle est la capitale de la France ?"
+  },
+  {
+   "id": "csp-histoire_culture-026-sur-quel-continent-se-situe-la-france",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Sur quel continent se situe la France métropolitaine ?"
+  },
+  {
+   "id": "csp-histoire_culture-027-quelle-ile-est-un-departement-d-outre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle île est un département d'outre-mer français ?"
+  },
+  {
+   "id": "csp-histoire_culture-028-combien-y-a-t-il-de-regions",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Combien y a-t-il de régions en France métropolitaine ?"
+  },
+  {
+   "id": "csp-histoire_culture-029-quelle-ville-est-un-grand-port-maritime",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle ville est un grand port maritime ?"
+  },
+  {
+   "id": "csp-histoire_culture-030-quelle-est-la-mer-au-sud-de",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle est la mer au sud de la France métropolitaine ?"
+  },
+  {
+   "id": "csp-histoire_culture-031-quelle-ville-est-situee-au-bord-de",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle ville est située au bord de la mer Méditerranée ?"
+  },
+  {
+   "id": "csp-histoire_culture-032-ou-se-situe-la-corse",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Où se situe la Corse ?"
+  },
+  {
+   "id": "csp-histoire_culture-033-quelle-chaine-de-montagnes-est-situee-entre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quelle chaîne de montagnes est située entre la France et l'Italie ?"
+  },
+  {
+   "id": "csp-histoire_culture-034-qui-etait-moliere",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Molière ?"
+  },
+  {
+   "id": "csp-histoire_culture-035-qui-etait-charles-baudelaire",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Charles Baudelaire ?"
+  },
+  {
+   "id": "csp-histoire_culture-036-qui-etait-george-sand",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était George Sand ?"
+  },
+  {
+   "id": "csp-histoire_culture-037-qui-etait-simone-de-beauvoir",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Simone de Beauvoir ?"
+  },
+  {
+   "id": "csp-histoire_culture-038-qui-etait-albert-camus",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Albert Camus ?"
+  },
+  {
+   "id": "csp-histoire_culture-039-qui-etait-paul-cezanne",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Paul Cézanne ?"
+  },
+  {
+   "id": "csp-histoire_culture-040-qui-etait-marc-chagall",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Marc Chagall ?"
+  },
+  {
+   "id": "csp-histoire_culture-041-qui-etait-josephine-baker",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Joséphine Baker ?"
+  },
+  {
+   "id": "csp-histoire_culture-042-qui-etait-une-chanteuse-francaise-celebre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était une chanteuse française célèbre ?"
+  },
+  {
+   "id": "csp-histoire_culture-043-qu-est-ce-que-le-louvre",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que le Louvre ?"
+  },
+  {
+   "id": "csp-histoire_culture-044-qui-etait-jean-de-la-fontaine",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Qui était Jean de la Fontaine ?"
+  },
+  {
+   "id": "csp-histoire_culture-045-quel-ecrivain-est-francais",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quel écrivain est français ?"
+  },
+  {
+   "id": "csp-histoire_culture-046-dans-quelle-ville-se-trouve-la-tour",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Dans quelle ville se trouve la tour Eiffel ?"
+  },
+  {
+   "id": "csp-histoire_culture-047-quand-celebre-t-on-noel",
+   "theme": "Histoire, géographie et culture",
+   "themeKey": "histoire_culture",
+   "mention": "csp",
+   "prompt": "Quand célèbre-t-on Noël ?"
+  },
+  {
+   "id": "csp-vivre_societe-001-quel-numero-d-urgence-permet-d-appeler",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quel numéro d'urgence permet d'appeler le SAMU ?"
+  },
+  {
+   "id": "csp-vivre_societe-002-quel-numero-d-urgence-permet-d-appeler",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quel numéro d'urgence permet d'appeler les pompiers ?"
+  },
+  {
+   "id": "csp-vivre_societe-003-apres-avoir-obtenu-le-permis-de-conduire",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Après avoir obtenu le permis de conduire, que faut-il faire pour pouvoir conduire sa voiture ?"
+  },
+  {
+   "id": "csp-vivre_societe-004-a-quelles-conditions-un-mariage-est-il",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "À quelles conditions un mariage est-il reconnu juridiquement ?"
+  },
+  {
+   "id": "csp-vivre_societe-005-quand-faut-il-declarer-son-enfant-au",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quand faut-il déclarer son enfant au service d'état civil de la mairie ?"
+  },
+  {
+   "id": "csp-vivre_societe-006-le-travail-non-declare-est",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Le travail non déclaré est :"
+  },
+  {
+   "id": "csp-vivre_societe-007-que-doit-faire-un-employeur-pour-fixer",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Que doit faire un employeur pour fixer un salaire ?"
+  },
+  {
+   "id": "csp-vivre_societe-008-qu-est-ce-que-le-smic",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Qu'est-ce que le SMIC ?"
+  },
+  {
+   "id": "csp-vivre_societe-009-quelle-est-la-premiere-demarche-a-realiser",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quelle est la première démarche à réaliser pour chercher un emploi ?"
+  },
+  {
+   "id": "csp-vivre_societe-010-quelle-est-la-duree-legale-du-temps",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quelle est la durée légale du temps de travail par semaine ?"
+  },
+  {
+   "id": "csp-vivre_societe-011-qui-est-aide-par-france-travail",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Qui est aidé par France Travail ?"
+  },
+  {
+   "id": "csp-vivre_societe-012-une-personne-etrangere-en-situation-reguliere-peut",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Une personne étrangère en situation régulière peut créer son entreprise :"
+  },
+  {
+   "id": "csp-vivre_societe-013-une-femme-peut-elle-creer-son-entreprise",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Une femme peut-elle créer son entreprise ?"
+  },
+  {
+   "id": "csp-vivre_societe-014-a-partir-de-quel-age-un-mineur",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "À partir de quel âge un mineur peut-il travailler ?"
+  },
+  {
+   "id": "csp-vivre_societe-015-aupres-de-quel-organisme-faut-il-demander",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?"
+  },
+  {
+   "id": "csp-vivre_societe-016-qu-est-ce-qu-un-numero-d",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Qu’est-ce qu’un numéro d’urgence ?"
+  },
+  {
+   "id": "csp-vivre_societe-017-concernant-l-acces-aux-soins-quelle-proposition",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Concernant l'accès aux soins, quelle proposition est correcte ?"
+  },
+  {
+   "id": "csp-vivre_societe-018-en-cas-de-probleme-de-sante-non",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "En cas de problème de santé non urgent, à qui faut-il s’adresser en premier ?"
+  },
+  {
+   "id": "csp-vivre_societe-019-quel-est-le-role-du-medecin-traitant",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quel est le rôle du médecin traitant ?"
+  },
+  {
+   "id": "csp-vivre_societe-020-dans-quelles-situations-doit-on-se-rendre",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Dans quelles situations doit-on se rendre aux urgences de l'hôpital ?"
+  },
+  {
+   "id": "csp-vivre_societe-021-quel-est-l-objectif-des-vaccinations-obligatoires",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quel est l’objectif des vaccinations obligatoires ?"
+  },
+  {
+   "id": "csp-vivre_societe-022-a-quoi-sert-la-carte-vitale",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "À quoi sert la carte Vitale ?"
+  },
+  {
+   "id": "csp-vivre_societe-023-a-quoi-sert-une-mutuelle-sante",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "À quoi sert une mutuelle santé ?"
+  },
+  {
+   "id": "csp-vivre_societe-024-jusqu-a-quel-age-l-ecole-est",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Jusqu'à quel âge l'école est-elle obligatoire ?"
+  },
+  {
+   "id": "csp-vivre_societe-025-l-autorite-parentale-prevoit-l-obligation",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "L'autorité parentale prévoit l'obligation :"
+  },
+  {
+   "id": "csp-vivre_societe-026-pour-qui-l-ecole-est-elle-obligatoire",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Pour qui l'école est-elle obligatoire ?"
+  },
+  {
+   "id": "csp-vivre_societe-027-quel-diplome-obtient-on-a-la-fin",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Quel diplôme obtient-on à la fin du lycée ?"
+  },
+  {
+   "id": "csp-vivre_societe-028-dans-quels-etablissements-scolaires-vont-les-eleves",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Dans quels établissements scolaires vont les élèves après l'école élémentaire ?"
+  },
+  {
+   "id": "csp-vivre_societe-029-pour-qui-l-ecole-est-elle-obligatoire",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Pour qui l'école est elle obligatoire ?"
+  },
+  {
+   "id": "csp-vivre_societe-030-un-enfant-inscrit-a-l-ecole",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Un enfant inscrit à l'école :"
+  },
+  {
+   "id": "csp-vivre_societe-031-les-enfants-qui-ne-parlent-pas-francais",
+   "theme": "Vivre dans la société française",
+   "themeKey": "vivre_societe",
+   "mention": "csp",
+   "prompt": "Les enfants qui ne parlent pas français :"
+  }
+ ]
+}

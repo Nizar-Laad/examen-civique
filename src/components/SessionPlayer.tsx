@@ -44,7 +44,8 @@ export default function SessionPlayer({ queue, onExit, onRestart }: Props) {
   const [finished, setFinished] = useState(false);
   const startRef = useRef(Date.now());
   const readinessBefore = useMemo(
-    () => computeReadiness(getState().attempts, getState().mocks).score,
+    () =>
+      computeReadiness(getState().attempts, getState().mocks, getState().settings.mention).score,
     [],
   );
 
@@ -87,7 +88,11 @@ export default function SessionPlayer({ queue, onExit, onRestart }: Props) {
   /* ---------- écran de fin ---------- */
   if (finished) {
     const score = answers.filter((a) => a.correct).length;
-    const after = computeReadiness(getState().attempts, getState().mocks).score;
+    const after = computeReadiness(
+      getState().attempts,
+      getState().mocks,
+      getState().settings.mention,
+    ).score;
     const delta = Math.round(after * 100) - Math.round(readinessBefore * 100);
     const wrong = answers.filter((a) => !a.correct);
     const guessed = answers.filter((a) => a.correct && !a.confident);

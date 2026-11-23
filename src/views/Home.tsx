@@ -1,10 +1,17 @@
 import { useMemo } from 'react';
 import type { Question } from '../lib/types';
-import { useAppState } from '../lib/store';
+import { setMention, useAppState } from '../lib/store';
 import { computeReadiness } from '../lib/readiness';
 import { mistakeJournal } from '../lib/stats';
-import { EXAM, SUBTHEME_LABELS, THEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
-import { connaissance, situations } from '../lib/content';
+import {
+  EXAM,
+  MENTIONS,
+  MENTION_SHORT,
+  SUBTHEME_LABELS,
+  THEME_LABELS,
+  PRINCIPLE_LABELS,
+} from '../lib/examModel';
+import { BANKS, situations } from '../lib/content';
 import { buildDailyQueue, dueQuestions, bucketQueue } from '../sessionQueues';
 import { useUiPrefs, dailyGoal, streakInfo, HORIZON_PILL } from '../uiPrefs';
 
@@ -24,22 +31,29 @@ interface Props {
   onOpenProgress: () => void;
 }
 
-/** Accueil 1a : une action primaire (la séance du jour), le reste consultable. */
+/** Accueil 1a, multi-mentions : le sélecteur de mode pilote tout l'écran. */
 export default function Home({ onStartSession, onOpenExam, onOpenErrors, onOpenProgress }: Props) {
   const state = useAppState();
   const prefs = useUiPrefs();
+  const mention = state.settings.mention;
+  const bank = BANKS[mention];
   const readiness = useMemo(
-    () => computeReadiness(state.attempts, state.mocks),
-    [state.attempts, state.mocks],
+    () => computeReadiness(state.attempts, state.mocks, mention),
+    [state.attempts, state.mocks, mention],
   );
   const goal = dailyGoal(prefs.examHorizon);
-  const queue = useMemo(() => buildDailyQueue(goal), [goal, state.attempts.length]);
+  const queue = useMemo(
+    () => buildDailyQueue(mention, goal),
+    [mention, goal, state.attempts.length],
+  );
   const streak = useMemo(() => streakInfo(state.attempts), [state.attempts]);
-  const mistakes = useMemo(() => mistakeJournal(state.attempts).length, [state.attempts]);
+  const mistakes = useMemo(
+    () => mistakeJournal(state.attempts, mention).length,
+    [state.attempts, mention],
+  );
 
-  // ligne de composition : « 7 à réviser · 3 repères historiques · 2 mises en situation »
   const composition = useMemo(() => {
-    const dueIds = new Set(dueQuestions().map((q) => q.id));
+    const dueIds = new Set(dueQuestions(mention).map((q) => q.id));
     const due = queue.filter((q) => dueIds.has(q.id));
     const rest = queue.filter((q) => !dueIds.has(q.id));
     const sits = rest.filter((q) => q.kind === 'situation');
@@ -54,7 +68,7 @@ export default function Home({ onStartSession, onOpenExam, onOpenErrors, onOpenP
     if (others > 0) parts.push(`${others} autres`);
     if (sits.length) parts.push(`${sits.length} mise${sits.length > 1 ? 's' : ''} en situation`);
     return parts.join(' · ');
-  }, [queue]);
+  }, [queue, mention]);
 
   const pct = Math.round(readiness.score * 100);
   const level = readiness.level;
@@ -84,6 +98,21 @@ export default function Home({ onStartSession, onOpenExam, onOpenErrors, onOpenP
             </button>
           )}
         </div>
+
+        <div className="mode-row" role="tablist" aria-label="Mention préparée">
+          {MENTIONS.map((m) => (
+            <button
+              key={m}
+              role="tab"
+              aria-selected={mention === m}
+              className={`mode-chip ${mention === m ? 'active' : ''}`}
+              onClick={() => setMention(m)}
+            >
+              {MENTION_SHORT[m]}
+            </button>
+          ))}
+        </div>
+
         <div className="dial-row">
           <div
             className="ring"
@@ -154,7 +183,7 @@ export default function Home({ onStartSession, onOpenExam, onOpenErrors, onOpenP
               <button
                 key={w.bucket}
                 className="weak-row"
-                onClick={() => onStartSession(bucketQueue(w.bucket))}
+                onClick={() => onStartSession(bucketQueue(mention, w.bucket))}
               >
                 <span className="weak-main">
                   <div className="weak-name">{bucketLabel(w.bucket)}</div>
@@ -179,8 +208,9 @@ export default function Home({ onStartSession, onOpenExam, onOpenErrors, onOpenP
 
       <p className="legal">
         Application d'entraînement non officielle. Questions de connaissance : Ministère de
-        l'Intérieur (Licence Ouverte) — {connaissance.length} officielles, {situations.length}{' '}
-        mises en situation d'entraînement. Le niveau de langue B2 n'est pas couvert.
+        l'Intérieur (Licence Ouverte) — {bank.connaissance.length} officielles pour cette mention,{' '}
+        {situations.length} mises en situation d'entraînement. Le niveau de langue requis n'est pas
+        couvert.
       </p>
     </div>
   );

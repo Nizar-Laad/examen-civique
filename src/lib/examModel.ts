@@ -1,4 +1,4 @@
-import type { ThemeKey } from './types';
+import type { Mention, ThemeKey } from './types';
 
 /**
  * Modèle de l'examen réel (mention naturalisation).
@@ -27,17 +27,49 @@ export const THEME_LABELS: Record<ThemeKey, string> = {
 
 export const THEME_KEYS = Object.keys(THEME_LABELS) as ThemeKey[];
 
+export const MENTION_LABELS: Record<Mention, string> = {
+  naturalisation: 'Naturalisation',
+  cr: 'Carte de résident',
+  csp: 'Carte de séjour pluriannuelle',
+};
+
+export const MENTION_SHORT: Record<Mention, string> = {
+  naturalisation: 'Naturalisation',
+  cr: 'Résident (CR)',
+  csp: 'Séjour (CSP)',
+};
+
+export const MENTIONS = Object.keys(MENTION_LABELS) as Mention[];
+
 /**
- * Quotas de tirage des 28 questions de connaissance par thème.
+ * Quotas de tirage des 28 questions de connaissance par thème, par mention.
  * ⚠ À CONFIRMER contre le référentiel ministériel avant publication —
- * dérivés ici au prorata de la banque officielle (35/53/36/76/43 sur 243).
+ * dérivés au prorata de chaque banque officielle
+ * (naturalisation 35/53/36/76/43 sur 243 · CR 40/50/38/49/32 sur 209 ·
+ * CSP 37/46/30/47/31 sur 191).
  */
-export const CONNAISSANCE_QUOTAS: Record<ThemeKey, number> = {
-  principes: 4,
-  institutions: 6,
-  droits_devoirs: 4,
-  histoire_culture: 9,
-  vivre_societe: 5,
+export const CONNAISSANCE_QUOTAS_BY_MENTION: Record<Mention, Record<ThemeKey, number>> = {
+  naturalisation: {
+    principes: 4,
+    institutions: 6,
+    droits_devoirs: 4,
+    histoire_culture: 9,
+    vivre_societe: 5,
+  },
+  cr: {
+    principes: 5,
+    institutions: 7,
+    droits_devoirs: 5,
+    histoire_culture: 7,
+    vivre_societe: 4,
+  },
+  csp: {
+    principes: 5,
+    institutions: 7,
+    droits_devoirs: 4,
+    histoire_culture: 7,
+    vivre_societe: 5,
+  },
 };
 
 /**

@@ -1,0 +1,665 @@
+[
+ {
+  "key": "parmi les propositions suivantes laquelle constitue une participation citoyenne",
+  "prompt": "Parmi les propositions suivantes, laquelle constitue une participation citoyenne ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Travailler dans une entreprise privée",
+   "Voter aux élections",
+   "Payer son loyer chaque mois",
+   "Regarder les débats politiques à la télévision"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Voter est la principale forme de participation citoyenne : le citoyen prend part aux décisions publiques en élisant ses représentants. S'engager dans une association ou être bénévole sont d'autres formes de participation. Regarder les débats à la télévision reste une activité passive, ce n'est pas une participation."
+  },
+  "review": false
+ },
+ {
+  "key": "que garantit la liberte d expression",
+  "prompt": "Que garantit la liberté d’expression ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Le droit d'exprimer librement ses opinions, dans les limites fixées par la loi",
+   "Le droit de dire tout ce que l'on veut sans aucune limite",
+   "Le droit d'insulter les personnes qui pensent différemment",
+   "Un droit réservé aux journalistes et aux élus"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La liberté d'expression permet à chacun d'exprimer ses opinions, oralement, par écrit ou en ligne. Elle est garantie par la Déclaration des droits de l'homme et du citoyen de 1789. Elle n'est pas absolue : l'injure, la diffamation et l'incitation à la haine sont punies par la loi."
+  },
+  "review": false
+ },
+ {
+  "key": "a quoi sert un titre de sejour",
+  "prompt": "À quoi sert un titre de séjour ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "À obtenir automatiquement la nationalité française",
+   "À voter aux élections nationales",
+   "À voyager sans passeport dans le monde entier",
+   "À séjourner légalement en France quand on est étranger"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le titre de séjour est un document délivré par la préfecture qui autorise un étranger non européen à rester légalement en France pour une durée de plus de trois mois. Il ne donne ni la nationalité française ni le droit de vote aux élections nationales."
+  },
+  "review": false
+ },
+ {
+  "key": "la liberte de circulation permet a toute personne de",
+  "prompt": "La liberté de circulation permet à toute personne de :",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Conduire une voiture sans permis",
+   "Se déplacer et s'installer librement sur le territoire français",
+   "Voyager gratuitement dans les transports publics",
+   "Entrer dans n'importe quel pays sans aucune formalité"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La liberté d'aller et venir est une liberté fondamentale : toute personne présente régulièrement en France peut se déplacer et choisir son lieu de résidence sur le territoire. Elle ne dispense pas de respecter les règles, comme le permis de conduire ou les conditions d'entrée dans les autres pays."
+  },
+  "review": false
+ },
+ {
+  "key": "sur quel site internet peut on retrouver le symbole de la republique francaise",
+  "prompt": "Sur quel site internet peut-on retrouver le symbole de la République française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Sur les sites internet officiels de l'administration française, comme ceux en .gouv.fr",
+   "Sur les sites des entreprises privées françaises",
+   "Uniquement sur les réseaux sociaux",
+   "Sur les sites des clubs sportifs"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Les sites officiels de l'État (gouvernement.fr, service-public.fr et tous les sites en .gouv.fr) affichent le bloc-marque de la République : Marianne, le drapeau tricolore et la devise « Liberté, Égalité, Fraternité ». Ce symbole permet de reconnaître un site public officiel."
+  },
+  "review": true
+ },
+ {
+  "key": "completez ces paroles de la marseillaise aux armes formez vos bataillons",
+  "prompt": "Complétez ces paroles de la Marseillaise : \"Aux armes […] ! Formez vos bataillons\"",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "soldats",
+   "citoyens",
+   "Français",
+   "patriotes"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le refrain de la Marseillaise commence par « Aux armes, citoyens ! Formez vos bataillons ». Écrite par Rouget de Lisle en 1792, la Marseillaise est l'hymne national de la France. Le mot « citoyens » rappelle que la Révolution a fait des Français des citoyens égaux."
+  },
+  "review": false
+ },
+ {
+  "key": "en application de la liberte individuelle quelle proposition est correcte une personne peut",
+  "prompt": "En application de la liberté individuelle, quelle proposition est correcte ? Une personne peut :",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Imposer son mode de vie aux membres majeurs de sa famille",
+   "Empêcher son conjoint de travailler",
+   "Choisir librement son mode de vie, dans le respect de la loi",
+   "Refuser d'appliquer les lois qui ne lui plaisent pas"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La liberté individuelle permet à chacun de choisir sa vie : son conjoint, son travail, ses opinions, ses déplacements. Cette liberté s'exerce dans le respect de la loi et de la liberté des autres : personne ne peut imposer ses choix à une autre personne majeure."
+  },
+  "review": false
+ },
+ {
+  "key": "concernant la pratique de la religion quelle proposition est correcte",
+  "prompt": "Concernant la pratique de la religion, quelle proposition est correcte ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Chacun peut pratiquer la religion de son choix, ou ne pas en avoir, dans le respect de la loi",
+   "La pratique religieuse est interdite en France",
+   "Une seule religion est reconnue officiellement par l'État",
+   "Il est obligatoire de déclarer sa religion à l'administration"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La laïcité garantit la liberté de conscience : chacun est libre de croire, de ne pas croire et de pratiquer sa religion, en public comme en privé, dans le respect de l'ordre public. Depuis la loi de 1905, la République ne reconnaît aucun culte officiel."
+  },
+  "review": false
+ },
+ {
+  "key": "en tant que parent peut on refuser que son enfant participe aux cours de sport a l ecole car ils sont mixtes",
+  "prompt": "En tant que parent, peut-on refuser que son enfant participe aux cours de sport à l'école car ils sont mixtes ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Oui, avec une autorisation du maire",
+   "Oui, si les parents écrivent une lettre au directeur",
+   "Oui, mais uniquement pour les filles",
+   "Non, la mixité s'applique à tous les enseignements, y compris le sport"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Non : l'école publique est mixte et tous les enseignements, dont l'éducation physique et sportive, sont obligatoires pour les filles comme pour les garçons. On ne peut pas invoquer ses convictions personnelles ou religieuses pour en dispenser son enfant ; seule une raison médicale justifie une dispense."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la devise de la france",
+  "prompt": "Quelle est la devise de la France ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Unité, Travail, Progrès",
+   "Liberté, Égalité, Solidarité",
+   "Liberté, Égalité, Fraternité",
+   "Paix, Justice, Fraternité"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La devise de la République française est « Liberté, Égalité, Fraternité ». Héritée de la Révolution française, elle est inscrite dans la Constitution de 1958 et figure sur les bâtiments publics, comme les mairies et les écoles."
+  },
+  "review": false
+ },
+ {
+  "key": "la repudiation de sa femme est",
+  "prompt": "La répudiation de sa femme est :",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Interdite par la loi française",
+   "Autorisée si elle est prononcée devant un juge",
+   "Autorisée si le mariage a eu lieu à l'étranger",
+   "Tolérée dans certaines régions de France"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La répudiation n'existe pas en droit français : elle est contraire au principe d'égalité entre les femmes et les hommes. En France, seul le divorce, prononcé selon la loi et devant un juge ou par consentement mutuel, peut mettre fin à un mariage."
+  },
+  "review": false
+ },
+ {
+  "key": "les impots permettent de financer les depenses publiques quelle proposition est correcte",
+  "prompt": "Les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+  "themeKey": "principes",
+  "subTheme": "fiscalite_solidarite",
+  "options": [
+   "Les impôts servent uniquement à payer les élus",
+   "Les impôts financent les services publics : écoles, hôpitaux, sécurité, routes",
+   "Seules les entreprises paient des impôts",
+   "Les impôts sont versés directement à l'Union européenne"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les impôts financent les services publics : écoles, hôpitaux, police, justice, routes. Ils sont payés par les particuliers et les entreprises selon leurs moyens — c'est le principe de solidarité nationale. Payer ses impôts est un devoir du citoyen."
+  },
+  "review": false
+ },
+ {
+  "key": "que fait l etat pour lutter contre les discriminations",
+  "prompt": "Que fait l’État pour lutter contre les discriminations ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Il laisse les victimes régler le problème entre elles",
+   "Il autorise les discriminations dans le secteur privé",
+   "Il se contente de faire des campagnes d'information",
+   "Il les interdit et les punit par la loi"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La loi interdit et punit les discriminations fondées sur l'origine, le sexe, le handicap, la religion ou l'orientation sexuelle, dans le travail comme dans la vie quotidienne. Les victimes peuvent saisir la justice ou le Défenseur des droits, une autorité indépendante chargée de les aider gratuitement."
+  },
+  "review": false
+ },
+ {
+  "key": "que represente marianne",
+  "prompt": "Que représente Marianne ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "La République française et la liberté",
+   "La reine de France",
+   "La première présidente de la République",
+   "La ville de Paris"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Marianne est une figure féminine qui symbolise la République française et la liberté. Coiffée d'un bonnet phrygien, hérité de la Révolution, elle est présente dans les mairies, sur les timbres et sur les documents officiels."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que la liberte",
+  "prompt": "Qu'est-ce que la liberté ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Le droit de faire absolument tout ce que l'on veut",
+   "Un privilège accordé par l'État à certains citoyens",
+   "Pouvoir faire tout ce qui ne nuit pas à autrui",
+   "L'absence totale de lois"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Selon l'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789, « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ». La liberté de chacun s'arrête donc là où commence celle des autres, et la loi en fixe les limites."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que la marseillaise",
+  "prompt": "Qu'est-ce que la Marseillaise ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Une chanson populaire de la ville de Marseille",
+   "L'hymne national de la France",
+   "La devise de la République",
+   "Une danse traditionnelle française"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La Marseillaise est l'hymne national de la France. Ce chant a été écrit par Rouget de Lisle en 1792, pendant la Révolution. Il doit son nom aux volontaires de Marseille qui l'ont chanté en arrivant à Paris. On le chante lors des cérémonies officielles et des événements sportifs."
+  },
+  "review": false
+ },
+ {
+  "key": "un employeur refuse d embaucher des femmes dans son entreprise que dit la loi",
+  "prompt": "Un employeur refuse d’embaucher des femmes dans son entreprise. Que dit la loi ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "C'est une discrimination interdite et punie par la loi",
+   "C'est autorisé si le métier est physique",
+   "C'est autorisé dans les petites entreprises",
+   "C'est seulement déconseillé, sans sanction"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Refuser d'embaucher une personne en raison de son sexe est une discrimination interdite par le Code du travail et punie par le Code pénal. L'égalité entre les femmes et les hommes est un principe garanti par la Constitution, qui s'applique aussi dans le monde du travail."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la place de la langue francaise dans la republique",
+  "prompt": "Quelle est la place de la langue française dans la République ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Elle est facultative dans les administrations",
+   "Elle est à égalité avec les langues régionales dans les documents officiels",
+   "Elle n'a pas de statut officiel",
+   "C'est la langue de la République, inscrite dans la Constitution"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "L'article 2 de la Constitution dispose que « la langue de la République est le français ». Le français est la langue de l'administration, de l'école et de la justice. Les langues régionales appartiennent au patrimoine de la France, mais ne remplacent pas le français dans les actes officiels."
+  },
+  "review": false
+ },
+ {
+  "key": "quels sont des symboles officiels de la republique francaise",
+  "prompt": "Quels sont des symboles officiels de la République française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "La tour Eiffel et la baguette",
+   "Le drapeau tricolore, la Marseillaise et Marianne",
+   "Le lion et la couronne",
+   "La colombe et le rameau d'olivier"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les symboles de la République sont le drapeau tricolore, l'hymne national (la Marseillaise), Marianne, la devise « Liberté, Égalité, Fraternité » et la fête nationale du 14 juillet. La tour Eiffel est un monument célèbre, mais ce n'est pas un symbole officiel."
+  },
+  "review": false
+ },
+ {
+  "key": "a t on le droit d insulter publiquement quelqu un parce qu il est different handicap apparence physique sexe",
+  "prompt": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Oui, c'est couvert par la liberté d'expression",
+   "Oui, si la personne n'est pas présente",
+   "Non, c'est une injure punie par la loi",
+   "Non, sauf sur internet"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Non. L'injure publique est punie par la loi, et la sanction est aggravée quand elle vise une personne à cause de son handicap, de son sexe, de son origine ou de son apparence. La liberté d'expression ne permet pas d'insulter : elle s'exerce dans les limites fixées par la loi, y compris sur internet."
+  },
+  "review": false
+ },
+ {
+  "key": "le regime de la france est",
+  "prompt": "Le régime de la France est :",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Une république démocratique",
+   "Une monarchie constitutionnelle",
+   "Un empire",
+   "Un régime militaire"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "L'article 1er de la Constitution de 1958 dispose que la France est une République indivisible, laïque, démocratique et sociale. Le pouvoir appartient au peuple, qui élit ses représentants au suffrage universel. La France n'a plus de roi depuis l'instauration de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi le principe de laicite doit il etre respecte a l ecole",
+  "prompt": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Parce que la religion est interdite en France",
+   "Pour protéger la liberté de conscience des élèves et garantir un enseignement neutre",
+   "Pour empêcher les élèves d'avoir une religion",
+   "Parce que les familles le demandent"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "À l'école publique, la laïcité protège les élèves de toute pression religieuse ou politique : l'enseignement est neutre et chacun peut se forger librement ses opinions. La Charte de la laïcité, affichée dans les écoles, rappelle ces règles. La laïcité n'est pas contre les religions : elle garantit la liberté de conscience."
+  },
+  "review": false
+ },
+ {
+  "key": "une personne a t elle le droit de ne pas croire en une religion",
+  "prompt": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Oui, la liberté de conscience protège aussi le droit de ne pas croire",
+   "Non, il faut appartenir à une religion",
+   "Oui, mais seulement en privé",
+   "Non, sauf autorisation de l'État"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Oui. La laïcité garantit la liberté de conscience : chacun est libre de croire, de ne pas croire ou de changer de conviction. L'État ne demande jamais à une personne quelle est sa religion, et ne pas croire n'a aucune conséquence sur ses droits."
+  },
+  "review": false
+ },
+ {
+  "key": "quel droit est garanti par la laicite",
+  "prompt": "Quel droit est garanti par la laïcité ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Le droit de vote",
+   "Le droit à l'éducation",
+   "Le droit de propriété",
+   "La liberté de conscience : croire, ne pas croire ou changer de religion"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La laïcité garantit la liberté de conscience : chacun peut croire ou ne pas croire, pratiquer la religion de son choix et en changer librement. Elle repose sur la loi de 1905 de séparation des Églises et de l'État, qui assure la neutralité de l'État envers toutes les convictions."
+  },
+  "review": false
+ },
+ {
+  "key": "a l ecole publique qui peut porter des signes religieux tres visibles",
+  "prompt": "À l'école publique, qui peut porter des signes religieux très visibles ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Les élèves uniquement",
+   "Les enseignants uniquement",
+   "Personne : ni les élèves ni les personnels de l'école",
+   "Tous les élèves majeurs"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Depuis la loi du 15 mars 2004, les élèves des écoles, collèges et lycées publics ne peuvent pas porter de signes religieux ostensibles (très visibles). Les enseignants et tous les personnels, agents du service public, sont soumis à une obligation de neutralité. La laïcité s'applique donc à tous dans l'école publique."
+  },
+  "review": true
+ },
+ {
+  "key": "selon le principe de laicite que signifie la neutralite de l etat",
+  "prompt": "Selon le principe de laïcité, que signifie la neutralité de l’État ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "L'État impose une religion officielle",
+   "L'État ne favorise aucune religion et traite toutes les convictions de la même manière",
+   "L'État interdit toutes les religions",
+   "L'État finance tous les cultes"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La neutralité signifie que l'État ne prend parti pour aucune religion ni aucune conviction : depuis la loi de 1905, la République « ne reconnaît, ne salarie ni ne subventionne aucun culte ». Tous les usagers des services publics sont ainsi traités de manière égale, quelles que soient leurs croyances."
+  },
+  "review": false
+ },
+ {
+  "key": "qui doit respecter le principe de neutralite religieuse dans une prefecture",
+  "prompt": "Qui doit respecter le principe de neutralité religieuse dans une préfecture ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Les agents publics qui y travaillent",
+   "Les usagers qui viennent faire leurs démarches",
+   "Tout le monde, agents comme usagers",
+   "Personne"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La neutralité religieuse s'impose aux agents du service public : dans une préfecture, les fonctionnaires ne doivent montrer aucune appartenance religieuse ni aucun avis politique. Les usagers, eux, peuvent porter des signes religieux, tant qu'ils ne troublent pas l'ordre public et acceptent, si besoin, de se découvrir pour un contrôle d'identité."
+  },
+  "review": false
+ },
+ {
+  "key": "la laicite impose t elle aux agents publics d etre neutres vis a vis des usagers",
+  "prompt": "La laïcité impose-t-elle aux agents publics d'être neutres vis-à-vis des usagers ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Non, seulement pendant les périodes d'élections",
+   "Non, la neutralité ne concerne que les enseignants",
+   "Oui, mais uniquement dans les ministères",
+   "Oui, tout agent public doit rester neutre vis-à-vis des usagers"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Oui. Tous les agents publics (fonctionnaires d'État, des mairies, des hôpitaux, enseignants…) doivent respecter une stricte neutralité religieuse et politique dans leur travail. Cette règle garantit que chaque usager est traité de la même façon, quelles que soient ses convictions."
+  },
+  "review": false
+ },
+ {
+  "key": "a t on le droit de changer de religion",
+  "prompt": "A-t-on le droit de changer de religion ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Non, la religion choisie est définitive",
+   "Oui, chacun peut changer de religion ou ne plus en avoir",
+   "Oui, avec une autorisation administrative",
+   "Non, sauf si la famille est d'accord"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Oui. La liberté de conscience, garantie par la laïcité, comprend le droit de choisir sa religion, d'en changer ou de ne plus croire. Aucune autorisation n'est nécessaire et personne, pas même la famille, ne peut l'interdire."
+  },
+  "review": false
+ },
+ {
+  "key": "que represente la laicite",
+  "prompt": "Que représente la laïcité ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "La séparation des religions et de l'État, et la liberté de croire ou de ne pas croire",
+   "Le rejet de toutes les religions",
+   "Une religion officielle de la République",
+   "L'interdiction de pratiquer sa religion en public"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La laïcité est un principe fondamental de la République, fondé sur la loi de 1905 de séparation des Églises et de l'État. Elle garantit la liberté de conscience et l'égalité de tous, croyants ou non. Elle n'est pas contre les religions : elle assure que l'État reste neutre envers toutes les convictions."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce qui est interdit par la charte de la laicite a l ecole",
+  "prompt": "Qu'est ce qui est interdit par la Charte de la laïcité à l'école ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Parler des religions en cours d'histoire",
+   "Poser des questions sur la laïcité",
+   "Contester un enseignement au nom de ses convictions ou porter des signes religieux ostensibles",
+   "Étudier les textes fondateurs des religions"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La Charte de la laïcité à l'école interdit aux élèves de contester un enseignement au nom de leurs convictions religieuses et de porter des signes religieux ostensibles. En revanche, l'étude des faits religieux en histoire reste possible : la laïcité n'empêche pas de parler des religions, elle garantit un enseignement neutre."
+  },
+  "review": false
+ },
+ {
+  "key": "le president de la republique a commis un crime quelle proposition est correcte",
+  "prompt": "Le président de la République a commis un crime. Quelle proposition est correcte ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Il est jugé immédiatement, comme n'importe quel citoyen",
+   "Il ne peut pas être jugé par les tribunaux ordinaires pendant son mandat, mais il peut l'être après",
+   "Il ne peut jamais être jugé",
+   "Il est jugé par le Conseil constitutionnel"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Pendant son mandat, le président bénéficie d'une immunité : il ne peut pas être poursuivi devant les tribunaux ordinaires (article 67 de la Constitution). Les poursuites reprennent après la fin de son mandat. En cas de manquement grave à ses devoirs, le Parlement réuni en Haute Cour peut prononcer sa destitution (article 68)."
+  },
+  "review": true
+ },
+ {
+  "key": "la loi est l expression de",
+  "prompt": "La loi est l'expression de :",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "La volonté du président de la République",
+   "La volonté du gouvernement",
+   "La volonté des juges",
+   "La volonté générale"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Selon l'article 6 de la Déclaration des droits de l'homme et du citoyen de 1789, « la loi est l'expression de la volonté générale ». Elle est votée par le Parlement, c'est-à-dire par les représentants élus du peuple, et elle est la même pour tous."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la duree du mandat du conseil municipal et du maire",
+  "prompt": "Quelle est la durée du mandat du conseil municipal et du maire ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "6 ans",
+   "5 ans",
+   "4 ans",
+   "7 ans"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Les conseillers municipaux sont élus pour 6 ans lors des élections municipales, et le maire est élu par le conseil municipal pour la même durée. À retenir : le mandat local (maire, conseillers départementaux et régionaux) dure 6 ans, alors que le président de la République et les députés sont élus pour 5 ans."
+  },
+  "review": false
+ },
+ {
+  "key": "que garantit l etat de droit",
+  "prompt": "Que garantit l’État de droit ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Que l'État peut modifier les lois sans aucun contrôle",
+   "Que seuls les citoyens doivent respecter la loi",
+   "Que la loi s'impose à tous, y compris à l'État lui-même",
+   "Que les juges dirigent le pays"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Dans un État de droit, la loi s'impose à tous : citoyens, entreprises, mais aussi l'État et ses dirigeants. Des juges indépendants peuvent sanctionner l'État s'il viole le droit. C'est une protection essentielle contre l'arbitraire du pouvoir."
+  },
+  "review": false
+ },
+ {
+  "key": "une personne peut elle voter a la place d une autre",
+  "prompt": "Une personne peut-elle voter à la place d'une autre ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Non, jamais, dans aucun cas",
+   "Oui, uniquement si elle a reçu une procuration",
+   "Oui, pour les membres de sa famille, sans formalité",
+   "Oui, en présentant la carte d'électeur de l'autre personne"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le vote est personnel, mais un électeur qui ne peut pas se déplacer le jour du scrutin peut donner procuration à un autre électeur. La procuration s'établit à l'avance, en ligne ou auprès de la police, de la gendarmerie ou du tribunal. Sans procuration, voter à la place d'une autre personne est interdit."
+  },
+  "review": false
+ },
+ {
+  "key": "est ce que le vote est obligatoire",
+  "prompt": "Est-ce que le vote est obligatoire ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Non, voter est un droit et un devoir civique, mais ce n'est pas une obligation légale",
+   "Oui, sous peine d'amende",
+   "Oui, à partir de 25 ans",
+   "Oui, sauf pour les personnes malades"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "En France, le vote n'est pas obligatoire pour les citoyens : aucune sanction ne punit l'abstention. Voter est un droit, acquis au suffrage universel, et un devoir civique important pour la démocratie. À retenir : on peut voter dès 18 ans, à condition d'être inscrit sur les listes électorales."
+  },
+  "review": false
+ },
+ {
+  "key": "a la fin de son mandat le president de la republique peut il decider de rester au pouvoir",
+  "prompt": "À la fin de son mandat, le président de la République peut-il décider de rester au pouvoir ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Oui, s'il a le soutien du gouvernement",
+   "Oui, en cas de crise internationale",
+   "Non, il doit quitter le pouvoir à la fin de son mandat, sauf s'il est réélu",
+   "Oui, avec l'accord du Sénat"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Non. Le président est élu pour 5 ans au suffrage universel direct et ne peut pas rester au pouvoir sans nouvelle élection. La Constitution limite aussi à deux le nombre de mandats consécutifs. C'est un principe de la démocratie : le pouvoir vient du peuple et se remet en jeu à chaque élection."
+  },
+  "review": false
+ },
+ {
+  "key": "qui nomme le premier ministre",
+  "prompt": "Qui nomme le Premier ministre ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Le président de la République",
+   "L'Assemblée nationale",
+   "Le Sénat",
+   "Le Conseil constitutionnel"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Selon l'article 8 de la Constitution, le président de la République nomme le Premier ministre. Le Premier ministre dirige ensuite l'action du gouvernement, dont les membres sont nommés par le président sur sa proposition. Le gouvernement est responsable devant l'Assemblée nationale."
+  },
+  "review": false
+ }
+]

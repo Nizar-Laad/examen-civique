@@ -1,8 +1,8 @@
 import { useMemo } from 'react';
 import { resetAll, useAppState } from '../lib/store';
-import { computeReadiness } from '../lib/readiness';
+import { computeReadiness, mocksOf } from '../lib/readiness';
 import { themeAccuracy, luckyGuesses } from '../lib/stats';
-import { EXAM, THEME_KEYS, THEME_LABELS } from '../lib/examModel';
+import { EXAM, MENTION_LABELS, THEME_KEYS, THEME_LABELS } from '../lib/examModel';
 
 function fillColor(acc: number): string {
   if (acc >= 0.8) return 'var(--vert)';
@@ -13,12 +13,17 @@ function fillColor(acc: number): string {
 /** Progression (handoff §4) : précision par thème, examens blancs, pénalités, devinées. */
 export default function Progression() {
   const state = useAppState();
+  const mention = state.settings.mention;
   const readiness = useMemo(
-    () => computeReadiness(state.attempts, state.mocks),
-    [state.attempts, state.mocks],
+    () => computeReadiness(state.attempts, state.mocks, mention),
+    [state.attempts, state.mocks, mention],
   );
-  const perTheme = useMemo(() => themeAccuracy(state.attempts), [state.attempts]);
+  const perTheme = useMemo(
+    () => themeAccuracy(state.attempts, mention),
+    [state.attempts, mention],
+  );
   const lucky = useMemo(() => luckyGuesses(state.attempts).length, [state.attempts]);
+  const myMocks = useMemo(() => mocksOf(state.mocks, mention), [state.mocks, mention]);
 
   const rows = [
     ...THEME_KEYS.map((t) => ({ key: t as string, label: THEME_LABELS[t] })),
@@ -36,7 +41,8 @@ export default function Progression() {
     <div className="page page-pad" style={{ paddingTop: 56 }}>
       <h1 className="prog-title">Ma progression</h1>
       <p className="prog-sub">
-        Le vert n'arrive qu'à 90 % de préparation <em>et</em> 3 examens blancs à 36/40 ou plus.
+        Mode : <strong>{MENTION_LABELS[mention]}</strong>. Le vert n'arrive qu'à 90 % de
+        préparation <em>et</em> 3 examens blancs à 36/40 ou plus.
       </p>
 
       <section className="pcard">
@@ -71,11 +77,11 @@ export default function Progression() {
         ))}
       </section>
 
-      {state.mocks.length > 0 && (
+      {myMocks.length > 0 && (
         <section className="pcard">
           <h3 className="pcard-head">Examens blancs</h3>
           <p className="pcard-sub">Seuil de réussite : {EXAM.passMark}/40</p>
-          {state.mocks
+          {myMocks
             .slice(-8)
             .reverse()
             .map((m) => (

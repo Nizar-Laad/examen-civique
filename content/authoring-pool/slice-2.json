@@ -1,0 +1,665 @@
+[
+ {
+  "key": "quelle est l organisation administrative de la france",
+  "prompt": "Quelle est l'organisation administrative de la France ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "Un découpage en provinces et duchés",
+   "Un découpage uniquement en régions",
+   "Un découpage en communes, départements et régions",
+   "Un découpage en comtés et districts"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La France est organisée en trois niveaux de collectivités territoriales : les communes, les départements et les régions. Chaque niveau a ses propres compétences et est administré par des élus. L'État reste présent sur tout le territoire grâce aux préfets."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que le pouvoir legislatif le pouvoir",
+  "prompt": "Qu'est-ce que le pouvoir législatif ? Le pouvoir :",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "De voter les lois",
+   "D'appliquer les lois",
+   "De juger ceux qui ne respectent pas la loi",
+   "De diriger l'administration"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le pouvoir législatif est le pouvoir de faire et de voter les lois. En France, il est exercé par le Parlement, composé de l'Assemblée nationale et du Sénat. Le pouvoir exécutif applique les lois et le pouvoir judiciaire juge ceux qui ne les respectent pas."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi separer les trois pouvoirs dans une democratie",
+  "prompt": "Pourquoi séparer les trois pouvoirs dans une démocratie ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Pour accélérer l'adoption des lois",
+   "Pour éviter qu'une seule personne ou institution concentre tous les pouvoirs",
+   "Pour réduire le coût de fonctionnement de l'État",
+   "Pour permettre au gouvernement de juger lui-même les criminels"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La séparation des pouvoirs (législatif, exécutif, judiciaire) empêche qu'une seule personne ou institution détienne tout le pouvoir. C'est une garantie contre l'arbitraire et une condition de la démocratie, théorisée par Montesquieu au XVIIIe siècle."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role du gouvernement",
+  "prompt": "Quel est le rôle du gouvernement ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Voter les lois",
+   "Juger les criminels",
+   "Contrôler les élections municipales",
+   "Déterminer et conduire la politique de la Nation"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Selon l'article 20 de la Constitution, le gouvernement détermine et conduit la politique de la Nation. Il dirige l'administration et fait appliquer les lois. Ce sont le Parlement qui vote les lois et les juges qui rendent la justice."
+  },
+  "review": false
+ },
+ {
+  "key": "que se passe t il si un ministre ne respecte pas la loi",
+  "prompt": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+  "themeKey": "institutions",
+  "subTheme": "justice",
+  "options": [
+   "Il ne risque rien tant qu'il reste ministre",
+   "Seul le président de la République peut le sanctionner",
+   "Il peut être poursuivi et jugé, car nul n'est au-dessus de la loi",
+   "Il perd automatiquement sa nationalité française"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "En France, personne n'est au-dessus de la loi, pas même un ministre. Un ministre qui commet une infraction peut être poursuivi et jugé. Pour les actes commis dans l'exercice de ses fonctions, il est jugé par la Cour de justice de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "combien de deputes composent l assemblee nationale",
+  "prompt": "Combien de députés composent l’Assemblée nationale ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "348",
+   "577",
+   "925",
+   "500"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'Assemblée nationale compte 577 députés, élus au suffrage universel direct pour 5 ans. À ne pas confondre avec le Sénat, qui compte 348 sénateurs élus au suffrage indirect."
+  },
+  "review": false
+ },
+ {
+  "key": "qui peut voter aux elections en france",
+  "prompt": "Qui peut voter aux élections en France ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Les citoyens français majeurs inscrits sur les listes électorales",
+   "Toutes les personnes qui vivent en France",
+   "Uniquement les personnes nées en France",
+   "Uniquement les personnes qui paient des impôts"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Pour voter en France, il faut être de nationalité française, avoir 18 ans, jouir de ses droits civiques et être inscrit sur les listes électorales. Les citoyens de l'Union européenne résidant en France peuvent aussi voter, mais uniquement aux élections municipales et européennes."
+  },
+  "review": false
+ },
+ {
+  "key": "pour combien de temps sont elus les senateurs",
+  "prompt": "Pour combien de temps sont élus les sénateurs ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "5 ans",
+   "7 ans",
+   "9 ans",
+   "6 ans"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Les sénateurs sont élus pour 6 ans au suffrage universel indirect, par les grands électeurs (députés, conseillers régionaux, départementaux et municipaux). Le Sénat est renouvelé par moitié tous les 3 ans. Les députés, eux, sont élus pour 5 ans."
+  },
+  "review": false
+ },
+ {
+  "key": "est ce que le president de la republique a tous les pouvoirs",
+  "prompt": "Est-ce que le président de la République a tous les pouvoirs ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Oui, il décide seul de toutes les lois",
+   "Non, les pouvoirs sont séparés entre l'exécutif, le législatif et le judiciaire",
+   "Oui, mais uniquement pendant la durée de son mandat",
+   "Non, c'est le Premier ministre qui détient tous les pouvoirs"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Non : la France est une démocratie fondée sur la séparation des pouvoirs. Le président dirige l'exécutif avec le gouvernement, mais c'est le Parlement qui vote les lois et la justice est indépendante. Son action est encadrée par la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "qui est le prefet",
+  "prompt": "Qui est le préfet ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "Le maire de la plus grande ville du département",
+   "Un élu choisi par les conseillers départementaux",
+   "Le représentant de l'État dans le département ou la région",
+   "Le chef de la police municipale"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Le préfet est le représentant de l'État dans le département ou la région. Il n'est pas élu : il est nommé par le président de la République. Il veille au respect des lois, à l'ordre public et contrôle la légalité des actes des collectivités territoriales."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle condition est necessaire pour voter aux elections",
+  "prompt": "Quelle condition est nécessaire pour voter aux élections ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Payer des impôts en France",
+   "Être propriétaire de son logement",
+   "Résider en France depuis au moins 10 ans",
+   "Être majeur et inscrit sur les listes électorales"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Pour voter, il faut avoir 18 ans, jouir de ses droits civiques et être inscrit sur les listes électorales de sa commune. Pour la plupart des élections, il faut aussi la nationalité française ; les citoyens de l'UE peuvent voter aux municipales et aux européennes."
+  },
+  "review": false
+ },
+ {
+  "key": "qui dirige la commune",
+  "prompt": "Qui dirige la commune ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "Le maire",
+   "Le préfet",
+   "Le président du conseil départemental",
+   "Le député de la circonscription"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La commune est dirigée par le maire, élu par le conseil municipal, lui-même élu par les habitants pour 6 ans. Le maire gère les affaires de la commune et représente aussi l'État pour certaines missions, comme l'état civil."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le regime politique de la france aujourd hui",
+  "prompt": "Quel est le régime politique de la France aujourd'hui ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Une monarchie constitutionnelle",
+   "Un empire",
+   "Une république démocratique",
+   "Un régime à parti unique"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La France est une république démocratique : la Ve République, fondée en 1958. Selon l'article 1er de la Constitution, la France est une République indivisible, laïque, démocratique et sociale. Le pouvoir appartient au peuple, qui élit ses représentants."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que l hotel de matignon",
+  "prompt": "Qu'est-ce que l'Hôtel de Matignon ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "La résidence du président de la République",
+   "La résidence et le lieu de travail du Premier ministre",
+   "Le siège de l'Assemblée nationale",
+   "Le siège du Sénat"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'Hôtel de Matignon, à Paris, est la résidence officielle et le lieu de travail du Premier ministre. Le président de la République réside au palais de l'Élysée, l'Assemblée nationale siège au palais Bourbon et le Sénat au palais du Luxembourg."
+  },
+  "review": false
+ },
+ {
+  "key": "le parlement est compose",
+  "prompt": "Le Parlement est composé :",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Du gouvernement et du Conseil d'État",
+   "De l'Assemblée nationale et du Conseil constitutionnel",
+   "Du Sénat et du Conseil économique et social",
+   "De l'Assemblée nationale et du Sénat"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le Parlement français est composé de deux chambres : l'Assemblée nationale (577 députés) et le Sénat (348 sénateurs). Il vote les lois et contrôle l'action du gouvernement. On parle de bicamérisme."
+  },
+  "review": false
+ },
+ {
+  "key": "qui est le chef du gouvernement",
+  "prompt": "Qui est le chef du Gouvernement ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Le Premier ministre",
+   "Le président de la République",
+   "Le président de l'Assemblée nationale",
+   "Le ministre de l'Intérieur"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le Premier ministre est le chef du gouvernement. Il est nommé par le président de la République et dirige l'action des ministres. Le président de la République est, lui, le chef de l'État."
+  },
+  "review": false
+ },
+ {
+  "key": "combien y a t il de regions en france",
+  "prompt": "Combien y a-t-il de régions en France ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "13",
+   "18",
+   "22",
+   "27"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La France compte 18 régions au total : 13 en métropole (depuis la réforme territoriale de 2016, Corse comprise) et 5 régions d'outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte)."
+  },
+  "review": true
+ },
+ {
+  "key": "depuis quand l euro est elle la monnaie unique",
+  "prompt": "Depuis quand l'euro est-elle la monnaie unique ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "1992",
+   "1995",
+   "2002",
+   "2010"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les pièces et les billets en euros sont entrés en circulation le 1er janvier 2002, remplaçant le franc en France. Le traité de Maastricht (1992) avait préparé cette monnaie unique. Aujourd'hui, l'euro est utilisé par vingt pays de l'Union européenne."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role principal du departement",
+  "prompt": "Quel est le rôle principal du département ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "L'action sociale : aide à l'enfance, aux personnes âgées et aux personnes handicapées",
+   "La gestion des lycées et des trains régionaux",
+   "L'état civil et les écoles maternelles",
+   "La conduite de la politique étrangère"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La compétence principale du département est l'action sociale : protection de l'enfance, aide aux personnes âgées et handicapées, versement du RSA. Il gère aussi les collèges et les routes départementales. Les lycées relèvent de la région et l'état civil de la commune."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role principal des communes",
+  "prompt": "Quel est le rôle principal des communes ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "Le versement du RSA",
+   "La gestion des lycées",
+   "Le vote des lois",
+   "Les services de proximité : état civil, écoles maternelles et élémentaires, urbanisme"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La commune gère les services de proximité : état civil (naissances, mariages, décès), écoles maternelles et élémentaires, urbanisme, voirie locale. Le RSA relève du département, les lycées de la région et le vote des lois du Parlement."
+  },
+  "review": false
+ },
+ {
+  "key": "combien de communes environ existe t il en france",
+  "prompt": "Combien de communes environ existe-t-il en France ?",
+  "themeKey": "institutions",
+  "subTheme": "collectivites",
+  "options": [
+   "5 000",
+   "15 000",
+   "35 000",
+   "60 000"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La France compte environ 35 000 communes, un record en Europe. La commune est la plus ancienne et la plus petite des collectivités territoriales. Chacune est administrée par un maire et un conseil municipal."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la devise de l union europeenne",
+  "prompt": "Quelle est la devise de l’Union européenne ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "Liberté, Égalité, Fraternité",
+   "Unie dans la diversité",
+   "Paix et prospérité",
+   "Un pour tous, tous pour un"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La devise de l'Union européenne est « Unie dans la diversité ». Elle signifie que les Européens travaillent ensemble pour la paix et la prospérité, tout en gardant la richesse de leurs cultures et de leurs langues. « Liberté, Égalité, Fraternité » est la devise de la France."
+  },
+  "review": false
+ },
+ {
+  "key": "de quelle couleur est le drapeau europeen",
+  "prompt": "De quelle couleur est le drapeau européen ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "Bleu, avec douze étoiles jaunes disposées en cercle",
+   "Bleu, blanc et rouge",
+   "Vert, avec des étoiles blanches",
+   "Rouge, avec douze étoiles dorées"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le drapeau européen est bleu avec un cercle de douze étoiles jaunes (ou dorées). Les douze étoiles symbolisent l'unité, la solidarité et l'harmonie entre les peuples d'Europe : leur nombre ne correspond pas au nombre de pays membres."
+  },
+  "review": false
+ },
+ {
+  "key": "quel etat n est pas membre de l union europeenne",
+  "prompt": "Quel État n'est pas membre de l'Union européenne ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "L'Espagne",
+   "La Belgique",
+   "Le Portugal",
+   "La Suisse"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Suisse n'est pas membre de l'Union européenne : elle a choisi de rester en dehors, tout en ayant des accords avec l'UE. L'Espagne, la Belgique et le Portugal sont membres de l'Union, qui compte 27 États depuis le départ du Royaume-Uni (Brexit, 2020)."
+  },
+  "review": false
+ },
+ {
+  "key": "quand celebre t on la journee de l europe",
+  "prompt": "Quand célèbre-t-on la journée de l'Europe ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "Le 1er mai",
+   "Le 8 mai",
+   "Le 9 mai",
+   "Le 14 juillet"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La journée de l'Europe est célébrée le 9 mai, en souvenir de la déclaration de Robert Schuman du 9 mai 1950, qui a lancé la construction européenne. À ne pas confondre avec le 8 mai (victoire de 1945) ni le 1er mai (fête du Travail)."
+  },
+  "review": false
+ },
+ {
+  "key": "a quelle frequence les elections europeennes sont elles organisees",
+  "prompt": "À quelle fréquence les élections européennes sont-elles organisées ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "Tous les 4 ans",
+   "Tous les 5 ans",
+   "Tous les 6 ans",
+   "Tous les 7 ans"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les élections européennes ont lieu tous les 5 ans dans tous les pays de l'Union européenne. Elles permettent d'élire les députés européens, qui siègent au Parlement européen à Strasbourg et à Bruxelles."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle condition est necessaire pour voter aux elections europeennes",
+  "prompt": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "Être citoyen d'un pays de l'Union européenne, majeur et inscrit sur les listes électorales",
+   "Être propriétaire d'un logement en France",
+   "Payer des impôts dans un pays européen",
+   "Résider en Europe depuis au moins 10 ans"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Pour voter aux élections européennes en France, il faut être citoyen français ou citoyen d'un autre pays de l'Union européenne résidant en France, avoir 18 ans et être inscrit sur les listes électorales. C'est l'une des deux élections, avec les municipales, ouvertes aux citoyens européens."
+  },
+  "review": false
+ },
+ {
+  "key": "quel pays est un pays fondateur de l union europeenne",
+  "prompt": "Quel pays est un pays fondateur de l'Union européenne ?",
+  "themeKey": "institutions",
+  "subTheme": "ue",
+  "options": [
+   "L'Espagne",
+   "La Grèce",
+   "Le Portugal",
+   "L'Italie"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Les six pays fondateurs de la construction européenne (1951-1957) sont la France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. L'Espagne, le Portugal et la Grèce n'ont adhéré que dans les années 1980."
+  },
+  "review": false
+ },
+ {
+  "key": "a quelle liberte la pma fait elle reference",
+  "prompt": "À quelle liberté la PMA fait-elle référence ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La liberté d'expression",
+   "La liberté de circulation",
+   "La liberté de disposer de son corps",
+   "La liberté de réunion"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La PMA (procréation médicalement assistée) renvoie à la liberté de chacun de disposer de son corps et de choisir d'avoir ou non des enfants. Depuis la loi de bioéthique de 2021, la PMA est ouverte à toutes les femmes : couples de femmes et femmes seules comprises."
+  },
+  "review": true
+ },
+ {
+  "key": "concernant le droit de se marier quelle proposition est correcte",
+  "prompt": "Concernant le droit de se marier, quelle proposition est correcte ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Deux personnes majeures peuvent se marier, quel que soit leur sexe, avec leur libre consentement",
+   "Le mariage peut être décidé par les familles sans l'accord des époux",
+   "Seules les personnes de sexe différent peuvent se marier",
+   "Le mariage religieux peut remplacer le mariage civil"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "En France, le mariage exige le libre consentement des deux époux majeurs : le mariage forcé est interdit et puni par la loi. Depuis la loi du 17 mai 2013, deux personnes de même sexe peuvent se marier. Seul le mariage civil, célébré en mairie, a une valeur légale."
+  },
+  "review": false
+ },
+ {
+  "key": "est il toujours possible de divorcer",
+  "prompt": "Est-il toujours possible de divorcer ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Non, le divorce est interdit après 20 ans de mariage",
+   "Oui, chaque époux peut demander le divorce",
+   "Oui, mais seulement si les deux familles sont d'accord",
+   "Non, seul le mari peut demander le divorce"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Oui, le divorce est un droit en France : chacun des deux époux, homme ou femme, peut le demander. Il existe plusieurs formes de divorce, dont le divorce par consentement mutuel. Personne ne peut être obligé de rester marié contre sa volonté."
+  },
+  "review": false
+ },
+ {
+  "key": "la peine de mort est",
+  "prompt": "La peine de mort est :",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Autorisée pour les crimes les plus graves",
+   "Suspendue provisoirement depuis 2000",
+   "Appliquée uniquement en temps de guerre",
+   "Abolie en France depuis 1981"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La peine de mort a été abolie en France en 1981, sous la présidence de François Mitterrand, grâce à la loi portée par Robert Badinter. Depuis 2007, son interdiction est inscrite dans la Constitution : « Nul ne peut être condamné à la peine de mort » (article 66-1)."
+  },
+  "review": false
+ },
+ {
+  "key": "le recours a l avortement est il autorise",
+  "prompt": "Le recours à l'avortement est-il autorisé ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Oui, l'IVG est un droit garanti par la loi",
+   "Non, il est interdit en France",
+   "Oui, mais uniquement avec l'accord du mari",
+   "Oui, mais uniquement pour les femmes mariées"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Oui, l'interruption volontaire de grossesse (IVG) est légale en France depuis la loi Veil de 1975. C'est une décision qui appartient à la femme seule, sans autorisation du conjoint. Depuis 2024, la liberté de recourir à l'IVG est inscrite dans la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "que contient la constitution",
+  "prompt": "Que contient la Constitution ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "La liste de toutes les lois votées par le Parlement",
+   "Les règlements des mairies",
+   "L'organisation des pouvoirs publics et les principes fondamentaux de la République",
+   "Les traités commerciaux de la France"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La Constitution est le texte le plus important de la République. Elle fixe l'organisation et le rôle des pouvoirs publics (président, gouvernement, Parlement, justice) ainsi que les principes et droits fondamentaux. La Constitution actuelle, celle de la Ve République, date de 1958."
+  },
+  "review": false
+ },
+ {
+  "key": "que prevoit la charte de l environnement",
+  "prompt": "Que prévoit la Charte de l'environnement ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "L'interdiction totale des énergies fossiles",
+   "Le droit de vivre dans un environnement équilibré et le devoir de chacun de le préserver",
+   "La nationalisation des forêts françaises",
+   "L'obligation pour chaque foyer d'installer des panneaux solaires"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La Charte de l'environnement de 2004, qui a valeur constitutionnelle depuis 2005, reconnaît le droit de chacun de vivre dans un environnement équilibré et respectueux de la santé. Elle pose aussi un devoir : toute personne doit participer à la préservation et à l'amélioration de l'environnement."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie la dignite humaine",
+  "prompt": "Que signifie la dignité humaine ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le droit de posséder des biens",
+   "L'obligation de travailler",
+   "Le droit de voter aux élections",
+   "Le respect dû à chaque personne, qui ne peut être traitée de façon inhumaine ou dégradante"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La dignité humaine signifie que chaque personne a une valeur égale et doit être respectée, quelles que soient son origine, sa religion ou sa situation. Personne ne peut être traité de manière inhumaine ou dégradante. C'est un principe fondamental protégé par le droit français et européen."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie le droit de manifester",
+  "prompt": "Que signifie le droit de manifester ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Le droit d'exprimer collectivement une opinion dans l'espace public, après déclaration préalable",
+   "Le droit de faire grève dans son entreprise",
+   "Le droit de voter pour le candidat de son choix",
+   "Le droit de critiquer le gouvernement dans la presse"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le droit de manifester permet d'exprimer collectivement une opinion sur la voie publique, par exemple lors d'un défilé ou d'un rassemblement. La manifestation doit être déclarée à l'avance aux autorités (mairie ou préfecture) et rester pacifique. C'est une liberté fondamentale en démocratie."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie pma",
+  "prompt": "Que signifie PMA ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Protection maladie autonome",
+   "Prestation médicale annuelle",
+   "Procréation médicalement assistée",
+   "Procédure médicale d'adoption"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "PMA signifie « procréation médicalement assistée » : un ensemble de techniques médicales qui aident à avoir un enfant, comme la fécondation in vitro. Depuis la loi de bioéthique de 2021, la PMA est ouverte à tous les couples de femmes et aux femmes seules, en plus des couples homme-femme."
+  },
+  "review": false
+ },
+ {
+  "key": "quel texte est le plus difficile a modifier",
+  "prompt": "Quel texte est le plus difficile à modifier ?",
+  "themeKey": "droits_devoirs",
+  "subTheme": "droits_fondamentaux",
+  "options": [
+   "Une loi ordinaire",
+   "La Constitution",
+   "Un décret",
+   "Un arrêté municipal"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La Constitution est le texte le plus difficile à modifier, car elle est au sommet de la hiérarchie des normes. Sa révision exige une procédure spéciale : un référendum, ou un vote du Parlement réuni en Congrès à la majorité des trois cinquièmes. Une loi ordinaire, elle, se vote à la majorité simple."
+  },
+  "review": false
+ }
+]

@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ExamAnswer, Question } from '../lib/types';
-import { EXAM, SUBTHEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
+import { EXAM, MENTION_LABELS, SUBTHEME_LABELS, PRINCIPLE_LABELS } from '../lib/examModel';
 import { drawExam, shuffledOptionOrder } from '../lib/draw';
-import { getState, logAttempt, logMock } from '../lib/store';
+import { mocksOf } from '../lib/readiness';
+import { getState, logAttempt, logMock, useAppState } from '../lib/store';
 import OptionList from '../components/OptionList';
 import Explanation from '../components/Explanation';
 
@@ -20,6 +21,7 @@ interface Props {
 
 /** Examen blanc (handoff §7-9) : intro fiche, mode examen blanc sur blanc, résultat héro. */
 export default function Exam({ onClose, onReplay }: Props) {
+  const mention = useAppState().settings.mention;
   const [phase, setPhase] = useState<Phase>('intro');
   const [questions, setQuestions] = useState<Question[]>([]);
   const [orders, setOrders] = useState<number[][]>([]);
@@ -36,7 +38,7 @@ export default function Exam({ onClose, onReplay }: Props) {
   questionsRef.current = questions;
 
   function start() {
-    const qs = drawExam();
+    const qs = drawExam(mention);
     setQuestions(qs);
     setOrders(qs.map((q) => shuffledOptionOrder(q)));
     setDrafts(qs.map(() => ({ chosenIndex: null, ms: 0 })));
@@ -86,6 +88,7 @@ export default function Exam({ onClose, onReplay }: Props) {
       durationMs,
       timedOut,
       answers,
+      mention,
     });
     setResult({ answers, timedOut });
     setPhase('done');
@@ -113,7 +116,8 @@ export default function Exam({ onClose, onReplay }: Props) {
         </button>
         <h1 className="exam-title">Examen blanc</h1>
         <p className="exam-body">
-          Comme le vrai : aucune correction avant la fin, le chrono ne s'arrête pas.
+          Mode : <strong>{MENTION_LABELS[mention]}</strong>. Comme le vrai : aucune correction
+          avant la fin, le chrono ne s'arrête pas.
         </p>
         <div className="facts-card">
           <div className="fact-row">
@@ -153,8 +157,8 @@ export default function Exam({ onClose, onReplay }: Props) {
         : Math.ceil((EXAM.passMark / EXAM.totalQuestions) * questions.length);
     const passed = score >= passMark;
     const greenScore = EXAM.greenThreshold * EXAM.totalQuestions;
-    const recentGreen = getState()
-      .mocks.slice(-EXAM.mocksRequiredForGreen)
+    const recentGreen = mocksOf(getState().mocks, mention)
+      .slice(-EXAM.mocksRequiredForGreen)
       .filter((m) => m.score >= greenScore).length;
     const missed = questions
       .map((q, i) => ({ q, a: result.answers[i] }))

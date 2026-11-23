@@ -1,5 +1,5 @@
-import type { AttemptLog, Question } from './types';
-import { bucketOf, byId } from './content';
+import type { AttemptLog, Mention, Question } from './types';
+import { bucketOf, byId, inMention } from './content';
 
 export interface BucketStats {
   attempts: number;
@@ -33,12 +33,15 @@ export function bucketStats(attempts: AttemptLog[]): Map<string, BucketStats> {
   return out;
 }
 
-/** Précision non-lissée par thème (affichage tableau de bord). */
-export function themeAccuracy(attempts: AttemptLog[]): Map<string, { n: number; acc: number }> {
+/** Précision non-lissée par thème (affichage tableau de bord), périmètre d'une mention. */
+export function themeAccuracy(
+  attempts: AttemptLog[],
+  mention: Mention,
+): Map<string, { n: number; acc: number }> {
   const per = new Map<string, { n: number; c: number }>();
   for (const a of attempts) {
     const q = byId.get(a.qid);
-    if (!q) continue;
+    if (!q || !inMention(q, mention)) continue;
     const key = q.kind === 'situation' ? 'situations' : q.themeKey;
     const e = per.get(key) ?? { n: 0, c: 0 };
     e.n++;
@@ -60,7 +63,7 @@ export interface MistakeEntry {
  * ratées au moins deux fois. Triées par ce qui fait le plus mal
  * (taux d'erreur, puis nombre d'erreurs).
  */
-export function mistakeJournal(attempts: AttemptLog[]): MistakeEntry[] {
+export function mistakeJournal(attempts: AttemptLog[], mention?: Mention): MistakeEntry[] {
   const per = new Map<string, { wrong: number; total: number; lastWasWrong: boolean }>();
   for (const a of attempts) {
     const e = per.get(a.qid) ?? { wrong: 0, total: 0, lastWasWrong: false };
@@ -74,6 +77,7 @@ export function mistakeJournal(attempts: AttemptLog[]): MistakeEntry[] {
     if (!e.lastWasWrong && e.wrong < 2) continue;
     const question = byId.get(qid);
     if (!question) continue;
+    if (mention && !inMention(question, mention)) continue;
     out.push({ question, wrong: e.wrong, attempts: e.total, lastWasWrong: e.lastWasWrong });
   }
   return out.sort(

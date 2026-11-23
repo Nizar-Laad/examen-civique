@@ -1,10 +1,12 @@
 import { useSyncExternalStore } from 'react';
 import type { Card } from 'ts-fsrs';
-import type { AttemptLog, ExplanationLang, MockResult } from './types';
+import type { AttemptLog, ExplanationLang, Mention, MockResult } from './types';
 import { newCard, rate } from './scheduler';
 
 export interface AppSettings {
   explanationLang: ExplanationLang;
+  /** mention active — le « mode » dans lequel on s'entraîne */
+  mention: Mention;
 }
 
 export interface AppState {
@@ -17,7 +19,7 @@ export interface AppState {
 
 const KEY = 'examen-civique-v1';
 const MAX_ATTEMPTS = 5000;
-const DEFAULT_SETTINGS: AppSettings = { explanationLang: 'fr' };
+const DEFAULT_SETTINGS: AppSettings = { explanationLang: 'fr', mention: 'naturalisation' };
 
 function load(): AppState {
   try {
@@ -75,6 +77,10 @@ export function logMock(m: MockResult) {
 
 export function setExplanationLang(lang: ExplanationLang) {
   commit({ ...state, settings: { ...state.settings, explanationLang: lang } });
+}
+
+export function setMention(mention: Mention) {
+  commit({ ...state, settings: { ...state.settings, mention } });
 }
 
 export function resetAll() {

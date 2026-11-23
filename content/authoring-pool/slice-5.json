@@ -1,0 +1,665 @@
+[
+ {
+  "key": "liberte egalite fraternite c est",
+  "prompt": "\"Liberté, égalité, fraternité\", c’est :",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Le titre de l'hymne national",
+   "Les trois couleurs du drapeau",
+   "La devise de la République française",
+   "Le nom d'une loi de 1905"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "« Liberté, Égalité, Fraternité » est la devise de la République française, inscrite à l'article 2 de la Constitution. Héritée de la Révolution française, on la trouve sur le fronton des mairies, des écoles et sur les documents officiels."
+  },
+  "review": false
+ },
+ {
+  "key": "certains metiers peuvent ils etre reserves aux hommes",
+  "prompt": "Certains métiers peuvent-ils être réservés aux hommes ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Oui, si l'employeur le décide",
+   "Non, les femmes et les hommes ont accès aux mêmes métiers",
+   "Oui, pour les métiers physiquement difficiles",
+   "Oui, dans l'armée et la police"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'égalité entre les femmes et les hommes est un principe de la République : tous les métiers sont ouverts aux deux sexes. Le Code du travail interdit de refuser une embauche en raison du sexe ; c'est une discrimination punie par la loi."
+  },
+  "review": false
+ },
+ {
+  "key": "de quand date la constitution de la ve republique",
+  "prompt": "De quand date la Constitution de la Ve République ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "De 1946",
+   "De 1875",
+   "De 1848",
+   "De 1958"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Constitution de la Ve République date du 4 octobre 1958. Elle a été adoptée par référendum sous l'impulsion du général de Gaulle. La date de 1946 correspond à la Constitution de la IVe République."
+  },
+  "review": false
+ },
+ {
+  "key": "lequel de ces symboles represente officiellement la republique francaise",
+  "prompt": "Lequel de ces symboles représente officiellement la République française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Le drapeau bleu, blanc, rouge",
+   "La fleur de lys",
+   "L'aigle impérial",
+   "La croix de Lorraine"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le drapeau tricolore (bleu, blanc, rouge) est le symbole officiel de la République, inscrit à l'article 2 de la Constitution. La fleur de lys évoque la monarchie et l'aigle l'Empire : ce ne sont pas des symboles républicains."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que l egalite",
+  "prompt": "Qu’est-ce que l’égalité ?",
+  "themeKey": "principes",
+  "subTheme": "egalite",
+  "options": [
+   "Le fait que tout le monde gagne le même salaire",
+   "Le fait que chacun fasse ce qu'il veut",
+   "Le fait que la loi soit la même pour tous, avec les mêmes droits et les mêmes devoirs",
+   "Le fait de payer tous le même montant d'impôts"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'égalité signifie que la loi est la même pour tous : chacun a les mêmes droits et les mêmes devoirs, quelle que soit son origine, son sexe ou sa religion. Ce principe vient de la Déclaration des droits de l'homme et du citoyen de 1789."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie la liberte",
+  "prompt": "Que signifie la liberté ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Pouvoir faire tout ce qui ne nuit pas aux autres, dans le respect de la loi",
+   "Faire tout ce que l'on veut, sans aucune limite",
+   "Obéir seulement aux règles que l'on choisit",
+   "Être dispensé de payer des impôts"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Selon la Déclaration des droits de l'homme et du citoyen de 1789, la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. Elle s'exerce donc dans le respect de la loi et des droits des autres, et n'est jamais sans limite."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie le mot fraternite dans la devise francaise",
+  "prompt": "Que signifie le mot \"fraternité\" dans la devise française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "L'obligation d'avoir des frères et sœurs",
+   "La solidarité et l'entraide entre tous les membres de la société",
+   "L'appartenance à une même religion",
+   "Le respect dû uniquement à sa famille"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Dans la devise « Liberté, Égalité, Fraternité », la fraternité désigne la solidarité entre tous les membres de la société : s'entraider et se respecter, au-delà des différences. Elle se traduit par exemple par la protection sociale et l'aide aux plus fragiles."
+  },
+  "review": false
+ },
+ {
+  "key": "quel animal est un symbole de la france",
+  "prompt": "Quel animal est un symbole de la France ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "L'aigle",
+   "Le lion",
+   "L'ours",
+   "Le coq"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le coq, dit « coq gaulois », est un symbole traditionnel de la France. On le voit notamment sur les maillots des équipes sportives nationales et sur certains monuments. L'aigle, lui, était le symbole de l'Empire de Napoléon."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est l un des roles des associations",
+  "prompt": "Quel est l’un des rôles des associations ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Permettre aux citoyens de s'engager ensemble dans un projet commun (sport, culture, solidarité)",
+   "Voter les lois à la place du Parlement",
+   "Rendre la justice entre particuliers",
+   "Collecter les impôts pour l'État"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Une association permet à des personnes de se regrouper autour d'un projet commun sans but lucratif : sport, culture, solidarité, défense d'une cause. La liberté d'association est garantie par la loi du 1er juillet 1901 et c'est une forme importante d'engagement citoyen."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le nom de l hymne national",
+  "prompt": "Quel est le nom de l'hymne national ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Le Chant des partisans",
+   "La Carmagnole",
+   "La Marseillaise",
+   "L'Internationale"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'hymne national de la France est La Marseillaise, inscrite à l'article 2 de la Constitution. Composée par Rouget de Lisle en 1792, elle doit son nom aux volontaires marseillais qui la chantaient en montant vers Paris pendant la Révolution."
+  },
+  "review": false
+ },
+ {
+  "key": "quel symbole de la republique francaise est tricolore",
+  "prompt": "Quel symbole de la République française est tricolore ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Marianne",
+   "Le drapeau français",
+   "Le coq",
+   "La devise de la République"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le drapeau français est tricolore : bleu, blanc, rouge. L'article 2 de la Constitution le désigne comme l'emblème national. Le blanc rappelle la royauté, le bleu et le rouge sont les couleurs de la ville de Paris."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la date de la fete nationale francaise",
+  "prompt": "Quelle est la date de la fête nationale française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Le 14 juillet",
+   "Le 8 mai",
+   "Le 11 novembre",
+   "Le 1er mai"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La fête nationale est le 14 juillet. Elle rappelle la prise de la Bastille le 14 juillet 1789 et la fête de la Fédération de 1790. Le 8 mai et le 11 novembre commémorent la fin des deux guerres mondiales."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la langue officielle de la republique francaise",
+  "prompt": "Quelle est la langue officielle de la République française ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Le français et l'anglais",
+   "Le français et les langues régionales",
+   "Le latin",
+   "Le français"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "L'article 2 de la Constitution précise que « la langue de la République est le français ». Les langues régionales font partie du patrimoine de la France, mais seule la langue française est la langue officielle des institutions et des services publics."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle liberte permet a chacun d exprimer ses idees",
+  "prompt": "Quelle liberté permet à chacun d’exprimer ses idées ?",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "La liberté de réunion",
+   "La liberté d'expression",
+   "La liberté de circulation",
+   "La liberté d'association"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La liberté d'expression permet à chacun d'exprimer ses idées et ses opinions, par la parole, l'écrit ou l'image. Elle est garantie par la Déclaration des droits de l'homme et du citoyen de 1789, mais la loi en fixe des limites, comme l'interdiction de l'injure et de la diffamation."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle proposition est correcte la liberte d expression",
+  "prompt": "Quelle proposition est correcte ? La liberté d'expression :",
+  "themeKey": "principes",
+  "subTheme": "libertes",
+  "options": [
+   "Permet de dire absolument tout, sans aucune limite",
+   "Est réservée aux journalistes",
+   "Est garantie, mais la loi fixe des limites (injure, diffamation, incitation à la haine)",
+   "N'existe que pendant les campagnes électorales"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La liberté d'expression est un droit fondamental garanti à tous, mais elle n'est pas absolue : la loi interdit l'injure, la diffamation, l'incitation à la haine ou à la violence. On peut donc critiquer et débattre librement, dans le respect de ces limites."
+  },
+  "review": false
+ },
+ {
+  "key": "quelles sont les couleurs du drapeau francais",
+  "prompt": "Quelles sont les couleurs du drapeau français ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Bleu, blanc, rouge",
+   "Bleu, jaune, rouge",
+   "Vert, blanc, rouge",
+   "Bleu, blanc, vert"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le drapeau français est bleu, blanc, rouge, dans cet ordre depuis la hampe. Le blanc était la couleur du roi, le bleu et le rouge celles de Paris : leur réunion date de la Révolution française. Ce drapeau est l'emblème national selon l'article 2 de la Constitution."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce qui est traditionnellement organise sur les champs elysees le 14 juillet pour celebrer la fete nationale",
+  "prompt": "Qu'est ce qui est traditionnellement organisé sur les Champs Élysées le 14 juillet pour célébrer la fête nationale ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Un carnaval",
+   "Une course cycliste",
+   "Un grand concert",
+   "Un défilé militaire"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Chaque 14 juillet, un défilé militaire descend les Champs-Élysées à Paris, en présence du président de la République. Cette tradition célèbre la fête nationale ; des feux d'artifice et des bals sont aussi organisés partout en France."
+  },
+  "review": false
+ },
+ {
+  "key": "qui est marianne",
+  "prompt": "Qui est Marianne ?",
+  "themeKey": "principes",
+  "subTheme": "devise_symboles",
+  "options": [
+   "Une figure féminine qui symbolise la République française",
+   "La première présidente de l'Assemblée nationale",
+   "Une reine de France",
+   "L'épouse de Napoléon Bonaparte"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Marianne est la figure féminine qui symbolise la République française et ses valeurs. Coiffée d'un bonnet phrygien, symbole de liberté, son buste est présent dans les mairies et son visage figure sur les timbres et certaines pièces de monnaie."
+  },
+  "review": false
+ },
+ {
+  "key": "une personne peut elle changer librement de religion",
+  "prompt": "Une personne peut-elle changer librement de religion ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Non, la religion est inscrite à l'état civil",
+   "Oui, mais avec l'accord de sa famille",
+   "Oui, la liberté de conscience garantit le droit de croire, de ne pas croire ou de changer de religion",
+   "Non, sauf autorisation d'un juge"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La liberté de conscience, garantie par la laïcité, permet à chacun de croire ou de ne pas croire, de changer de religion ou de ne pas en avoir. L'État n'enregistre pas la religion des personnes et personne ne peut l'imposer, pas même la famille."
+  },
+  "review": false
+ },
+ {
+  "key": "la france est une republique indivisible democratique et sociale completez cette phrase extraite de l article 1er de la constitution",
+  "prompt": "\"La France est une République indivisible, ..., démocratique et sociale\". Complétez cette phrase extraite de l'article 1er de la Constitution :",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "libre",
+   "laïque",
+   "unie",
+   "solidaire"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'article 1er de la Constitution de 1958 proclame : « La France est une République indivisible, laïque, démocratique et sociale ». La laïcité signifie que l'État est neutre envers les religions et garantit la liberté de conscience de chacun."
+  },
+  "review": false
+ },
+ {
+  "key": "que permet le principe de laicite",
+  "prompt": "Que permet le principe de laïcité ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "La liberté de croire ou de ne pas croire, avec un État neutre envers toutes les religions",
+   "L'interdiction de toute religion en France",
+   "L'obligation de déclarer sa religion à la mairie",
+   "Le financement des lieux de culte par l'État"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La laïcité garantit la liberté de conscience : chacun peut croire, ne pas croire et pratiquer librement sa religion dans le respect de l'ordre public. En contrepartie, l'État est neutre : depuis la loi de 1905, il ne reconnaît ni ne finance aucun culte."
+  },
+  "review": false
+ },
+ {
+  "key": "un enfant peut il refuser d aller a l ecole pour une raison religieuse",
+  "prompt": "Un enfant peut-il refuser d’aller à l’école pour une raison religieuse ?",
+  "themeKey": "principes",
+  "subTheme": "laicite",
+  "options": [
+   "Oui, avec l'accord de ses parents",
+   "Non, l'instruction est obligatoire pour tous les enfants de 3 à 16 ans",
+   "Oui, la liberté religieuse le permet",
+   "Non, sauf si le maire l'autorise"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "En France, l'instruction est obligatoire pour tous les enfants de 3 à 16 ans, filles et garçons. Aucun motif religieux ne permet de s'y soustraire : la loi s'applique à tous de la même façon, c'est un principe de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que le pouvoir executif le pouvoir",
+  "prompt": "Qu'est-ce que le pouvoir exécutif ? Le pouvoir :",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "De voter les lois",
+   "De juger les conflits",
+   "De faire appliquer les lois",
+   "De réviser la Constitution"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Le pouvoir exécutif est le pouvoir de faire appliquer (exécuter) les lois et de conduire la politique de la nation. En France, il est exercé par le président de la République et le Gouvernement. Voter les lois relève du pouvoir législatif, juger du pouvoir judiciaire."
+  },
+  "review": false
+ },
+ {
+  "key": "les dirigeants sont elus par les citoyens dans",
+  "prompt": "Les dirigeants sont élus par les citoyens dans :",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Une démocratie",
+   "Une monarchie absolue",
+   "Une dictature",
+   "Un empire"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Dans une démocratie, le pouvoir appartient au peuple : les citoyens choisissent leurs dirigeants par des élections libres. Dans une monarchie absolue ou une dictature, le pouvoir est détenu par une seule personne, sans élection libre."
+  },
+  "review": false
+ },
+ {
+  "key": "qui doit respecter la loi",
+  "prompt": "Qui doit respecter la loi ?",
+  "themeKey": "institutions",
+  "subTheme": "justice",
+  "options": [
+   "Seulement les citoyens français",
+   "Seulement les personnes majeures",
+   "Seulement les fonctionnaires",
+   "Tout le monde, y compris l'État et les élus"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La loi s'applique à toutes les personnes présentes sur le territoire français : citoyens, étrangers, mineurs, élus et même l'État. C'est le principe de l'État de droit : nul n'est au-dessus de la loi."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role de l autorite judiciaire",
+  "prompt": "Quel est le rôle de l'autorité judiciaire ?",
+  "themeKey": "institutions",
+  "subTheme": "justice",
+  "options": [
+   "Voter les lois",
+   "Faire respecter la loi en jugeant les litiges et les infractions",
+   "Contrôler le budget de l'État",
+   "Diriger les préfectures"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "L'autorité judiciaire fait respecter la loi : elle juge les conflits entre personnes et sanctionne les infractions. La Constitution en fait aussi la gardienne de la liberté individuelle. Elle est indépendante des pouvoirs exécutif et législatif."
+  },
+  "review": false
+ },
+ {
+  "key": "quel pouvoir detient un juge le pouvoir",
+  "prompt": "Quel pouvoir détient un juge ? Le pouvoir :",
+  "themeKey": "institutions",
+  "subTheme": "justice",
+  "options": [
+   "Judiciaire",
+   "Exécutif",
+   "Législatif",
+   "Municipal"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le juge détient le pouvoir judiciaire : il applique la loi pour trancher les litiges et punir les infractions. Ce pouvoir est séparé du pouvoir exécutif (qui applique les lois) et du pouvoir législatif (qui les vote), selon le principe de la séparation des pouvoirs."
+  },
+  "review": false
+ },
+ {
+  "key": "l autorite judiciaire est exercee par",
+  "prompt": "L'autorité judiciaire est exercée par :",
+  "themeKey": "institutions",
+  "subTheme": "justice",
+  "options": [
+   "Les préfets",
+   "Les députés",
+   "Les magistrats (juges et procureurs)",
+   "Les avocats"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'autorité judiciaire est exercée par les magistrats : les juges, qui rendent les décisions de justice, et les procureurs, qui défendent les intérêts de la société. Les avocats, eux, conseillent et défendent les parties, mais ne rendent pas la justice."
+  },
+  "review": false
+ },
+ {
+  "key": "quand sont elus les senateurs",
+  "prompt": "Quand sont élus les sénateurs ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Tous les 5 ans, en même temps que les députés",
+   "Tous les 3 ans, pour renouveler la moitié du Sénat",
+   "Tous les 6 ans, tous en même temps",
+   "Tous les 7 ans"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les sénateurs sont élus pour un mandat de 6 ans, mais le Sénat est renouvelé par moitié tous les 3 ans. Ils sont élus au suffrage universel indirect, par de grands électeurs (députés, conseillers régionaux et départementaux, représentants des communes)."
+  },
+  "review": true
+ },
+ {
+  "key": "qui est elu lors des elections presidentielles",
+  "prompt": "Qui est élu lors des élections présidentielles ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Le Premier ministre",
+   "Les députés",
+   "Les sénateurs",
+   "Le président de la République"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "L'élection présidentielle permet d'élire le président de la République, au suffrage universel direct, pour un mandat de 5 ans. Le Premier ministre, lui, n'est pas élu : il est nommé par le président de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "a partir de quel age a t on le droit de voter",
+  "prompt": "À partir de quel âge a-t-on le droit de voter ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "18 ans",
+   "16 ans",
+   "21 ans",
+   "25 ans"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "On peut voter en France à partir de 18 ans, l'âge de la majorité. Il faut aussi être de nationalité française, jouir de ses droits civiques et être inscrit sur les listes électorales. La majorité électorale est passée de 21 à 18 ans en 1974."
+  },
+  "review": false
+ },
+ {
+  "key": "pour combien de temps est elu le president de la republique francaise",
+  "prompt": "Pour combien de temps est élu le président de la République française ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "4 ans",
+   "5 ans",
+   "7 ans",
+   "6 ans"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le président de la République est élu pour 5 ans au suffrage universel direct : c'est le quinquennat, adopté par référendum en 2000. Avant cette réforme, le mandat présidentiel durait 7 ans (le septennat)."
+  },
+  "review": false
+ },
+ {
+  "key": "pour combien de temps sont elus les deputes",
+  "prompt": "Pour combien de temps sont élus les députés ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "4 ans",
+   "6 ans",
+   "5 ans",
+   "7 ans"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les députés sont élus pour 5 ans au suffrage universel direct, lors des élections législatives. Ils siègent à l'Assemblée nationale. Leur mandat peut être écourté si le président de la République dissout l'Assemblée."
+  },
+  "review": false
+ },
+ {
+  "key": "qui possede le pouvoir executif",
+  "prompt": "Qui possède le pouvoir exécutif ?",
+  "themeKey": "institutions",
+  "subTheme": "president_executif",
+  "options": [
+   "Le président de la République et le Gouvernement",
+   "L'Assemblée nationale",
+   "Le Sénat",
+   "Le Conseil constitutionnel"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "En France, le pouvoir exécutif est partagé entre le président de la République, chef de l'État, et le Gouvernement, dirigé par le Premier ministre. Il fait appliquer les lois et conduit la politique de la nation. Le Parlement, lui, détient le pouvoir législatif."
+  },
+  "review": false
+ },
+ {
+  "key": "que signifie suffrage universel",
+  "prompt": "Que signifie « suffrage universel » ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Seuls les hommes ont le droit de voter",
+   "Seules les personnes qui paient des impôts peuvent voter",
+   "Le vote est obligatoire pour tous",
+   "Tous les citoyens majeurs ont le droit de voter, sans condition de richesse ou de sexe"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le suffrage universel signifie que tous les citoyens majeurs peuvent voter, quels que soient leur sexe, leur revenu ou leur origine. Le suffrage universel masculin date de 1848 ; les femmes ont obtenu le droit de vote en 1944."
+  },
+  "review": false
+ },
+ {
+  "key": "concernant les partis politiques quelle proposition est correcte",
+  "prompt": "Concernant les partis politiques, quelle proposition est correcte ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Ils doivent être autorisés par le président de la République",
+   "Ils se forment et exercent leur activité librement",
+   "Un seul parti est autorisé en France",
+   "Ils sont dirigés par l'État"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Selon l'article 4 de la Constitution, les partis politiques se forment et exercent leur activité librement : c'est le pluralisme, essentiel en démocratie. Ils concourent à l'expression du suffrage et doivent respecter les principes de la souveraineté nationale et de la démocratie."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role des deputes",
+  "prompt": "Quel est le rôle des députés ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Diriger les régions",
+   "Nommer le Premier ministre",
+   "Voter les lois et contrôler l'action du Gouvernement",
+   "Rendre la justice"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Les députés, qui siègent à l'Assemblée nationale, votent les lois et contrôlent l'action du Gouvernement. Ils peuvent aussi proposer des lois et renverser le Gouvernement par une motion de censure. Le Premier ministre est nommé par le président de la République."
+  },
+  "review": false
+ },
+ {
+  "key": "qui possede le pouvoir legislatif",
+  "prompt": "Qui possède le pouvoir législatif ?",
+  "themeKey": "institutions",
+  "subTheme": "parlement_lois",
+  "options": [
+   "Le Parlement (Assemblée nationale et Sénat)",
+   "Le président de la République",
+   "Le Gouvernement",
+   "Le Conseil d'État"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Le pouvoir législatif, c'est-à-dire le pouvoir de voter les lois, appartient au Parlement, composé de deux chambres : l'Assemblée nationale et le Sénat. Le président et le Gouvernement détiennent le pouvoir exécutif, chargé d'appliquer ces lois."
+  },
+  "review": false
+ },
+ {
+  "key": "qui elit les deputes",
+  "prompt": "Qui élit les députés ?",
+  "themeKey": "institutions",
+  "subTheme": "democratie_elections",
+  "options": [
+   "Les maires",
+   "Les sénateurs",
+   "Les conseillers régionaux",
+   "Les citoyens français, au suffrage universel direct"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Les députés sont élus directement par les citoyens français, au suffrage universel direct, lors des élections législatives, pour 5 ans. Ce sont les sénateurs qui, à l'inverse, sont élus au suffrage indirect par de grands électeurs."
+  },
+  "review": false
+ }
+]

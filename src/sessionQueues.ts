@@ -1,5 +1,5 @@
-import type { Question, ThemeKey } from './lib/types';
-import { QUESTIONS, byId, byTheme, situations, bucketOf } from './lib/content';
+import type { Mention, Question, ThemeKey } from './lib/types';
+import { BANKS, byId, situations, bucketOf, inMention } from './lib/content';
 import { drawPractice } from './lib/draw';
 import { getState } from './lib/store';
 import { isDue } from './lib/scheduler';
@@ -13,26 +13,25 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-/** cartes FSRS dues aujourd'hui */
-export function dueQuestions(): Question[] {
+/** cartes FSRS dues aujourd'hui, dans le périmètre de la mention active */
+export function dueQuestions(mention: Mention): Question[] {
   const s = getState();
   return Object.entries(s.cards)
     .filter(([, c]) => isDue(c))
     .map(([qid]) => byId.get(qid)!)
-    .filter(Boolean);
+    .filter((q) => q && inMention(q, mention));
 }
 
 /**
- * La « séance du jour » (handoff §3b) : les cartes dues d'abord, complétées
- * par le tirage ciblé (1 − précision) × poids examen. Le remplissage est
- * diversifié en round-robin par bucket pour éviter une séance monothème.
+ * La « séance du jour » : cartes dues d'abord, complétées par le tirage
+ * ciblé de la mention, diversifié en round-robin par bucket.
  */
-export function buildDailyQueue(goal: number): Question[] {
+export function buildDailyQueue(mention: Mention, goal: number): Question[] {
   const s = getState();
-  const due = shuffle(dueQuestions()).slice(0, goal);
+  const due = shuffle(dueQuestions(mention)).slice(0, goal);
   const dueIds = new Set(due.map((q) => q.id));
 
-  const pool = drawPractice(s.attempts, goal * 3, undefined).filter((q) => !dueIds.has(q.id));
+  const pool = drawPractice(s.attempts, goal * 3, mention).filter((q) => !dueIds.has(q.id));
   const byBucket = new Map<string, Question[]>();
   for (const q of pool) {
     const b = bucketOf(q);
@@ -48,15 +47,16 @@ export function buildDailyQueue(goal: number): Question[] {
   return [...due, ...fill].slice(0, goal);
 }
 
-/** séance ciblée sur un bucket (sous-thème ou principe) — lignes « ce qui vous coûte » */
-export function bucketQueue(bucket: string, size = 10): Question[] {
-  return shuffle(QUESTIONS.filter((q) => bucketOf(q) === bucket)).slice(0, size);
+/** séance ciblée sur un bucket (sous-thème ou principe) de la mention active */
+export function bucketQueue(mention: Mention, bucket: string, size = 10): Question[] {
+  const pool = [...BANKS[mention].connaissance, ...situations].filter(
+    (q) => bucketOf(q) === bucket,
+  );
+  return shuffle(pool).slice(0, size);
 }
 
-export function themeQueue(theme: ThemeKey | 'situations', size = 10): Question[] {
+export function themeQueue(mention: Mention, theme: ThemeKey | 'situations', size = 10): Question[] {
   const s = getState();
   if (theme === 'situations') return shuffle(situations).slice(0, size);
-  return drawPractice(s.attempts, size, theme);
+  return drawPractice(s.attempts, size, mention, theme);
 }
-
-export { byTheme };

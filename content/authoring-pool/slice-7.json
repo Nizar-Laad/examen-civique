@@ -1,0 +1,665 @@
+[
+ {
+  "key": "quelle guerre a eu lieu entre 1914 et 1918",
+  "prompt": "Quelle guerre a eu lieu entre 1914 et 1918 ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "La Seconde Guerre mondiale",
+   "La Première Guerre mondiale",
+   "La guerre de 1870",
+   "La guerre d'Algérie"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La Première Guerre mondiale a eu lieu de 1914 à 1918. Elle s'est terminée par l'armistice du 11 novembre 1918, une date commémorée chaque année en France. La Seconde Guerre mondiale, elle, a eu lieu de 1939 à 1945."
+  },
+  "review": false
+ },
+ {
+  "key": "pourquoi l annee 1958 est importante pour la france",
+  "prompt": "Pourquoi l’année 1958 est importante pour la France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "reperes_historiques",
+  "options": [
+   "C'est la fin de la Seconde Guerre mondiale",
+   "C'est l'année de l'abolition de la peine de mort",
+   "C'est la naissance de la Ve République",
+   "C'est l'année où les femmes ont voté pour la première fois"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "En 1958, la Constitution de la Ve République est adoptée (4 octobre 1958), sous l'impulsion du général de Gaulle. C'est le régime politique actuel de la France. La fin de la Seconde Guerre mondiale date de 1945 et l'abolition de la peine de mort de 1981."
+  },
+  "review": false
+ },
+ {
+  "key": "quel fleuve coule en france",
+  "prompt": "Quel fleuve coule en France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "La Loire",
+   "Le Danube",
+   "Le Tage",
+   "Le Pô"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La Loire est le plus long fleuve de France. Les autres grands fleuves français sont la Seine, le Rhône, la Garonne et le Rhin. Le Danube coule en Europe centrale, le Tage en Espagne et au Portugal, et le Pô en Italie."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle ville est francaise",
+  "prompt": "Quelle ville est française ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Genève",
+   "Bruxelles",
+   "Lyon",
+   "Turin"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Lyon est une grande ville française, située au confluent du Rhône et de la Saône. C'est la troisième ville de France par sa population. Genève est en Suisse, Bruxelles en Belgique et Turin en Italie."
+  },
+  "review": false
+ },
+ {
+  "key": "quel ocean borde la cote ouest francaise",
+  "prompt": "Quel océan borde la côte ouest française ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "L'océan Pacifique",
+   "L'océan Atlantique",
+   "L'océan Indien",
+   "L'océan Arctique"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La côte ouest de la France est bordée par l'océan Atlantique, par exemple à Bordeaux, Nantes ou La Rochelle. Au nord se trouvent la Manche et la mer du Nord, et au sud-est la mer Méditerranée."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que paris",
+  "prompt": "Qu'est-ce que Paris ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "La capitale de la France",
+   "Un fleuve français",
+   "Une région de montagne",
+   "Un grand port de la Méditerranée"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Paris est la capitale de la France. C'est la ville la plus peuplée du pays, où siègent le Président de la République, le Gouvernement et le Parlement. Elle est traversée par la Seine."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la capitale de la france",
+  "prompt": "Quelle est la capitale de la France ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Lyon",
+   "Marseille",
+   "Bordeaux",
+   "Paris"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Paris est la capitale de la France depuis des siècles. C'est là que se trouvent les principales institutions du pays, comme le palais de l'Élysée et l'Assemblée nationale. Lyon, Marseille et Bordeaux sont d'autres grandes villes françaises."
+  },
+  "review": false
+ },
+ {
+  "key": "sur quel continent se situe la france metropolitaine",
+  "prompt": "Sur quel continent se situe la France métropolitaine ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "L'Asie",
+   "L'Europe",
+   "L'Afrique",
+   "L'Amérique"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "La France métropolitaine se situe en Europe, à l'ouest du continent. Elle a des frontières avec la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, Monaco, l'Espagne et Andorre. Les territoires d'outre-mer, eux, se trouvent sur d'autres continents et océans."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle ville est un grand port maritime",
+  "prompt": "Quelle ville est un grand port maritime ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Lyon",
+   "Toulouse",
+   "Marseille",
+   "Dijon"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Marseille, située au bord de la mer Méditerranée, est le premier port maritime de France. Le Havre, sur la Manche, est un autre grand port. Lyon, Toulouse et Dijon sont des villes de l'intérieur du pays, sans accès à la mer."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle est la mer au sud de la france metropolitaine",
+  "prompt": "Quelle est la mer au sud de la France métropolitaine ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "La mer du Nord",
+   "La mer Méditerranée",
+   "La Manche",
+   "La mer Baltique"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Au sud de la France métropolitaine se trouve la mer Méditerranée, qui borde des villes comme Marseille, Nice ou Montpellier. La Manche et la mer du Nord sont au nord du pays, et la mer Baltique se situe en Europe du Nord."
+  },
+  "review": false
+ },
+ {
+  "key": "quelle ville est situee au bord de la mer mediterranee",
+  "prompt": "Quelle ville est située au bord de la mer Méditerranée ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Nice",
+   "Bordeaux",
+   "Lille",
+   "Strasbourg"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Nice est située sur la Côte d'Azur, au bord de la mer Méditerranée, comme Marseille et Montpellier. Bordeaux est proche de l'océan Atlantique, Lille se trouve au nord du pays et Strasbourg à l'est, près de l'Allemagne."
+  },
+  "review": false
+ },
+ {
+  "key": "ou se situe la corse",
+  "prompt": "Où se situe la Corse ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "geographie",
+  "options": [
+   "Dans l'océan Atlantique",
+   "Dans la Manche",
+   "Dans la mer du Nord",
+   "Dans la mer Méditerranée"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "La Corse est une île française située dans la mer Méditerranée, au sud-est de la France métropolitaine. On l'appelle « l'île de Beauté ». C'est là qu'est né Napoléon Bonaparte, à Ajaccio."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait marc chagall",
+  "prompt": "Qui était Marc Chagall ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Un homme politique",
+   "Un peintre",
+   "Un musicien",
+   "Un sportif"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Marc Chagall (1887-1985) était un peintre d'origine russe qui a obtenu la nationalité française. Il est célèbre pour ses tableaux poétiques et colorés, et il a peint le plafond de l'Opéra Garnier à Paris en 1964."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait josephine baker",
+  "prompt": "Qui était Joséphine Baker ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Une chanteuse et danseuse, résistante, entrée au Panthéon",
+   "Une reine de France",
+   "Une scientifique, prix Nobel de physique",
+   "Une championne olympique française"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Joséphine Baker (1906-1975) était une artiste, chanteuse et danseuse née aux États-Unis et devenue française. Elle s'est engagée dans la Résistance pendant la Seconde Guerre mondiale et a lutté contre le racisme. Elle est entrée au Panthéon en 2021."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait une chanteuse francaise celebre",
+  "prompt": "Qui était une chanteuse française célèbre ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Céline Dion",
+   "Maria Callas",
+   "Édith Piaf",
+   "Madonna"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Édith Piaf (1915-1963) est une chanteuse française mondialement célèbre, connue pour des chansons comme « La Vie en rose » et « Non, je ne regrette rien ». Céline Dion est canadienne, Maria Callas était grecque et américaine, et Madonna est américaine."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce que le louvre",
+  "prompt": "Qu'est-ce que le Louvre ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": [
+   "Une cathédrale",
+   "Un théâtre",
+   "Une gare",
+   "Un musée"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le Louvre est un musée situé à Paris, dans un ancien palais royal. C'est l'un des plus grands musées du monde : on peut y voir notamment « La Joconde » de Léonard de Vinci. Sa pyramide de verre est devenue un symbole célèbre."
+  },
+  "review": false
+ },
+ {
+  "key": "qui etait jean de la fontaine",
+  "prompt": "Qui était Jean de la Fontaine ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "personnages",
+  "options": [
+   "Un écrivain célèbre pour ses fables",
+   "Un peintre impressionniste",
+   "Un roi de France",
+   "Un savant qui a découvert un vaccin"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Jean de La Fontaine (1621-1695) était un écrivain et poète français du XVIIe siècle. Il est célèbre pour ses Fables, comme « Le Corbeau et le Renard » ou « La Cigale et la Fourmi », que les enfants apprennent encore à l'école."
+  },
+  "review": false
+ },
+ {
+  "key": "quel ecrivain est francais",
+  "prompt": "Quel écrivain est français ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": [
+   "William Shakespeare",
+   "Victor Hugo",
+   "Miguel de Cervantès",
+   "Johann Wolfgang von Goethe"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Victor Hugo (1802-1885) est un écrivain français, auteur des « Misérables » et de « Notre-Dame de Paris ». Il est enterré au Panthéon. Shakespeare était anglais, Cervantès espagnol et Goethe allemand."
+  },
+  "review": false
+ },
+ {
+  "key": "dans quelle ville se trouve la tour eiffel",
+  "prompt": "Dans quelle ville se trouve la tour Eiffel ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": [
+   "Marseille",
+   "Lyon",
+   "Paris",
+   "Lille"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "La tour Eiffel se trouve à Paris, au bord de la Seine. Elle a été construite par Gustave Eiffel pour l'Exposition universelle de 1889. C'est l'un des monuments les plus visités du monde et un symbole de la France."
+  },
+  "review": false
+ },
+ {
+  "key": "quand celebre t on noel",
+  "prompt": "Quand célèbre-t-on Noël ?",
+  "themeKey": "histoire_culture",
+  "subTheme": "culture_patrimoine",
+  "options": [
+   "Le 25 décembre",
+   "Le 1er janvier",
+   "Le 14 juillet",
+   "Le 1er novembre"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Noël est célébré le 25 décembre. C'est une fête d'origine chrétienne devenue aussi une fête familiale, et c'est un jour férié en France. Le 1er janvier est le jour de l'An, le 14 juillet la fête nationale et le 1er novembre la Toussaint."
+  },
+  "review": false
+ },
+ {
+  "key": "quel numero d urgence permet d appeler les pompiers",
+  "prompt": "Quel numéro d'urgence permet d'appeler les pompiers ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "Le 15",
+   "Le 17",
+   "Le 115",
+   "Le 18"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le 18 permet d'appeler les pompiers, par exemple en cas d'incendie ou d'accident. Le 15 correspond au SAMU (urgences médicales), le 17 à la police et le 115 au Samu social pour les personnes sans abri. Le 112 est le numéro d'urgence européen."
+  },
+  "review": false
+ },
+ {
+  "key": "apres avoir obtenu le permis de conduire que faut il faire pour pouvoir conduire sa voiture",
+  "prompt": "Après avoir obtenu le permis de conduire, que faut-il faire pour pouvoir conduire sa voiture ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "Repasser l'examen du code chaque année",
+   "Assurer son véhicule",
+   "Demander une autorisation à la mairie",
+   "Passer une visite médicale tous les ans"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Pour circuler, tout véhicule doit être assuré : l'assurance de responsabilité civile est obligatoire. Elle couvre les dommages causés aux autres en cas d'accident. Conduire sans assurance est un délit puni par la loi. Le véhicule doit aussi être immatriculé (carte grise)."
+  },
+  "review": false
+ },
+ {
+  "key": "a quelles conditions un mariage est il reconnu juridiquement",
+  "prompt": "À quelles conditions un mariage est-il reconnu juridiquement ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "Il doit être signé devant un notaire",
+   "Il doit être célébré uniquement de façon religieuse",
+   "Il doit être célébré à la mairie par un officier de l'état civil",
+   "Il doit être déclaré à la préfecture"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "En France, seul le mariage civil, célébré à la mairie par un officier de l'état civil, a une valeur juridique. Les deux époux doivent y consentir librement. Une cérémonie religieuse est possible, mais seulement après le mariage civil, et elle n'a pas de valeur légale."
+  },
+  "review": false
+ },
+ {
+  "key": "quand faut il declarer son enfant au service d etat civil de la mairie",
+  "prompt": "Quand faut-il déclarer son enfant au service d'état civil de la mairie ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "Dans les 5 jours suivant la naissance",
+   "Dans le mois suivant la naissance",
+   "Avant le premier anniversaire",
+   "Dans les 24 heures"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "La déclaration de naissance est obligatoire et doit être faite dans les 5 jours qui suivent la naissance, à la mairie du lieu de naissance. Elle permet d'établir l'acte de naissance de l'enfant. Passé ce délai, il faut une décision du juge pour régulariser."
+  },
+  "review": false
+ },
+ {
+  "key": "le travail non declare est",
+  "prompt": "Le travail non déclaré est :",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": [
+   "Autorisé pour les missions de moins de trois mois",
+   "Interdit et puni par la loi",
+   "Toléré pour les étudiants",
+   "Autorisé si l'employeur et le salarié sont d'accord"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Le travail non déclaré, appelé aussi « travail au noir », est interdit par la loi et sanctionné pénalement. Il prive le salarié de ses droits : protection sociale, retraite, assurance chômage, accidents du travail. L'employeur doit déclarer chaque salarié avant l'embauche."
+  },
+  "review": false
+ },
+ {
+  "key": "que doit faire un employeur pour fixer un salaire",
+  "prompt": "Que doit faire un employeur pour fixer un salaire ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": [
+   "Respecter au minimum le SMIC et la convention collective",
+   "Demander une autorisation à la préfecture",
+   "Payer uniquement en espèces",
+   "Verser le même salaire à tous les salariés de l'entreprise"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "L'employeur fixe le salaire avec le salarié, mais il doit respecter le salaire minimum légal, le SMIC, ainsi que la convention collective applicable. Il doit aussi respecter l'égalité de rémunération entre les femmes et les hommes pour un même travail."
+  },
+  "review": false
+ },
+ {
+  "key": "qui est aide par france travail",
+  "prompt": "Qui est aidé par France Travail ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": [
+   "Uniquement les retraités",
+   "Uniquement les fonctionnaires",
+   "Les personnes qui cherchent un emploi",
+   "Uniquement les chefs d'entreprise"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "France Travail (anciennement Pôle emploi) est le service public de l'emploi. Il accompagne les personnes qui cherchent un emploi : inscription, conseils, formations et versement des allocations chômage. Il aide aussi les entreprises à recruter."
+  },
+  "review": false
+ },
+ {
+  "key": "a partir de quel age un mineur peut il travailler",
+  "prompt": "À partir de quel âge un mineur peut-il travailler ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "travail_emploi",
+  "options": [
+   "14 ans",
+   "16 ans",
+   "17 ans",
+   "18 ans"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "En France, l'âge minimum pour travailler est de 16 ans, car l'instruction est obligatoire jusqu'à cet âge. Des exceptions existent : dès 14 ans, un jeune peut faire des travaux légers pendant les vacances scolaires, avec l'autorisation de l'inspection du travail."
+  },
+  "review": false
+ },
+ {
+  "key": "qu est ce qu un numero d urgence",
+  "prompt": "Qu’est-ce qu’un numéro d’urgence ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "Un numéro gratuit pour joindre les secours à tout moment",
+   "Un numéro payant pour prendre rendez-vous chez le médecin",
+   "Un numéro réservé aux entreprises",
+   "Un numéro pour contacter sa mairie"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Un numéro d'urgence est un numéro de téléphone gratuit, joignable 24 heures sur 24, qui permet d'obtenir rapidement de l'aide en cas de danger. Les principaux sont le 15 (SAMU), le 17 (police), le 18 (pompiers) et le 112 (numéro d'urgence européen)."
+  },
+  "review": false
+ },
+ {
+  "key": "en cas de probleme de sante non urgent a qui faut il s adresser en premier",
+  "prompt": "En cas de problème de santé non urgent, à qui faut-il s’adresser en premier ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": [
+   "Aux urgences de l'hôpital",
+   "Aux pompiers",
+   "À son médecin traitant",
+   "Au SAMU en appelant le 15"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Pour un problème de santé qui n'est pas urgent, il faut d'abord consulter son médecin traitant, généralement un médecin généraliste. C'est lui qui soigne, conseille et oriente si besoin vers un spécialiste. Les urgences et le SAMU sont réservés aux situations graves."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est le role du medecin traitant",
+  "prompt": "Quel est le rôle du médecin traitant ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": [
+   "Réaliser les opérations chirurgicales",
+   "Vendre des médicaments",
+   "Gérer les remboursements de la banque",
+   "Suivre régulièrement le patient et coordonner ses soins"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "Le médecin traitant est le médecin que l'on choisit et que l'on déclare à l'Assurance maladie. Il assure le suivi médical régulier, oriente vers des spécialistes si nécessaire et coordonne le parcours de soins. Le déclarer permet d'être mieux remboursé."
+  },
+  "review": false
+ },
+ {
+  "key": "dans quelles situations doit on se rendre aux urgences de l hopital",
+  "prompt": "Dans quelles situations doit-on se rendre aux urgences de l'hôpital ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": [
+   "En cas de problème de santé grave et soudain",
+   "Pour renouveler une ordonnance",
+   "Pour un simple rhume",
+   "Pour obtenir un certificat médical pour le sport"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Les urgences de l'hôpital sont réservées aux problèmes de santé graves et soudains : accident, blessure importante, douleur intense, malaise. Pour les problèmes non urgents, il faut consulter son médecin traitant. En cas de doute, on peut appeler le 15."
+  },
+  "review": false
+ },
+ {
+  "key": "quel est l objectif des vaccinations obligatoires",
+  "prompt": "Quel est l’objectif des vaccinations obligatoires ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "sante_protection_sociale",
+  "options": [
+   "Réduire le prix des médicaments",
+   "Protéger la santé de chacun et éviter la propagation des maladies",
+   "Contrôler l'identité des habitants",
+   "Permettre de voyager sans passeport"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Les vaccinations obligatoires protègent la personne vaccinée contre des maladies graves et empêchent ces maladies de se propager dans la population. C'est une mesure de santé publique : les vaccins obligatoires sont exigés pour inscrire un enfant à l'école ou en crèche."
+  },
+  "review": false
+ },
+ {
+  "key": "l autorite parentale prevoit l obligation",
+  "prompt": "L'autorité parentale prévoit l'obligation :",
+  "themeKey": "vivre_societe",
+  "subTheme": "vie_quotidienne_demarches",
+  "options": [
+   "De donner de l'argent de poche à l'enfant",
+   "De choisir le futur métier de l'enfant",
+   "De protéger l'enfant et d'assurer son éducation",
+   "De laisser l'enfant décider de tout"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "L'autorité parentale est un ensemble de droits et de devoirs des parents, prévu par le Code civil. Elle a pour but l'intérêt de l'enfant : les parents doivent le protéger, veiller à sa santé, sa sécurité et sa moralité, et assurer son éducation jusqu'à sa majorité."
+  },
+  "review": false
+ },
+ {
+  "key": "pour qui l ecole est elle obligatoire",
+  "prompt": "Pour qui l'école est-elle obligatoire ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": [
+   "Uniquement pour les garçons",
+   "Uniquement pour les enfants de nationalité française",
+   "Pour les enfants de 6 à 14 ans",
+   "Pour tous les enfants de 3 à 16 ans vivant en France"
+  ],
+  "correctIndex": 3,
+  "explanation": {
+   "fr": "En France, l'instruction est obligatoire pour tous les enfants de 3 à 16 ans qui vivent sur le territoire, filles et garçons, quelle que soit leur nationalité. L'école publique est gratuite et laïque. De 16 à 18 ans, les jeunes ont une obligation de formation."
+  },
+  "review": false
+ },
+ {
+  "key": "quel diplome obtient on a la fin du lycee",
+  "prompt": "Quel diplôme obtient-on à la fin du lycée ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": [
+   "Le baccalauréat",
+   "Le brevet des collèges",
+   "La licence",
+   "Le master"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "À la fin du lycée, les élèves passent le baccalauréat, souvent appelé « le bac ». Ce diplôme permet de poursuivre des études supérieures. Le brevet s'obtient à la fin du collège, tandis que la licence et le master sont des diplômes universitaires."
+  },
+  "review": false
+ },
+ {
+  "key": "dans quels etablissements scolaires vont les eleves apres l ecole elementaire",
+  "prompt": "Dans quels établissements scolaires vont les élèves après l'école élémentaire ?",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": [
+   "À l'université",
+   "Au collège",
+   "Au lycée",
+   "À l'école maternelle"
+  ],
+  "correctIndex": 1,
+  "explanation": {
+   "fr": "Après l'école élémentaire, les élèves entrent au collège, de la 6e à la 3e, vers l'âge de 11 ans. Ils vont ensuite au lycée, puis éventuellement à l'université. L'école maternelle, elle, accueille les enfants avant l'école élémentaire, dès 3 ans."
+  },
+  "review": false
+ },
+ {
+  "key": "un enfant inscrit a l ecole",
+  "prompt": "Un enfant inscrit à l'école :",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": [
+   "Doit être assidu et aller en classe tous les jours d'école",
+   "Peut s'absenter librement si ses parents sont d'accord",
+   "Ne va à l'école que le matin",
+   "Choisit lui-même les cours qu'il veut suivre"
+  ],
+  "correctIndex": 0,
+  "explanation": {
+   "fr": "Un enfant inscrit à l'école doit y aller régulièrement : c'est l'obligation d'assiduité. Toute absence doit être justifiée auprès de l'école. Les parents qui ne respectent pas cette obligation peuvent être sanctionnés, car l'instruction est un droit et un devoir."
+  },
+  "review": false
+ },
+ {
+  "key": "les enfants qui ne parlent pas francais",
+  "prompt": "Les enfants qui ne parlent pas français :",
+  "themeKey": "vivre_societe",
+  "subTheme": "education",
+  "options": [
+   "Ne peuvent pas aller à l'école",
+   "Doivent attendre de parler français pour s'inscrire",
+   "Sont scolarisés et aidés pour apprendre le français",
+   "Vont dans des écoles réservées aux étrangers"
+  ],
+  "correctIndex": 2,
+  "explanation": {
+   "fr": "Tous les enfants vivant en France doivent être scolarisés, même s'ils ne parlent pas encore français. L'école les accueille et leur propose un accompagnement spécifique pour apprendre la langue, par exemple dans des unités pédagogiques pour élèves allophones (UPE2A)."
+  },
+  "review": false
+ }
+]

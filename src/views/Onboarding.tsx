@@ -1,7 +1,25 @@
 import { useState } from 'react';
-import type { ExplanationLang } from '../lib/types';
-import { setExplanationLang, useAppState } from '../lib/store';
+import type { ExplanationLang, Mention } from '../lib/types';
+import { setExplanationLang, setMention, useAppState } from '../lib/store';
 import { setUiPrefs, type ExamHorizon } from '../uiPrefs';
+
+const MODES: { id: Mention; label: string; sub: string }[] = [
+  {
+    id: 'naturalisation',
+    label: 'Naturalisation',
+    sub: 'devenir Français(e) — 243 questions officielles',
+  },
+  {
+    id: 'cr',
+    label: 'Carte de résident',
+    sub: 'carte de 10 ans — 209 questions officielles',
+  },
+  {
+    id: 'csp',
+    label: 'Carte de séjour pluriannuelle',
+    sub: 'titre de 2 à 4 ans — 191 questions officielles',
+  },
+];
 
 const MAIN_LANGS: { id: ExplanationLang; native: string; latin: string }[] = [
   { id: 'fr', native: 'Français', latin: 'French' },
@@ -24,9 +42,9 @@ const HORIZONS: { id: Exclude<ExamHorizon, null>; label: string; sub: string }[]
   { id: 'gt3m', label: 'Dans plus de 3 mois', sub: 'objectif : 6 questions/jour' },
 ];
 
-/** Premier lancement : langue des explications puis échéance d'examen (handoff §1-2). */
+/** Premier lancement : mode (mention), langue des explications, échéance d'examen. */
 export default function Onboarding({ onDone }: { onDone: () => void }) {
-  const [step, setStep] = useState<1 | 2>(1);
+  const [step, setStep] = useState<0 | 1 | 2>(0);
   const [showMore, setShowMore] = useState(false);
   const [horizon, setHorizon] = useState<Exclude<ExamHorizon, null>>('1to3m');
   const { settings } = useAppState();
@@ -34,6 +52,35 @@ export default function Onboarding({ onDone }: { onDone: () => void }) {
   function finish(h: ExamHorizon) {
     setUiPrefs({ onboarded: true, examHorizon: h });
     onDone();
+  }
+
+  if (step === 0) {
+    return (
+      <div className="ob-panel">
+        <div className="tricolor"><i /><i /><i /></div>
+        <h1 className="ob-title">Que préparez-vous ?</h1>
+        <p className="ob-body">
+          Chaque examen a sa propre liste officielle de questions. Vous pourrez changer de mode à
+          tout moment depuis l'accueil.
+        </p>
+        <div className="ob-choices">
+          {MODES.map((m) => (
+            <button
+              key={m.id}
+              className={`ob-choice ${settings.mention === m.id ? 'selected' : ''}`}
+              onClick={() => setMention(m.id)}
+            >
+              <span className="label">{m.label}</span>
+              <span className="sub">{m.sub}</span>
+            </button>
+          ))}
+        </div>
+        <div className="ob-spacer" />
+        <button className="ob-cta" onClick={() => setStep(1)}>
+          Continuer
+        </button>
+      </div>
+    );
   }
 
   if (step === 1) {

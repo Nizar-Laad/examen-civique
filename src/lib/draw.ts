@@ -1,9 +1,8 @@
-import type { Question, ThemeKey } from './types';
-import { CONNAISSANCE_QUOTAS, SITUATION_DRAW, THEME_KEYS } from './examModel';
-import { byTheme, situations, bucketOf } from './content';
+import type { Mention, Question, ThemeKey } from './types';
+import { CONNAISSANCE_QUOTAS_BY_MENTION, SITUATION_DRAW, THEME_KEYS } from './examModel';
+import { BANKS, situations, bucketOf } from './content';
 import { bucketStats } from './stats';
 import type { AttemptLog } from './types';
-import { BUCKET_WEIGHTS } from './content';
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -15,20 +14,22 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 /**
- * Tirage d'un examen blanc : 28 connaissances selon les quotas par thème
- * + 12 situations avec diversité de principes. Ordre final mélangé.
- * Si un panier est trop petit (banque incomplète), on complète depuis le reste.
+ * Tirage d'un examen blanc pour une mention : 28 connaissances selon les
+ * quotas par thème de SA banque + 12 situations (banque partagée) avec
+ * diversité de principes. Ordre final mélangé.
  */
-export function drawExam(): Question[] {
+export function drawExam(mention: Mention): Question[] {
+  const bank = BANKS[mention];
+  const quotas = CONNAISSANCE_QUOTAS_BY_MENTION[mention];
   const picked: Question[] = [];
   const overflow: Question[] = [];
 
   for (const t of THEME_KEYS) {
-    const pool = shuffle(byTheme[t]);
-    picked.push(...pool.slice(0, CONNAISSANCE_QUOTAS[t]));
-    overflow.push(...pool.slice(CONNAISSANCE_QUOTAS[t]));
+    const pool = shuffle(bank.byTheme[t]);
+    picked.push(...pool.slice(0, quotas[t]));
+    overflow.push(...pool.slice(quotas[t]));
   }
-  const targetConnaissance = Object.values(CONNAISSANCE_QUOTAS).reduce((a, b) => a + b, 0);
+  const targetConnaissance = Object.values(quotas).reduce((a, b) => a + b, 0);
   while (picked.length < targetConnaissance && overflow.length > 0)
     picked.push(overflow.pop()!);
 
@@ -41,7 +42,6 @@ export function drawExam(): Question[] {
     perPrinciple.set(q.principle!, n + 1);
     sits.push(q);
   }
-  // banque trop petite pour respecter la diversité → compléter sans contrainte
   if (sits.length < SITUATION_DRAW.count) {
     for (const q of shuffle(situations)) {
       if (sits.length >= SITUATION_DRAW.count) break;
@@ -53,27 +53,30 @@ export function drawExam(): Question[] {
 }
 
 /**
- * Sélection d'entraînement ciblée : score chaque question par
- * (1 − précision_bucket) × poids_examen_bucket, avec un bonus léger pour
- * les questions jamais vues. Les points se gagnent là où ça rapporte.
+ * Sélection d'entraînement ciblée pour une mention :
+ * (1 − précision_bucket) × poids_examen_bucket + bonus de nouveauté.
+ * La précision par bucket est partagée entre mentions (le savoir se
+ * transfère) ; les poids sont ceux de la mention active.
  */
 export function drawPractice(
   attempts: AttemptLog[],
   count: number,
+  mention: Mention,
   theme?: ThemeKey | 'situations',
 ): Question[] {
+  const bank = BANKS[mention];
   const stats = bucketStats(attempts);
   const seen = new Set(attempts.map((a) => a.qid));
 
   let pool: Question[];
   if (theme === 'situations') pool = situations;
-  else if (theme) pool = byTheme[theme];
-  else pool = [...THEME_KEYS.flatMap((t) => byTheme[t]), ...situations];
+  else if (theme) pool = bank.byTheme[theme];
+  else pool = [...THEME_KEYS.flatMap((t) => bank.byTheme[t]), ...situations];
 
   const scored = pool.map((q) => {
     const b = bucketOf(q);
     const acc = stats.get(b)?.accuracy ?? 0.5;
-    const weight = BUCKET_WEIGHTS.get(b) ?? 0.5;
+    const weight = bank.bucketWeights.get(b) ?? 0.5;
     const noveltyBonus = seen.has(q.id) ? 0 : 0.3;
     return { q, score: (1 - acc) * weight + noveltyBonus + Math.random() * 0.4 };
   });

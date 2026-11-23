@@ -90,11 +90,51 @@ for (const { q, file } of all) {
   if (q.review === true) warnings.push(`${where}: marqué review:true (à vérifier humainement)`);
 }
 
-// Couverture : chaque question du seed doit être authorée.
+// Couverture : chaque question du seed naturalisation doit être authorée.
 const authoredIds = new Set(connaissance.map(({ q }) => q.id));
 const missing = seed.questions.filter((q) => !authoredIds.has(q.id));
 if (missing.length > 0)
   errors.push(`${missing.length}/${seed.questions.length} questions du seed non authorées (ex: ${missing.slice(0, 3).map((q) => q.id).join(', ')})`);
+
+// ---- Pool CR/CSP + couverture des seeds CR/CSP ----
+function normKey(s) {
+  return s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/\[\s*…\s*\]|\.{3}|…/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+const poolEntries = loadDir(join(contentDir, 'authoring-pool'));
+const poolKeys = new Set();
+for (const { q: p, file } of poolEntries) {
+  const where = `authoring-pool/${file} → ${(p.key ?? '').slice(0, 40)}`;
+  if (!p.key || !p.prompt) { errors.push(`${where}: key ou prompt manquant`); continue; }
+  if (poolKeys.has(p.key)) errors.push(`${where}: clé dupliquée dans le pool`);
+  poolKeys.add(p.key);
+  if (!Array.isArray(p.options) || p.options.length !== 4 || p.options.some((o) => typeof o !== 'string' || !o.trim()))
+    errors.push(`${where}: 4 options non vides requises`);
+  if (!Number.isInteger(p.correctIndex) || p.correctIndex < 0 || p.correctIndex > 3)
+    errors.push(`${where}: correctIndex invalide`);
+  if (!TAXONOMY[p.themeKey]) errors.push(`${where}: themeKey inconnu "${p.themeKey}"`);
+  else if (!TAXONOMY[p.themeKey].includes(p.subTheme))
+    errors.push(`${where}: subTheme "${p.subTheme}" hors taxonomie`);
+  if (!p.explanation?.fr?.trim()) errors.push(`${where}: explanation.fr manquante`);
+  if (p.review === true) warnings.push(`${where}: review:true`);
+}
+const natKeys = new Set(connaissance.map(({ q }) => normKey(q.prompt)));
+for (const mention of ['cr', 'csp']) {
+  const p = join(contentDir, `questions-officielles-${mention}.seed.json`);
+  if (!existsSync(p)) continue;
+  const mseed = JSON.parse(readFileSync(p, 'utf8'));
+  const unresolved = mseed.questions.filter(
+    (q) => !poolKeys.has(normKey(q.prompt)) && !natKeys.has(normKey(q.prompt)),
+  );
+  console.log(`Seed ${mention.toUpperCase()}: ${mseed.questions.length} questions, non couvertes: ${unresolved.length}`);
+  if (unresolved.length > 0)
+    errors.push(`${mention}: ${unresolved.length} question(s) sans contenu (pool/nat). Ex: ${unresolved.slice(0, 3).map((q) => q.id).join(', ')}`);
+}
 
 // Traductions : ids orphelins = erreur ; couverture incomplète = simple info.
 const translationsDir = join(contentDir, 'translations');
