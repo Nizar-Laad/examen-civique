@@ -49,8 +49,10 @@ function materializeMention(mention) {
       continue;
     }
     out.push({
-      // id nat d'origine quand le contenu est réutilisé → héritage des traductions
+      // id nat d'origine quand le contenu est réutilisé → héritage des traductions ;
+      // clé de pool quand le contenu est authoré → traductions pool-*.i18n.json
       _natId: natByKey.get(k)?.id,
+      _poolKey: pool.has(k) ? k : undefined,
       id: s.id,
       theme: s.theme,
       themeKey: s.themeKey,
@@ -98,12 +100,16 @@ if (existsSync(translationsDir)) {
 }
 let translated = 0;
 for (const q of questions) {
-  const t = translations.get(q.id) ?? (q._natId ? translations.get(q._natId) : undefined);
+  const t =
+    translations.get(q.id) ??
+    (q._natId ? translations.get(q._natId) : undefined) ??
+    (q._poolKey ? translations.get(q._poolKey) : undefined);
   if (t) {
     q.explanation = { ...q.explanation, ...t };
     translated++;
   }
   delete q._natId;
+  delete q._poolKey;
 }
 
 const outDir = join(root, 'src', 'generated');

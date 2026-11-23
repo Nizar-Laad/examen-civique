@@ -137,9 +137,14 @@ for (const mention of ['cr', 'csp']) {
 }
 
 // Traductions : ids orphelins = erreur ; couverture incomplète = simple info.
+// Les fichiers pool-*.i18n.json sont indexés par clé de pool, pas par id.
 const translationsDir = join(contentDir, 'translations');
 if (existsSync(translationsDir)) {
+  const validPoolKeys = new Set(
+    loadDir(join(contentDir, 'authoring-pool')).map(({ q }) => q.key),
+  );
   const allIds = new Set(all.map(({ q }) => q.id));
+  for (const k of validPoolKeys) allIds.add(k);
   const translatedIds = new Set();
   for (const f of readdirSync(translationsDir).filter((f) => f.endsWith('.i18n.json'))) {
     try {
